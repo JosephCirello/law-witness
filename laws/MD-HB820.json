@@ -1,0 +1,79 @@
+{
+ "id": "MD-HB820",
+ "law": "Maryland HB 820 (2025), ch. 747: Health Insurance, Utilization Review, Use of Artificial Intelligence",
+ "jurisdiction": "Maryland",
+ "status": {
+  "value": "signed",
+  "date": "2025-05-20",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-10-01",
+   "what": "the whole act",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Carriers (insurers, nonprofit health plans, HMOs, dental plans) that use an AI, algorithm or other software tool for utilization review, and the pharmacy benefits managers and private review agents that do it for them.",
+ "requires": [
+  "An AI, algorithm or other software tool may not deny, delay or modify health care services, and may not replace the provider's role in the determination.",
+  "The tool decides on the individual enrollee's clinical record, not solely on a group dataset, and must not discriminate unfairly.",
+  "The tool's performance, use and outcomes are reviewed, and revised if needed, at least every quarter."
+ ],
+ "quotes": [
+  {
+   "text": "TOOL MAY NOT DENY, DELAY OR MODIFY HEALTH CARE SERVICES.",
+   "url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_747_hb0820t.pdf",
+   "read": "2026-12-21",
+   "note": "15-10B-05.1(D); new text is printed in capitals",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by the Governor, May 20, 2025.",
+   "url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_747_hb0820t.pdf",
+   "read": "2026-12-21",
+   "note": "The last line of the chapter",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective Date(s): October 1, 2025",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0820?ys=2025RS",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "the codified Insurance Article sections",
+  "the Fiscal and Policy Note"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "Written policies and procedures on the tool's use and oversight, in the utilization plan filed with the state.",
+  "The tool open to inspection by the Insurance Commissioner.",
+  "A quarterly report to the Commissioner saying whether such a tool was used in each counted adverse decision."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "The Insurance Commissioner gets the quarterly report and may inspect the tool; the text read does not order an audit."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "denials",
+  "medical necessity",
+  "quarterly report",
+  "algorithm"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

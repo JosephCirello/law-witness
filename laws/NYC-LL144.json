@@ -1,0 +1,124 @@
+{
+ "id": "NYC-LL144",
+ "law": "NYC Local Law 144 of 2021, Automated Employment Decision Tools (rules 6 RCNY 5-300 to 5-304)",
+ "jurisdiction": "New York City",
+ "status": {
+  "value": "in force",
+  "date": "2023-01-01",
+  "note": "rules effective and enforcement began 2023-07-05",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2023-07-05",
+   "what": "bias audit, posting of results, notices",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Employers and employment agencies using an automated tool for hiring or promotion decisions in NYC; not the vendor.",
+ "requires": [
+  "No use of the tool unless an independent auditor did a bias audit within one year before use.",
+  "Post the audit date, summary results and tool distribution date on the employment page before use, kept 6 months after last use.",
+  "Notice to candidates and employees (DCWP page says 10 business days; not text-verified against the rule)."
+ ],
+ "replaces": [],
+ "quotes": [
+  {
+   "text": "subject to a bias audit within one year of the use of the tool",
+   "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "is or was involved in using, developing, or distributing the AEDT",
+   "url": "https://rules.cityofnewyork.us/wp-content/uploads/2023/04/DCWP-NOA-for-Use-of-Automated-Employment-Decisionmaking-Tools-2.pdf",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "posted for at least 6 months after its latest use of the AEDT",
+   "url": "https://rules.cityofnewyork.us/wp-content/uploads/2023/04/DCWP-NOA-for-Use-of-Automated-Employment-Decisionmaking-Tools-2.pdf",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "It took effect on January 1, 2023.",
+   "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Enforcement begins on July 5, 2023.",
+   "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "related": {
+  "what": "NY State Comptroller audit 2024-N-6, 2025-12-02: DCWP enforcement ineffective (2 complaints; 9 of 12 test calls to 311 never reached DCWP; at least 17 potential non-compliance instances where DCWP found one). The report says both 32 and 22 companies reviewed: cite neither without flagging.",
+  "url": "https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf",
+  "read": "2026-12-21"
+ },
+ "read_at_source": "partly",
+ "not_read": [
+  "Local Law 144 text on legistar.council.nyc.gov",
+  "Admin. Code 20-870/871"
+ ],
+ "claims_settled": [
+  {
+   "claim": "requires an annual independent bias audit",
+   "seen_on": "trackers",
+   "verdict": "IMPRECISE",
+   "why": "Independent, yes; but the rule is 'audited within one year before use', on the employer, not a calendar-annual duty on the vendor."
+  },
+  {
+   "claim": "the auditor must not be the tool's developer",
+   "seen_on": "trackers",
+   "verdict": "CONFIRMED",
+   "why": "Rule 5-300 excludes anyone involved in using, developing or distributing the tool."
+  },
+  {
+   "claim": "summary results must be posted publicly",
+   "seen_on": "trackers",
+   "verdict": "CONFIRMED",
+   "why": "Rule 5-303, on the employment section of the website, 6 months after last use."
+  }
+ ],
+ "applies_to": [
+  "Employer"
+ ],
+ "proof": [
+  "A bias audit by an independent auditor within one year before the tool is used.",
+  "The audit date and summary results posted on the employment page; notice to candidates and employees."
+ ],
+ "independent_check": {
+  "level": "required",
+  "what": "An independent bias audit: the auditor may not be anyone involved in using, developing or distributing the tool."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "hiring",
+  "employment",
+  "bias audit",
+  "independent auditor"
+ ],
+ "known_as": [
+  {
+   "name": "Local Law 144",
+   "in_the_law": true
+  },
+  {
+   "name": "AEDT law",
+   "in_the_law": true
+  },
+  {
+   "name": "bias audit law",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Independent audits and verifiers",
+  "AI in hiring"
+ ]
+}

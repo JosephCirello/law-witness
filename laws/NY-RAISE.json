@@ -1,0 +1,120 @@
+{
+ "id": "NY-RAISE",
+ "law": "RAISE Act (S6953B, Chapter 699 of 2025, rewritten by S8828/A9449, Chapter 96 of 2026)",
+ "jurisdiction": "New York State",
+ "status": {
+  "value": "signed",
+  "date": "2025-12-19",
+  "note": "chapter amendment S8828 signed 2026-03-27 as Chapter 96; replaces the 2025 article (GBL Art. 44-B)",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "all duties (Chapter 96 section 3 sets the date)",
+   "date_source": "quote"
+  },
+  {
+   "date": "2028-01-01",
+   "what": "the office's first annual report, then yearly",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Frontier developers (models trained with more than 10^26 operations); heavier duties on those with more than $500M annual gross revenue with affiliates.",
+ "requires": [
+  "Large frontier developers write, publish and yearly review a frontier AI framework and publish transparency reports.",
+  "Critical safety incidents reported to a new office in the Department of Financial Services within 72 hours.",
+  "Attorney General civil penalties up to $1M first violation, $3M each later one; no private right of action."
+ ],
+ "replaces": [],
+ "quotes": [
+  {
+   "text": "annual gross revenues in excess of five hundred million dollars",
+   "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "the extent to which third-party evaluators were involved",
+   "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "using third parties to assess the potential for catastrophic risks",
+   "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "January 1, 2027",
+   "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+   "note": "S8828 section 3: the new effective date of the 2025 act, replacing 'on the ninetieth day after it shall have become a law'",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "trained using a quantity of computing power greater than 10^26 integer or floating-point operations",
+   "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+   "note": "The definition of frontier model; the bill prints 26 as a superscript",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "December 19, 2025",
+   "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+   "note": "The date on the Governor's announcement that she signed the legislation",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Beginning January first, two thousand twenty-eight",
+   "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+   "note": "The office's first annual report",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "Governor's approval memo 76",
+  "the consolidated chaptered law text (bill prints were read)",
+  "the A9449 PDF"
+ ],
+ "claims_settled": [
+  {
+   "claim": "The RAISE Act requires third-party evaluation",
+   "seen_on": "working notes",
+   "verdict": "WRONG",
+   "why": "Enacted text requires DISCLOSING the extent third parties were used, not using them; the audit duty was only in draft S6953A and was cut before passage. The words 'audit' and 'independent' do not appear in S8828."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "A published frontier AI framework, reviewed yearly; transparency reports that say how far third-party evaluators were involved.",
+  "Critical safety incidents reported within 72 hours; a disclosure statement filed before operating in New York."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "The developer must disclose whether third parties were used; it need not use them."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "frontier models",
+  "AI safety",
+  "third-party evaluators",
+  "audit"
+ ],
+ "known_as": [
+  {
+   "name": "Responsible AI Safety and Education Act",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Frontier AI developers"
+ ]
+}

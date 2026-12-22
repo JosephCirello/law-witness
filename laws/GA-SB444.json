@@ -1,0 +1,76 @@
+{
+ "id": "GA-SB444",
+ "law": "Georgia SB 444 (Act 411, 2026), private review agents; O.C.G.A. 33-46-7.1",
+ "jurisdiction": "Georgia",
+ "status": {
+  "value": "signed",
+  "date": "2026-05-05",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "all duties",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Private review agents and utilization review entities for health insurance coverage.",
+ "requires": [
+  "AI may be used within a compliant utilization review plan, but no adverse determination until a natural person does a review with a clinical peer; AI never supersedes the clinical peer."
+ ],
+ "audit": "none",
+ "quotes": [
+  {
+   "text": "shall not issue an adverse determination to a patient until a natural person",
+   "url": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "This Act shall become effective on January 1, 2027.",
+   "url": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "05/05/2026 Senate Date Signed by Governor",
+   "url": "https://www.legis.ga.gov/legislation/72666",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "a separate signed Act 411 print (the as-passed text is the site's current version)"
+ ],
+ "claims_settled": [
+  {
+   "claim": "limits AI coverage decisions, dated 2027-01-01",
+   "seen_on": "a newsletter",
+   "verdict": "CONFIRMED",
+   "why": "Effective-date clause and status history."
+  }
+ ],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "A utilization review plan that meets the chapter and the Commissioner's rules.",
+  "A review by a natural person, with a clinical peer, before any adverse determination."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is named."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "health insurance",
+  "utilization review",
+  "adverse determinations"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

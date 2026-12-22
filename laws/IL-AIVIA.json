@@ -1,0 +1,97 @@
+{
+ "id": "IL-AIVIA",
+ "law": "Illinois Artificial Intelligence Video Interview Act, 820 ILCS 42 (HB 2557, Public Act 101-0260; Section 20 added by HB 53, Public Act 102-0047)",
+ "jurisdiction": "Illinois",
+ "status": {
+  "value": "signed",
+  "date": "2019-08-09",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2020-01-01",
+   "what": "Sections 5, 10 and 15: notice, explanation and consent before an AI-analysed video interview, limits on sharing videos, deletion on request",
+   "date_source": "quote"
+  },
+  {
+   "date": "2022-01-01",
+   "what": "Section 20: yearly race and ethnicity report by employers that rely solely on AI analysis to choose who gets an in-person interview",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Employers that ask applicants for Illinois-based positions to record video interviews and use artificial intelligence to analyze the videos.",
+ "requires": [
+  "Before asking for a video interview, the employer must tell each applicant AI may be used to analyze it, explain how the AI works and what general kinds of characteristics it uses, and get the applicant's consent; without consent it may not use AI to evaluate the applicant.",
+  "Videos may be shared only with people whose expertise or technology is needed to evaluate the applicant, and must be deleted, copies included, within 30 days of the applicant's request.",
+  "An employer that relies solely on AI analysis to decide who gets an in-person interview must collect race and ethnicity data on applicants and hires and report it to the state every year."
+ ],
+ "quotes": [
+  {
+   "text": "P.A. 101-260, eff. 1-1-20",
+   "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4015&ChapterID=68",
+   "note": "Source note under Sections 1, 5, 10 and 15",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "P.A. 102-47, eff. 1-1-22",
+   "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4015&ChapterID=68",
+   "note": "Source note under Section 20",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "8/9/2019",
+   "url": "https://www.ilga.gov/ftp/legislation/101/BillStatus/HTML/10100HB2557.html",
+   "note": "Signing date of HB 2557: the date cell of the row whose action cell reads Governor Approved",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Obtain, before the interview, consent from the applicant",
+   "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4015&ChapterID=68",
+   "note": "820 ILCS 42/5(3)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The enrolled PDFs of the two public acts (the HTML public act pages were read instead)."
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Employer"
+ ],
+ "proof": [
+  "Notice to each applicant before the interview, information on how the AI works, and the applicant's consent.",
+  "Deletion of the videos, and an instruction to anyone holding copies to delete them, within 30 days of the applicant's request.",
+  "For employers relying solely on AI analysis: a yearly report of race and ethnicity data to the Department of Commerce and Economic Opportunity by December 31."
+ ],
+ "independent_check": {
+  "level": "required",
+  "what": "By the state, and narrow: for employers relying solely on AI video analysis, the Department of Commerce and Economic Opportunity must analyze the reported data and report yearly whether it discloses a racial bias. No outside audit of the tool itself."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "video interview",
+  "hiring",
+  "consent",
+  "applicants"
+ ],
+ "known_as": [
+  {
+   "name": "AI Video Interview Act",
+   "in_the_law": true
+  },
+  {
+   "name": "AIVIA",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "AI in hiring"
+ ]
+}

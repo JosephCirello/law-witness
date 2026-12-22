@@ -1,0 +1,87 @@
+{
+ "id": "CA-SB503",
+ "law": "California SB 503 (Stats. 2026 ch. 857), Health care services: artificial intelligence; Bus. & Prof. Code 22758",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2026-09-30",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "all duties",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "rule"
+  }
+ ],
+ "covers": "Developers of AI clinical decision support systems and the facilities, clinics and practices that deploy them.",
+ "requires": [
+  "Both identify systems with known or foreseeable risk of biased impacts; developers mitigate and give deployers intended uses, risks, and documentation of training data, evaluation and governance.",
+  "Deployers regularly monitor and mitigate."
+ ],
+ "audit": "none required; developers MAY use 'regularly conducted algorithmic impact assessments using industry-accepted methodologies'; no third party named",
+ "quotes": [
+  {
+   "text": "Deployers shall regularly monitor the clinical decision support systems",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB503",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Chaptered by Secretary of State. Chapter 857, Statutes of 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB503",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by Governor September 30, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall go into effect on January 1 next following a 90-day period",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+   "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "history tab",
+  "bill analysis"
+ ],
+ "claims_settled": [
+  {
+   "claim": "bias in clinical AI, dated 2027-01-01",
+   "seen_on": "a newsletter",
+   "verdict": "CONFIRMED",
+   "why": "Date by the constitutional default."
+  }
+ ],
+ "applies_to": [
+  "Hospital or clinic",
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "Developers give deployers intended uses, risks, and documentation of training data, evaluation and governance.",
+  "Deployers monitor the system regularly and mitigate bias risk."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "A developer may use regularly conducted algorithmic impact assessments; no third party is named."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "bias",
+  "clinical decision support",
+  "health care"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in clinical care"
+ ]
+}

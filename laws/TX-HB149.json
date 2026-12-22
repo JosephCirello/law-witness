@@ -1,0 +1,89 @@
+{
+ "id": "TX-HB149",
+ "law": "Texas Responsible Artificial Intelligence Governance Act (HB 149, 89th Legislature)",
+ "jurisdiction": "Texas",
+ "status": {
+  "value": "signed",
+  "date": "2025-06-22",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-01",
+   "what": "the whole act",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Anyone doing business in Texas or developing or deploying AI there; several duties on government only.",
+ "requires": [
+  "A health care provider discloses AI use to the patient no later than when care is first given (552.051(f)).",
+  "Bans AI built to incite self-harm, harm or crime, and certain government uses; AG enforces with a 60-day cure; penalties $10,000 to $200,000, and per-day for continuing violations."
+ ],
+ "quotes": [
+  {
+   "text": "This Act takes effect January 1, 2026.",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "the provider of the service or treatment shall provide the disclosure",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Signed by the Governor 06/22/2025",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+   "note": "The bill history",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "codified text at statutes.capitol.texas.gov",
+  "any later special-session amendment"
+ ],
+ "claims_settled": [
+  {
+   "claim": "Monitoring / Pending",
+   "seen_on": "Site E",
+   "verdict": "WRONG",
+   "why": "Signed 2025-06-22, in force since 2026-01-01."
+  },
+  {
+   "claim": "in force 2026-01-01",
+   "seen_on": "Sites A and D",
+   "verdict": "CONFIRMED",
+   "why": "Section 10 and the bill history."
+  }
+ ],
+ "applies_to": [
+  "Hospital or clinic",
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "The disclosure to the patient that AI is used, no later than when care is first given."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is named."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "TRAIGA",
+  "health care disclosure",
+  "patients"
+ ],
+ "known_as": [
+  {
+   "name": "TRAIGA",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Telling patients about AI"
+ ]
+}

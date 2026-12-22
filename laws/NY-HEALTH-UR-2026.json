@@ -1,0 +1,43 @@
+{
+ "id": "NY-HEALTH-UR-2026",
+ "law": "New York bills on AI in health-insurance utilization review (S7896/A8556; S10241/A11048)",
+ "jurisdiction": "New York State",
+ "status": {
+  "value": "pending, in committee",
+  "date": "2026-12-21",
+  "date_source": "read date"
+ },
+ "effective": [],
+ "covers": "Health insurers using AI in utilization review (if enacted).",
+ "requires": [
+  "Nothing yet. S7896/A8556: no medical-necessity denial without a licensed clinician. S10241/A11048: new Insurance Law 338, disclosure of AI use, AI not the sole basis of an adverse determination, DFS may audit the tools."
+ ],
+ "replaces": [],
+ "quotes": [],
+ "read_at_source": "yes (status pages)",
+ "not_read": [
+  "the full 2026 chapter list and budget bills, so 'nothing enacted' is not a strict negative"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "Nothing yet: these bills are pending."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "Nothing enacted."
+ },
+ "standing": "pending",
+ "topics": [
+  "artificial intelligence",
+  "health insurance",
+  "utilization review",
+  "pending bills"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

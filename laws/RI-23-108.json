@@ -1,0 +1,92 @@
+{
+ "id": "RI-23-108",
+ "law": "Use of Artificial Intelligence by Healthcare Providers Notification Act (H 7538 Sub A, P.L. 2026 ch. 199; S 2570 Sub A, ch. 372; R.I. Gen. Laws ch. 23-108)",
+ "jurisdiction": "Rhode Island",
+ "status": {
+  "value": "enacted",
+  "date": "2026-06-22",
+  "note": "governor's page refused (403): signer and signing date not confirmed",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-06-22",
+   "what": "notice and review duties (upon passage)",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Licensed health care providers and facilities that use AI to document in-person or telehealth visits.",
+ "requires": [
+  "Tell patients AI is used to document the visit.",
+  "Review the AI-written documentation for accuracy. No timing or form set for the notice; no consent or opt-out clause."
+ ],
+ "quotes": [
+  {
+   "text": "shall notify patients of the use of AI for that sole purpose",
+   "url": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-108/23-108-3.htm",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "P.L. 2026, ch. 199, § 1, effective June 22, 2026",
+   "url": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-108/23-108-3.htm",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "governor.ri.gov",
+  "companion acts S 2197 (AI in mental health) and S 2195 (AI companions)",
+  "insurer bill H 7190 status"
+ ],
+ "claims_settled": [
+  {
+   "claim": "June 22, 2026",
+   "seen_on": "trackers",
+   "verdict": "CONFIRMED",
+   "why": "Enactment and effective date."
+  },
+  {
+   "claim": "June 23, 2026",
+   "seen_on": "a tracker",
+   "verdict": "WRONG",
+   "why": "June 23 is the legislature's press release date, not a date of the law."
+  },
+  {
+   "claim": "codified at R.I. Gen. Laws ch. 23-106",
+   "seen_on": "search results",
+   "verdict": "WRONG",
+   "why": "It is ch. 23-108; 23-106 is the Food-As-Medicine Pilot Program."
+  },
+  {
+   "claim": "patients may opt out",
+   "seen_on": "a law-firm headline",
+   "verdict": "IMPRECISE",
+   "why": "The statute has no opt-out; only the legislature's press release says so."
+  }
+ ],
+ "applies_to": [
+  "Hospital or clinic"
+ ],
+ "proof": [
+  "Notice to patients that AI documents the visit.",
+  "A review of the AI-written documentation for accuracy after the visit."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is named."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "health care",
+  "AI scribe",
+  "clinical documentation",
+  "patient notice"
+ ],
+ "known_as": [],
+ "themes": [
+  "Telling patients about AI"
+ ]
+}

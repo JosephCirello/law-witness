@@ -1,0 +1,132 @@
+{
+ "id": "CO-SB24-205",
+ "law": "Consumer Protections for Artificial Intelligence (SB 24-205), start date moved by SB 25B-004",
+ "jurisdiction": "Colorado",
+ "status": {
+  "value": "signed",
+  "date": "2024-05-17",
+  "note": "SB 25B-004 signed 2025-08-28 moved every 'February 1, 2026' to 'June 30, 2026'; SB 26-189 repeals and reenacts the part from 2027-01-01",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-02-01",
+   "what": "original start of duties; moved by SB 25B-004 (signed 2025-08-28) before it arrived",
+   "date_source": "quote"
+  },
+  {
+   "date": "2026-06-30",
+   "what": "moved start of duties: on the session laws as read (the published C.R.S. was not read), they formally began on this date and run until SB 26-189 replaces them on 2027-01-01; Attorney General enforcement stayed by federal court order since 2026-04-27",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Developers and deployers of high-risk AI systems making consequential decisions about Colorado consumers.",
+ "requires": [
+  "Deployer risk management programs and impact assessments; a contracted third party MAY do them, none is required."
+ ],
+ "replaced_by": [
+  "CO-SB26-189"
+ ],
+ "quotes": [
+  {
+   "text": "APPROVED by Governor May 17, 2024",
+   "url": "https://leg.colorado.gov/bills/sb24-205",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "extends the effective date of the requirements of Senate Bill 24-205",
+   "url": "https://leg.colorado.gov/bills/sb25b-004",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "The defendant shall not initiate enforcement",
+   "url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.24.0.pdf",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "On and after February 1, 2026, the act requires a developer",
+   "url": "https://leg.colorado.gov/bills/sb24-205",
+   "note": "The legislature's own bill summary, as enacted in 2024",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "to June 30, 2026",
+   "url": "https://leg.colorado.gov/bills/sb25b-004",
+   "note": "The legislature's summary of SB 25B-004: it extends the effective date of the requirements of SB 24-205 to this date",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "court": {
+  "case": "D. Colo. 1:26-cv-01515 (xAI v. Colorado AG; United States intervenor)",
+  "order": "Minute Order ECF 24, Magistrate Judge Cyrus Y. Chung, entered 2026-04-27, granting the REVISED joint motion (ECF 22): no AG enforcement of SB 24-205 or any 2026 successor until 14 days after the court rules on xAI's preliminary injunction motion",
+  "after": "status after 2026-04-27 CANNOT SETTLE (docket page refused)"
+ },
+ "warning": "The legislature's own page for SB 24-205 still carries the February 1, 2026 summary with no note that it moved or was replaced.",
+ "read_at_source": "yes",
+ "not_read": [
+  "current published C.R.S. text",
+  "full court docket after April 2026"
+ ],
+ "claims_settled": [
+  {
+   "claim": "effective February 2026",
+   "seen_on": "Site C",
+   "verdict": "OUT OF DATE",
+   "why": "SB 25B-004 moved it to June 30, 2026 before it arrived; SB 26-189 then replaced the part from 2027-01-01."
+  },
+  {
+   "claim": "Enacted, June 30, 2026",
+   "seen_on": "Site D",
+   "verdict": "IMPRECISE",
+   "why": "Nothing was enacted that day; it was signed 2024-05-17. June 30, 2026 was only its moved start date."
+  },
+  {
+   "claim": "a federal magistrate froze enforcement on 2026-04-27 on a joint motion by xAI and the Colorado AG",
+   "seen_on": "working notes",
+   "verdict": "IMPRECISE",
+   "why": "Right date and effect; the motion granted was the revised one, joined also by the United States, and it is not limited to xAI."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor",
+  "Hospital or clinic",
+  "Health insurer or reviewer",
+  "Employer"
+ ],
+ "proof": [
+  "A deployer's risk management program and impact assessments (replaced from 2027-01-01)."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "A third party contracted by the deployer may do the assessments; none is required."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "high-risk AI",
+  "consequential decisions",
+  "impact assessment"
+ ],
+ "known_as": [
+  {
+   "name": "Colorado AI Act",
+   "in_the_law": true
+  },
+  {
+   "name": "Colorado Artificial Intelligence Act",
+   "in_the_law": true
+  },
+  {
+   "name": "CAIA",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Automated decisions in general"
+ ]
+}

@@ -1,0 +1,18 @@
+# Runs the README's own test command on a clean Linux machine at every push.
+# No keys, no AI model, no network calls: the tests use the files in this repository only.
+name: tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  node:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+      - name: Run the tests (no keys, no network)
+        run: node --test "tests/*.test.mjs"

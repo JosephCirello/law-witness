@@ -1,0 +1,79 @@
+{
+  "brand": "Sample Clinic AI Desk",
+  "networks": [
+    {
+      "name": "clinic_desk",
+      "front_man": "clinic_desk",
+      "hocon": "./clinic_desk.network.json",
+      "description": "A made-up clinic's AI desk. Ask what the law says about one of its AI tools: it asks the Law Witness and shows you its sources.",
+      "tags": [
+        "agentified-website",
+        "demo",
+        "calls-a-partner"
+      ],
+      "sample_queries": [
+        "Do we have to tell patients that we use the visit note scribe?",
+        "What does the law say about our patient message drafter in California?",
+        "Can our therapy session notes tool be used in Nevada?",
+        "Which AI tools does this clinic use, and where?",
+        "Can you change our scribe vendor for us?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [
+    "https://law-witness.vercel.app"
+  ],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Calls the partner sites in allowed_peers after the visitor agrees on a card."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "clinic_desk",
+    "front_man": "clinic_desk",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#1d4ed8"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "clinic_desk",
+        "front_man": "clinic_desk",
+        "aliases": [
+          "clinic_desk"
+        ],
+        "url": "clinic_desk"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_clinic_tools"
+    ]
+  }
+}

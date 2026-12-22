@@ -1,0 +1,75 @@
+{
+ "id": "CA-AB3030",
+ "law": "California AB 3030 (Stats. 2024 ch. 848): Health and Safety Code 1339.75",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2024-09-28",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-01-01",
+   "what": "all duties",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Health facilities, clinics and physician offices using generative AI to write patient communications about clinical information (not scheduling or billing).",
+ "requires": [
+  "A disclaimer that generative AI wrote it (top of letters and emails; on screen throughout chat and video; spoken at start and end of audio), and how to reach a human.",
+  "Exempt if a licensed or certified human provider read and reviewed it."
+ ],
+ "quotes": [
+  {
+   "text": "the disclaimer shall appear prominently at the beginning of each communication",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB3030",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "read and reviewed by a human licensed or certified health care provider",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB3030",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective January 1, 2025.",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1339.75",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by Governor September 28, 2024.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB3030",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "any 2026 bill amending the section"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Hospital or clinic"
+ ],
+ "proof": [
+  "The disclaimer itself on each AI-written clinical message, with how to reach a human.",
+  "Or, for the exemption: that a licensed or certified provider read and reviewed the message."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is named."
+ },
+ "standing": "law",
+ "topics": [
+  "generative AI",
+  "artificial intelligence",
+  "patient communications",
+  "disclaimer"
+ ],
+ "known_as": [],
+ "themes": [
+  "Telling patients about AI"
+ ]
+}

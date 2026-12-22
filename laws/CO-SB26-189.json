@@ -1,0 +1,103 @@
+{
+ "id": "CO-SB26-189",
+ "law": "Automated Decision-Making Technology (SB 26-189), Session Laws 2026 ch. 131",
+ "jurisdiction": "Colorado",
+ "status": {
+  "value": "signed",
+  "date": "2026-05-14",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-05-14",
+   "what": "AG rulemaking powers, joinder, insurance commissioner rule power, appropriation",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "the act; applies to consequential decisions made on or after this date",
+   "date_source": "quote"
+  },
+  {
+   "date": "2030-01-01",
+   "what": "60-day notice-and-cure subsection repealed",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Developers and deployers of automated decision tools that materially influence decisions on education, jobs, housing, lending, insurance, health care, government services. Insurers under 10-3-1104.9 deemed compliant; HIPAA covered entities largely exempt but owe a general patient notice; FDA-overseen devices exempt.",
+ "requires": [
+  "Developers give deployers documentation and notice of material updates; records kept 3 years.",
+  "Deployers give notice at interaction, an explanation after an adverse outcome, rights to correct data and to ask for human review.",
+  "AG enforces as a deceptive trade practice; no private right of action. No audit, impact assessment or risk management duty."
+ ],
+ "replaces": [
+  "CO-SB24-205"
+ ],
+ "quotes": [
+  {
+   "text": "this act takes effect January 1, 2027.",
+   "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "This act applies to consequential decisions made on or after January 1, 2027.",
+   "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved: May 14, 2026",
+   "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Before initiating an action before January 1, 2030",
+   "url": "https://leg.colorado.gov/bills/sb26-189",
+   "note": "The legislature's bill summary: the notice-and-cure period ends with this date",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "the signed-act PDF (session law read instead)",
+  "AG rules: a search result says adopted 2026-11-19, filed 2026-12-09 as 4 CCR 904-6, UNVERIFIED (coag.gov returned nothing)"
+ ],
+ "claims_settled": [
+  {
+   "claim": "repealed and replaced by SB 26-189, effective 2027-01-01",
+   "seen_on": "Sites A and B",
+   "verdict": "CONFIRMED",
+   "why": "Section 5: takes effect 2027-01-01 and applies to decisions from that date; only the rulemaking pieces started at signing."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor",
+  "Hospital or clinic",
+  "Health insurer or reviewer",
+  "Employer"
+ ],
+ "proof": [
+  "Developers' documentation to deployers; records kept 3 years.",
+  "Deployers' notices to consumers and explanations after an adverse outcome."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No audit, impact assessment or risk management duty."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "automated decisions",
+  "ADMT",
+  "consequential decisions",
+  "health care",
+  "insurance"
+ ],
+ "known_as": [],
+ "themes": [
+  "Automated decisions in general"
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "id": "CO-10-3-1104-9",
+ "law": "Colorado SB 21-169 (Session Laws 2021 ch. 436), C.R.S. 10-3-1104.9, with Division of Insurance Regulation 10-1-1 (3 CCR 702-10)",
+ "jurisdiction": "Colorado",
+ "status": {
+  "value": "signed",
+  "date": "2021-07-06",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2021-09-07",
+   "what": "the statute takes effect: September 7, 2021 is the date on the legislature's bill page (the act itself gives only a formula, the day after the ninety-day period following adjournment)",
+   "date_source": "summary"
+  },
+  {
+   "date": "2023-11-14",
+   "what": "Regulation 10-1-1 first takes effect, for life insurers",
+   "date_source": "summary"
+  },
+  {
+   "date": "2025-10-15",
+   "what": "amended Regulation 10-1-1 takes effect, adding private passenger auto insurers and health benefit plan insurers",
+   "date_source": "quote"
+  },
+  {
+   "date": "2025-12-01",
+   "what": "a progress report due from auto and health benefit plan insurers; a yearly December 1 attestation from insurers that use no external consumer data",
+   "date_source": "summary"
+  },
+  {
+   "date": "2026-07-01",
+   "what": "auto and health benefit plan insurers have the full governance framework available to the Division and file the first annual compliance report",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Insurers doing business in Colorado; the regulation in force reaches life, private passenger auto and health benefit plan insurers that use external consumer data, algorithms or predictive models.",
+ "requires": [
+  "An insurer may not unfairly discriminate on protected characteristics in any insurance practice, including through external consumer data, algorithms or predictive models.",
+  "Covered insurers run a board-overseen governance and risk management framework: documented policies, an inventory of data sources and models, testing, monitoring and a complaint process.",
+  "A health benefit plan insurer makes a provider acting for it ultimately responsible when these tools inform a decision to modify or deny a prior or concurrent authorization request."
+ ],
+ "quotes": [
+  {
+   "text": "Approved: July 6, 2021",
+   "url": "https://leg.colorado.gov/laws/session-laws/SB21-169/436/download",
+   "read": "2026-12-21",
+   "note": "The last line of the session law",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "PROVIDE AN ATTESTATION BY ONE OR MORE OFFICERS THAT THE INSURER HAS",
+   "url": "https://leg.colorado.gov/laws/session-laws/SB21-169/436/download",
+   "read": "2026-12-21",
+   "note": "C.R.S. 10-3-1104.9(3)(b)(V) as enacted",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "The amended regulation, as adopted, will be effective on October 15, 2025",
+   "url": "https://doi.colorado.gov/for-consumers/sb21-169-protecting-consumers-from-unfair-discrimination-in-insurance-practices",
+   "read": "2026-12-21",
+   "note": "The Division of Insurance's page",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall ensure that a provider acting on behalf of the insurer is",
+   "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12182&fileName=3%20CCR%20702-10",
+   "read": "2026-12-21",
+   "note": "Regulation 10-1-1, section 5.A.5, the version effective October 15, 2025",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "the current codified C.R.S. 10-3-1104.9 (the legislature's site sends readers to a commercial publisher); later amendments were not checked",
+  "the Division's draft quantitative testing regulation, labelled draft",
+  "the 2023 version of Regulation 10-1-1"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "An annual compliance report filed with the Division of Insurance, signed by an officer attesting to compliance, or a corrective action plan.",
+  "A documented inventory of data and models with version control, descriptions of testing and monitoring, and the vendor selection process, available to the Division on request.",
+  "For insurers using none of these tools: a signed attestation each December 1."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "No outside auditor is required; the Commissioner of Insurance may examine and investigate, and receives the reports and attestations."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "algorithm",
+  "predictive model",
+  "external consumer data",
+  "unfair discrimination",
+  "health insurance",
+  "SB 21-169",
+  "governance",
+  "prior authorization"
+ ],
+ "known_as": [
+  {
+   "name": "SB 21-169",
+   "in_the_law": true
+  },
+  {
+   "name": "Colorado insurance algorithm law",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "AI in health insurance decisions",
+  "Automated decisions in general"
+ ]
+}

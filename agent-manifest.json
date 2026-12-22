@@ -1,0 +1,84 @@
+{
+  "brand": "The Law Witness",
+  "networks": [
+    {
+      "name": "law_witness",
+      "front_man": "law_witness",
+      "hocon": "./law_witness.network.json",
+      "description": "Paste a claim about a US AI law and the Law Witness checks it against the law's own words, with the source link and the date it was read.",
+      "tags": [
+        "agentified-website",
+        "law",
+        "ai-regulation",
+        "health-care",
+        "insurance",
+        "verification"
+      ],
+      "sample_queries": [
+        "A compliance tracker says Texas's AI law is still pending. Is that right?",
+        "Which AI laws reach a health insurer in Colorado, and what proof do they ask for?",
+        "Does Minnesota ban prior-authorization denials made by AI alone?",
+        "When does Colorado's AI law apply, and to whom?",
+        "Is it legal for our clinic to use an AI scribe in Oregon?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "law_witness",
+    "front_man": "law_witness",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#9b1515"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "law_witness",
+        "front_man": "law_witness",
+        "aliases": [
+          "law_witness"
+        ],
+        "url": "law_witness"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "search_laws",
+      "get_law",
+      "list_laws",
+      "list_checked_claims",
+      "show_law"
+    ]
+  }
+}

@@ -1,0 +1,93 @@
+{
+ "id": "CA-AB1979",
+ "law": "California AB 1979 (Stats. 2026 ch. 854), Health care services: artificial intelligence; Bus. & Prof. Code 22758.5, Civ. Code 56.05, 56.06",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2026-09-30",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "all duties",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "rule"
+  }
+ ],
+ "covers": "Health facilities, clinics, physician and group practice offices; a business offering a 'health care chatbot' to consumers is treated as a provider of health care under the medical privacy law.",
+ "requires": [
+  "Keep licensed providers' independent judgment when AI decision support informs care.",
+  "AI may not independently perform a licensed clinical function, nor direct unlicensed staff to. Documentation tools without professional judgment exempt. Enforced by the medical boards."
+ ],
+ "audit": "none",
+ "quotes": [
+  {
+   "text": "Independently perform any clinical function that is required by law",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "retains the ability to exercise independent professional judgment",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Chaptered by Secretary of State - Chapter 854, Statutes of 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1979",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by Governor September 30, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1979",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall go into effect on January 1 next following a 90-day period",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+   "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "history tab",
+  "bill analysis"
+ ],
+ "claims_settled": [
+  {
+   "claim": "dated 2027-01-01: AI may not perform licensed care on its own",
+   "seen_on": "a newsletter",
+   "verdict": "CONFIRMED",
+   "why": "Date by the constitutional default; the ban binds the named facility types, not every AI use."
+  }
+ ],
+ "applies_to": [
+  "Hospital or clinic",
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "No record or audit is named in the entry. Enforced by the medical boards."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is named."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "health care",
+  "licensed clinical functions",
+  "chatbots",
+  "clinical decision support"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in clinical care"
+ ]
+}

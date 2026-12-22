@@ -1,0 +1,75 @@
+{
+ "id": "CT-SB10",
+ "law": "Connecticut SB 10 (2025), Public Act 25-94: An Act Concerning Health Insurance and Patient Protection",
+ "jurisdiction": "Connecticut",
+ "status": {
+  "value": "signed",
+  "date": "2025-06-24",
+  "date_source": "quote"
+ },
+ "effective": [],
+ "covers": "Health insurers in Connecticut. It is in the library because it is described as an AI law; as enacted it holds no AI provision.",
+ "requires": [
+  "Nothing about artificial intelligence. The enacted act contains none of the words artificial, intelligence, algorithm, automated, machine or software."
+ ],
+ "quotes": [
+  {
+   "text": "AN ACT CONCERNING HEALTH INSURANCE AND PATIENT PROTECTION",
+   "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00094-R00SB-00010-PA.PDF",
+   "read": "2026-12-21",
+   "note": "The enacted act's title",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Governor's Action: Approved June 24, 2025",
+   "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00094-R00SB-00010-PA.PDF",
+   "read": "2026-12-21",
+   "note": "The act's last line",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "prohibit the use of artificial intelligence to make an adverse determination",
+   "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=SB10",
+   "read": "2026-12-21",
+   "note": "From the bill's statement of purpose on its status page. This purpose is not in the enacted act",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "warning": "The bill's statement of purpose, still shown on the legislature's status page, lists a ban on using AI to make adverse determinations. The enacted Public Act does not contain it.",
+ "read_at_source": "partly",
+ "not_read": [
+  "the act's sections in full: the whole text was searched for AI terms, not read",
+  "its effective dates"
+ ],
+ "claims_settled": [
+  {
+   "claim": "Connecticut SB 10 bans insurers from using AI to make adverse determinations",
+   "seen_on": "the bill's own statement of purpose, and summaries that repeat it",
+   "verdict": "WRONG",
+   "why": "Public Act 25-94 as enacted contains none of the words artificial, intelligence, algorithm or automated. The ban is in the statement of purpose only."
+  }
+ ],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "Nothing about AI."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "Nothing about AI is in the enacted act."
+ },
+ "standing": "no AI provision",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "adverse determination",
+  "utilization review",
+  "not an AI law"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

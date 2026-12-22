@@ -1,0 +1,101 @@
+{
+ "id": "CA-SB53",
+ "law": "California SB 53 (Stats. 2025 ch. 138), Transparency in Frontier Artificial Intelligence Act; Bus. & Prof. Code 22757.10 to 22757.16, Labor Code 1107 to 1107.2, Gov. Code 11546.8",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2025-09-29",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-01",
+   "what": "all developer duties: published framework, transparency reports, incident reports, internal-use risk summaries to the Office of Emergency Services, no false statements, whistleblower protections",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "state side only: the Office of Emergency Services and the Attorney General begin yearly anonymized reports; Department of Technology recommendations on the definitions are due",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Developers that train a foundation model with more than 10^26 operations of computing power (frontier developers), with heavier duties for those whose group revenue topped $500 million in the prior year (large frontier developers).",
+ "requires": [
+  "A large frontier developer must write, follow and publish a frontier AI framework for managing catastrophic risk, review it at least once a year, and publish any material change with its reasons within 30 days.",
+  "Before or when it deploys a new or substantially changed frontier model, every frontier developer must publish a transparency report; large ones must add summaries of their catastrophic-risk assessments, the results, and how far third-party evaluators were involved.",
+  "Every frontier developer must report a critical safety incident to the Office of Emergency Services within 15 days (within 24 hours to an appropriate authority if there is imminent risk of death or serious injury), may not make materially false or misleading statements about catastrophic risk, and may not block or punish covered employees who report."
+ ],
+ "quotes": [
+  {
+   "text": "Approved by Governor September 29, 2025.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+   "note": "Chaptered bill header, Chapter 138",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective January 1, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.12",
+   "note": "History note under Bus. & Prof. Code 22757.12: Added by Stats. 2025, Ch. 138, Sec. 2. (SB 53)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "clearly and conspicuously publish on its internet website a frontier AI framework",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+   "note": "Bus. & Prof. Code 22757.12(a)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "The extent to which third-party evaluators were involved.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+   "note": "22757.12(c)(2)(C): a required item of a large frontier developer's transparency report",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The Office of Emergency Services' pages for the reporting mechanism (whether it is live)",
+  "Any Office of Emergency Services regulation under 22757.13(h)",
+  "Committee analyses and the bill's history tab"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "The frontier AI framework and each transparency report, published on the developer's own website.",
+  "Summaries of catastrophic-risk assessments from internal use of its models, sent to the Office of Emergency Services every three months or on another reasonable schedule the developer sets in writing (large developers).",
+  "Critical safety incident reports filed with the Office of Emergency Services.",
+  "Where a published document is redacted, the unredacted information kept for five years.",
+  "Notice of whistleblower rights to covered employees; for large developers, an anonymous internal reporting process with monthly status updates to the reporter and quarterly sharing with officers and directors."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "No outside audit is required: the framework must say how the developer uses third parties to assess catastrophic risk, and the transparency report must say how far third-party evaluators were involved; only the Attorney General enforces (civil penalty up to $1,000,000 per violation)."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "frontier models",
+  "frontier developers",
+  "transparency report",
+  "catastrophic risk",
+  "incident reporting",
+  "whistleblower",
+  "third-party evaluators"
+ ],
+ "known_as": [
+  {
+   "name": "TFAIA",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Frontier AI developers"
+ ]
+}

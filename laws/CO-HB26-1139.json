@@ -1,0 +1,88 @@
+{
+ "id": "CO-HB26-1139",
+ "law": "Colorado HB 26-1139 (Session Laws 2026 ch. 325), Use of Artificial Intelligence in Health Care; C.R.S. 10-16-112.7, 25.5-1-209",
+ "jurisdiction": "Colorado",
+ "status": {
+  "value": "signed",
+  "date": "2026-06-02",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "all duties, for actions on or after; unless a referendum petition was filed (not checked)",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Health insurers using AI in utilization review, their PBMs and review contractors, and Medicaid behavioral health managed care entities.",
+ "requires": [
+  "Decide on the individual's clinical data, not group data alone; no unlawful discrimination; keep documentation, audit logs, governance records.",
+  "Periodically review performance, use and outcomes; written disclosures to the regulators.",
+  "No medical-necessity denial on AI output alone without a licensed professional; no coverage for psychotherapy conducted by AI."
+ ],
+ "audit": "none independent; periodic review and self-kept audit logs, reviewer not named",
+ "quotes": [
+  {
+   "text": "PERIODICALLY REVIEWED TO MAXIMIZE ACCURACY AND RELIABILITY",
+   "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "SHALL NOT BE ISSUED SOLELY ON THE OUTPUT OF AN ARTIFICIAL INTELLIGENCE SYSTEM",
+   "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "This act takes effect January 1, 2027",
+   "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved: June 2, 2026",
+   "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "bill history tab",
+  "whether a referendum petition was filed",
+  "signed-act scan (no text layer)"
+ ],
+ "claims_settled": [
+  {
+   "claim": "AI in insurance review, periodic review of accuracy, from 2027-01-01",
+   "seen_on": "a newsletter and the bill-page summary",
+   "verdict": "CONFIRMED",
+   "why": "Session law; the summary says 'ensure', the statute says 'maximize'."
+  }
+ ],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "Documentation, audit logs and model-governance records kept by the carrier.",
+  "Periodic review of the system's performance, use and outcomes; written disclosures to the state regulators."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "Periodic review is required; the reviewer is not named and need not be outside."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "medical necessity",
+  "behavioral health"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

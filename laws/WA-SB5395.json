@@ -1,0 +1,98 @@
+{
+ "id": "WA-SB5395",
+ "law": "Washington E2SSB 5395, ch. 157, Laws of 2026: health carriers, prior authorization determinations",
+ "jurisdiction": "Washington",
+ "status": {
+  "value": "signed",
+  "date": "2026-03-23",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-06-11",
+   "what": "the act, including the AI limits on prior authorization",
+   "date_source": "quote"
+  },
+  {
+   "date": "2026-10-01",
+   "what": "the first annual report to the Insurance Commissioner showing the share of denials aided by AI (larger carriers), then yearly",
+   "date_source": "summary"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "the later version of RCW 48.43.830 takes over, with the same AI language",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Health carriers, the health care benefit managers doing prior authorization for them, and the health plans for public employees and retirees.",
+ "requires": [
+  "Only a licensed physician or health professional may deny a prior authorization on medical necessity; AI may not be the sole means used to deny, delay or modify care.",
+  "A carrier using AI for prior authorization makes sure it decides on the individual enrollee's clinical history, does not discriminate, and is periodically reviewed for accuracy and reliability.",
+  "A denial notice gives the credentials, board certifications and specialty of the provider with clinical oversight of the decision."
+ ],
+ "quotes": [
+  {
+   "text": "Artificial intelligence shall not be the sole means used to deny,",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5395-S2.SL.pdf",
+   "read": "2026-12-21",
+   "note": "Section 2(3)(a)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "The percentage of total denials that were aided by artificial",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5395-S2.SL.pdf",
+   "read": "2026-12-21",
+   "note": "Section 8, RCW 48.43.0161(1)(a)(i)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by the Governor March 23, 2026.",
+   "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5395-S2.SL.pdf",
+   "read": "2026-12-21",
+   "note": "The last page",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective date 6/11/2026*.",
+   "url": "https://app.leg.wa.gov/billsummary?BillNumber=5395&Year=2025&Initiative=false",
+   "read": "2026-12-21",
+   "note": "The bill history",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "sections 5 to 7 (grievances and appeals)",
+  "the codified RCW pages",
+  "any Insurance Commissioner rule under the act"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "The carrier's policies and procedures for using AI open to audit by the Office of the Insurance Commissioner.",
+  "A yearly report to the Commissioner, for carriers with at least one percent of state accident and health premiums, including the percentage of total denials aided by AI.",
+  "Each denial notice naming the overseeing clinician's credentials."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "The Office of the Insurance Commissioner gets the annual report and may audit the AI policies and procedures; an audit is not required."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "denials",
+  "medical necessity",
+  "health carriers",
+  "annual report"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "id": "CA-CCPA-ADMT",
+ "law": "California Privacy Protection Agency regulations on cybersecurity audits, risk assessments and automated decisionmaking technology (ADMT); Cal. Code Regs. tit. 11, 7120 to 7124, 7150 to 7157, 7200 to 7222 (OAL matter 2025-0808-04)",
+ "jurisdiction": "California",
+ "status": {
+  "value": "final rule",
+  "date": "2025-09-22",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-01",
+   "what": "the regulations take effect; a risk assessment is required before starting any new covered processing",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "ADMT duties (pre-use notice, opt-out or human appeal, access) for a business that uses ADMT for a significant decision",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-12-31",
+   "what": "risk assessments finished for processing begun before 2026-01-01 that continues after it",
+   "date_source": "summary"
+  },
+  {
+   "date": "2028-04-01",
+   "what": "first filing of risk assessment information with the Agency (assessments done in 2026 and 2027); first cybersecurity audit report and certification for businesses with 2026 revenue over $100 million",
+   "date_source": "summary"
+  },
+  {
+   "date": "2029-04-01",
+   "what": "first cybersecurity audit report for businesses with 2027 revenue between $50 million and $100 million",
+   "date_source": "summary"
+  },
+  {
+   "date": "2030-04-01",
+   "what": "first cybersecurity audit report for businesses with 2028 revenue under $50 million",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Businesses under the California Consumer Privacy Act that use ADMT to make significant decisions about consumers (lending, housing, education, employment or pay, healthcare services), do other high-risk processing of personal information, or meet the size tests for a cybersecurity audit.",
+ "requires": [
+  "Before using ADMT for a significant decision, give consumers a pre-use notice, let them opt out (or offer an appeal to a human reviewer who can overturn the decision), and on request explain the logic and the outcome for them.",
+  "Do and document a risk assessment before any covered high-risk processing, including using ADMT for significant decisions or training it on personal information; review it at least every three years and update it within 45 days of a material change.",
+  "A business that makes ADMT available to another business must hand over the facts that business needs for its own risk assessment; larger data processors must also complete a yearly cybersecurity audit."
+ ],
+ "quotes": [
+  {
+   "text": "On September 22, 2025, the regulations were approved by the Office of Administrative Law",
+   "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+   "note": "Agency rulemaking page, Status of the Proposal",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective Date: January 1, 2026",
+   "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+   "note": "Agency rulemaking page",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "requirements of this Article no later than January 1, 2027",
+   "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+   "note": "Section 7200(b), Article 11; the Agency's current consolidated text reads the same",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "The auditor may be internal or external to the business",
+   "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+   "note": "Section 7122(a)(2)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The rest of the 127-page approved text outside sections 7001(e), 7001(ddd), 7120 to 7124, 7150 to 7157 and 7200 to 7222 (the updates to the older rules and the insurance article were skimmed only)",
+  "The Final Statement of Reasons and its appendices",
+  "The official California Code of Regulations site; the text was read on the Agency's own PDFs"
+ ],
+ "claims_settled": [
+  {
+   "claim": "the regulations were approved on September 23, 2025",
+   "seen_on": "a search summary",
+   "verdict": "IMPRECISE",
+   "why": "The Agency's page says the Office of Administrative Law approved them on September 22, 2025. The 23rd is the date of the Agency's announcement."
+  },
+  {
+   "claim": "businesses with revenue between $50 million and $100 million owe their first cybersecurity audit report by April 1, 2027",
+   "seen_on": "a law-firm page",
+   "verdict": "WRONG",
+   "why": "The regulation's section 7121 gives April 1, 2029 for that tier, as read in the Agency's approved text; that line is not among the quotes here."
+  }
+ ],
+ "applies_to": [
+  "Employer",
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "A risk assessment report for each covered activity, kept for as long as the processing continues or five years after completion, whichever is later, and produced to the Agency or the Attorney General within 30 days of a request.",
+  "A yearly filing with the Agency of risk assessment counts and categories, with an executive's attestation under penalty of perjury (first due April 1, 2028).",
+  "A cybersecurity audit report with the auditor's signed statement of independence, and a yearly certification of completion to the Agency signed by an executive under penalty of perjury; audit documents kept five years.",
+  "The pre-use notice and the answers given to consumers' access requests."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "A yearly cybersecurity audit is required, but the auditor may be internal or external so long as they are independent of the security program; risk assessments are done by the business itself and may include outside parties; the Agency or the Attorney General can demand the reports."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "automated decisionmaking",
+  "ADMT",
+  "CCPA",
+  "privacy",
+  "risk assessment",
+  "cybersecurity audit",
+  "employment",
+  "opt-out"
+ ],
+ "known_as": [
+  {
+   "name": "CCPA ADMT regulations",
+   "in_the_law": true
+  },
+  {
+   "name": "ADMT regulations",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Automated decisions in general",
+  "AI in hiring"
+ ]
+}

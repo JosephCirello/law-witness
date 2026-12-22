@@ -1,0 +1,98 @@
+{
+ "id": "TX-SB1188",
+ "law": "Texas SB 1188 (2025): Health and Safety Code chapter 183, electronic health records and AI",
+ "jurisdiction": "Texas",
+ "status": {
+  "value": "signed",
+  "date": "2025-06-20",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-09-01",
+   "what": "the act; the AI review and disclosure duties apply to electronic health records prepared on or after this date",
+   "date_source": "quote"
+  },
+  {
+   "date": "2026-01-01",
+   "what": "electronic health records must be physically kept in the United States, whenever prepared",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Texas covered entities that hold electronic health records, including every licensed health care practitioner; listed long-term care and home care providers are excluded.",
+ "requires": [
+  "A practitioner may use AI for diagnosis or treatment recommendations only within the scope of their license, and reviews all records created with it.",
+  "A practitioner who uses AI for diagnostic purposes discloses that use to patients.",
+  "Covered entities keep electronic health records physically in the United States and limit access to those who need it."
+ ],
+ "quotes": [
+  {
+   "text": "must disclose the practitioner's use of that technology to the",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+   "read": "2026-12-21",
+   "note": "Section 183.005(b); the line ends before the word 'practitioner's'",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "the practitioner reviews all records created with",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+   "read": "2026-12-21",
+   "note": "Section 183.005(a)(3)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "This Act takes effect September 1, 2025.",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+   "read": "2026-12-21",
+   "note": "Section 4",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Signed by the Governor",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1188",
+   "read": "2026-12-21",
+   "note": "The bill history row dated 06/20/2025",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "06/20/2025",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1188",
+   "read": "2026-12-21",
+   "note": "The date cell of the 'Signed by the Governor' row",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "Health and Safety Code 181.001, which defines covered entity",
+  "the Texas Medical Board's medical records standards",
+  "the codified chapter"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Hospital or clinic"
+ ],
+ "proof": [
+  "The practitioner's own review of every AI-created record, to the Texas Medical Board's record standards.",
+  "The disclosure to patients; no form, wording or record of it is named."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside review is required; the state investigates a credible allegation and the attorney general may sue for penalties."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "electronic health records",
+  "diagnosis",
+  "patient disclosure",
+  "practitioner",
+  "health care"
+ ],
+ "known_as": [],
+ "themes": [
+  "Telling patients about AI",
+  "AI in clinical care"
+ ]
+}

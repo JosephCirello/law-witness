@@ -1,0 +1,124 @@
+{
+ "id": "CA-AB853",
+ "law": "California AI Transparency Act as amended by AB 853 (Stats. 2025 ch. 674), SB 1000 (Stats. 2026 ch. 861) and AB 2713 (Stats. 2026 ch. 856); Bus. & Prof. Code 22757 to 22757.6 (first enacted by SB 942, Stats. 2024 ch. 291)",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2025-10-13",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-08-02",
+   "what": "the chapter becomes operative: duties on covered providers, the makers of generative AI systems",
+   "date_source": "quote"
+  },
+  {
+   "date": "2026-09-30",
+   "what": "SB 1000's changes, an urgency statute effective at once: the one-million-user threshold is removed from the definition of covered provider, the tool is renamed a disclosure verification tool, the manifest-disclosure option is dropped, and falsely claiming a system is assistive technology is barred",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "duties on large online platforms (22757.3.1, in AB 2713's wording) and on GenAI hosting platforms (22757.3.2)",
+   "date_source": "summary"
+  },
+  {
+   "date": "2028-01-01",
+   "what": "duties on capture device manufacturers, for devices first produced for sale in the state on or after that date (22757.3.3)",
+   "date_source": "summary"
+  },
+  {
+   "date": "2029-01-01",
+   "what": "the exemption for GenAI systems designed mainly as assistive technology ends",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Anyone who creates, codes or otherwise produces a generative AI system that is publicly accessible in California (covered providers), plus their licensees, large online platforms, sites that host downloadable models, and makers of cameras, phones and recorders.",
+ "requires": [
+  "A covered provider must offer a free, public disclosure verification tool that lets a user check whether image, video or audio content was made or altered by its system.",
+  "To the extent technically feasible it must put a hard-to-remove latent disclosure in that content: the provider's name, the system and version, the time and date, a unique identifier, and whether the system created or altered it.",
+  "When it licenses the system it must tell the licensee of these duties, and within 72 hours of learning a licensee broke the disclosure it must end the license or give notice; unresolved cases are reported to the Attorney General."
+ ],
+ "quotes": [
+  {
+   "text": "Approved by Governor October 13, 2025.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853",
+   "note": "AB 853 chaptered header, Chapter 674",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "This chapter shall become operative on August 2, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853",
+   "note": "Bus. & Prof. Code 22757.6 as amended by AB 853 sec. 6; the code page for 22757.6 reads the same",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall make available a disclosure verification tool at no cost to the user",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.2",
+   "note": "22757.2(a) as it stands today",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective September 30, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.2",
+   "note": "History note: Amended by Stats. 2026, Ch. 861, Sec. 3. (SB 1000)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The SB 942 (2024) bill page itself; the chapter was read as it stands today on the code pages and in the three amending bills",
+  "Any Attorney General page for the licensee-report mechanism",
+  "Committee analyses and history tabs"
+ ],
+ "claims_settled": [
+  {
+   "claim": "the AI Transparency Act applies only to providers with more than one million monthly users",
+   "seen_on": "summaries written before September 30, 2026",
+   "verdict": "OUT OF DATE",
+   "why": "SB 1000, an urgency statute effective September 30, 2026, removed the one-million-user threshold from the definition of a covered provider."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "The latent disclosure carried in each piece of content, and the public disclosure verification tool.",
+  "A report to the Attorney General of a licensee's noncompliance; the licensee tells the provider within 96 hours which fix it chose.",
+  "For large online platforms from 2027: a user interface that shows whether provenance data or a digital signature is attached to content."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No audit or outside review is required; the Attorney General, a city attorney or a county counsel may sue for $5,000 per violation, each day counting separately ($50,000 for a false assistive-technology claim, until 2029)."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "generative AI",
+  "AI Transparency Act",
+  "SB 942",
+  "watermark",
+  "provenance",
+  "latent disclosure",
+  "detection tool"
+ ],
+ "known_as": [
+  {
+   "name": "AI Transparency Act",
+   "in_the_law": true
+  },
+  {
+   "name": "SB 942",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Chatbots and AI-made content"
+ ]
+}

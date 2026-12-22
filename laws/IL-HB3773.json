@@ -1,0 +1,93 @@
+{
+ "id": "IL-HB3773",
+ "law": "Illinois HB 3773 (103rd General Assembly), Public Act 103-0804: use of artificial intelligence in employment, amending the Illinois Human Rights Act, 775 ILCS 5/2-101 and 5/2-102(L)",
+ "jurisdiction": "Illinois",
+ "status": {
+  "value": "signed",
+  "date": "2024-08-09",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-01",
+   "what": "The whole act: the ban on AI use that has a discriminatory effect or uses zip codes as a proxy, and the duty to give notice of AI use",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Employers under the employment article of the Illinois Human Rights Act that use artificial intelligence in recruitment, hiring, promotion, discipline, discharge or other terms of employment.",
+ "requires": [
+  "An employer may not use AI in employment decisions in a way that has the effect of discriminating on the basis of a protected class, and may not use zip codes as a stand-in for a protected class.",
+  "An employer must give notice to an employee that it is using AI for those employment purposes.",
+  "The Department of Human Rights is told to write rules on when notice is required, how soon and by what means; the act itself sets none of these."
+ ],
+ "quotes": [
+  {
+   "text": "This Act takes effect January 1, 2026.",
+   "url": "https://www.ilga.gov/Legislation/publicacts/view/103-0804",
+   "note": "Section 99 of the public act",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "8/9/2024",
+   "url": "https://www.ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB3773.html",
+   "note": "Signing date: the date cell of the row whose action cell reads Governor Approved",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "fail to provide notice to an employee that the employer is using artificial intelligence",
+   "url": "https://www.ilga.gov/Legislation/publicacts/view/103-0804",
+   "note": "775 ILCS 5/2-102(L)(2)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "use artificial intelligence that has the effect of subjecting employees to discrimination",
+   "url": "https://www.ilga.gov/Legislation/publicacts/view/103-0804",
+   "note": "775 ILCS 5/2-102(L)(1)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "Any Department of Human Rights rule on the notice: the Department's AI page returned 404 and the Illinois Register was not opened.",
+  "The enrolled PDF (fetched, not read; the public act HTML page was read instead)."
+ ],
+ "claims_settled": [
+  {
+   "claim": "Illinois has adopted regulations on AI in employment under HB 3773",
+   "seen_on": "law-firm headlines",
+   "verdict": "CANNOT SETTLE",
+   "why": "The act tells the Department of Human Rights to write rules. The Administrative Code on the legislature's site showed no AI rule when read, and the Illinois Register was not opened."
+  }
+ ],
+ "applies_to": [
+  "Employer"
+ ],
+ "proof": [
+  "Notice to the employee that AI is being used for the listed employment purposes; timing, trigger and means are left to Department rules.",
+  "No record, filing, audit or retention period is named in the AI subsection that was read."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "Nobody outside the employer is required to test or audit the AI; a breach is a civil rights violation under the Human Rights Act."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "employment",
+  "hiring",
+  "recruitment",
+  "discrimination",
+  "notice",
+  "Human Rights Act",
+  "zip code"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in hiring"
+ ]
+}

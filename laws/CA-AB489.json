@@ -1,0 +1,87 @@
+{
+ "id": "CA-AB489",
+ "law": "California AB 489 (Stats. 2025 ch. 615), Health Advice From Artificial Intelligence; Bus. & Prof. Code 4999.8 and 4999.9",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2025-10-11",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-01",
+   "what": "all duties",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Any person or entity that develops or deploys an AI or generative AI system, program or device whose advertising or functionality uses terms, letters or phrases implying a health care license.",
+ "requires": [
+  "An AI system's advertising or functions may not use a term, letter or phrase that indicates or implies the care, advice, reports or assessments come from a natural person who holds a health care license.",
+  "The existing bans on unlicensed use of protected health care titles can be enforced against whoever develops or deploys such a system; each use of a prohibited term is a separate violation, and the licensing boards may seek an injunction."
+ ],
+ "quotes": [
+  {
+   "text": "Approved by Governor October 11, 2025.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+   "note": "Chaptered bill header, Chapter 615",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective January 1, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=4999.9",
+   "note": "History note under Bus. & Prof. Code 4999.9: Added by Stats. 2025, Ch. 615, Sec. 1. (AB 489)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall be enforceable against a person or entity who develops or deploys a system",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+   "note": "4999.9(b)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Each use of a prohibited term, letter, or phrase shall constitute a separate violation",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+   "note": "4999.9(d)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The individual title-protection sections of Division 2 that this law makes enforceable against AI developers and deployers",
+  "Bus. & Prof. Code 125.5, the injunction power it cites",
+  "The definitions it borrows: Government Code 11546.45.5 and 11549.64",
+  "Committee analyses and the history tab"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "AI developer or vendor",
+  "Hospital or clinic"
+ ],
+ "proof": [
+  "No record or filing is named in what was read."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is required; the health care licensing boards and enforcement agencies police it and may seek an injunction or restraining order."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health care license",
+  "chatbot",
+  "implying a license",
+  "health advice",
+  "nurse",
+  "doctor"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in clinical care"
+ ]
+}

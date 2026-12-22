@@ -1,0 +1,86 @@
+{
+ "id": "NE-LB77",
+ "law": "Nebraska LB 77 (2025), Ensuring Transparency in Prior Authorization Act",
+ "jurisdiction": "Nebraska",
+ "status": {
+  "value": "signed",
+  "date": "2025-06-04",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-01",
+   "what": "sections 1 to 5 and 7 to 13, including section 12 on AI-based algorithms",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Utilization review agents doing prior authorization and utilization review for health carriers in Nebraska.",
+ "requires": [
+  "An AI-based algorithm may not be the sole basis of a decision to deny, delay or modify health care services on medical necessity.",
+  "A utilization review agent discloses whether AI-based algorithms are or will be used: to the Department of Insurance, to every network provider, to every enrollee, and on its public website."
+ ],
+ "quotes": [
+  {
+   "text": "An artificial intelligence-based algorithm shall not be the",
+   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB77.pdf",
+   "read": "2026-12-21",
+   "note": "Section 12(1)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "third-party entity to perform an audit pursuant to this section.",
+   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB77.pdf",
+   "read": "2026-12-21",
+   "note": "Section 12(3)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "become operative on January 1, 2026.",
+   "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB77.pdf",
+   "read": "2026-12-21",
+   "note": "Section 17",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by Governor on June 4, 2025",
+   "url": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=58825",
+   "read": "2026-12-21",
+   "note": "The bill's history table",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "sections 3 to 11 in full (prior authorization time limits and forms)",
+  "the codified section numbers",
+  "the general effective date for the sections not made operative on January 1, 2026"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "The disclosure of AI use to the Department of Insurance, to providers, to enrollees and on the website.",
+  "The automated utilization management system open to audit by the Department at any time."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "The Department of Insurance may audit at any time and may hire a third party to do it; an audit is not required."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "denials",
+  "medical necessity",
+  "algorithm",
+  "disclosure"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "CA-SB1119",
+ "law": "California SB 1119, Adam's Law (Stats. 2026 ch. 190), Companion chatbots: children's safety; Bus. & Prof. Code 21810-21818",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2026-09-10",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "age assurance, enforcement, 22602 change",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "rule"
+  },
+  {
+   "date": "2027-07-01",
+   "what": "risk assessment and child-safety duties, crisis and records, ad and data limits (21812, 21812.5, 21813)",
+   "date_source": "quote"
+  },
+  {
+   "date": "2028-01-01",
+   "what": "interface testing with children and parents (then every two years); AG complaint mechanism",
+   "date_source": "quote"
+  },
+  {
+   "date": "2029-01-01",
+   "what": "first independent child safety audit (or before first offered, whichever later), then every two years; operators under $500M revenue exempt from the audit section until 2032-01-01",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Operators making companion chatbots available in California; most duties only where children may use them.",
+ "requires": [
+  "Child-safety risk assessment, public policy, crisis protocols, parent-set default limits, banned behaviors toward children.",
+  "Recurring audits by an independent third-party auditor; operator sends the AG a summary within 30 business days; a high-level summary posted on its website within 90 days."
+ ],
+ "audit": "YES: 'an audit conducted by an independent third-party auditor' (21810.5(b)); pay may not depend on the result",
+ "quotes": [
+  {
+   "text": "On or before January 1, 2029, or before an operator first makes",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "operative only if Assembly Bill 1405 of the 2025–26 Regular Session is not chaptered",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Within 30 business days of receiving an independent audit",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by Governor September 10, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall go into effect on January 1 next following a 90-day period",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+   "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "This section shall become operative on July 1, 2027.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+   "note": "Section 21812; sections 21812.5 and 21813 carry the same date",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "On or before January 1, 2028, and every two years thereafter",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+   "note": "The interface testing with children and parents",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "history tab",
+  "bill analysis",
+  "whether a referendum was filed against AB 1405"
+ ],
+ "claims_settled": [
+  {
+   "claim": "signed 2026-09-10",
+   "seen_on": "working notes",
+   "verdict": "CONFIRMED",
+   "why": "Status page."
+  },
+  {
+   "claim": "first audit by 2029-01-01 or before first offered, whichever later",
+   "seen_on": "working notes",
+   "verdict": "CONFIRMED",
+   "why": "21814, both versions."
+  },
+  {
+   "claim": "repeated about every two years",
+   "seen_on": "working notes",
+   "verdict": "CONFIRMED",
+   "why": "'every two years thereafter', plus before a risky substantial change."
+  },
+  {
+   "claim": "lead auditor certifies under penalty of perjury",
+   "seen_on": "working notes",
+   "verdict": "WRONG",
+   "why": "That version of 21814 operates only if AB 1405 is not chaptered; AB 1405 was chaptered 2026-09-09, so the operative version has no perjury certification."
+  },
+  {
+   "claim": "report to the Attorney General within 90 days",
+   "seen_on": "working notes",
+   "verdict": "WRONG",
+   "why": "A summary goes to the AG within 30 business days; 90 days is the deadline to post a summary on the operator's website."
+  },
+  {
+   "claim": "core duties operative 2027-07-01",
+   "seen_on": "working notes",
+   "verdict": "CONFIRMED",
+   "why": "21812, 21812.5, 21813; a blanket 2027-01-01 date is IMPRECISE."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "A documented child-safety risk assessment and a public child safety policy.",
+  "An audit by an independent third-party auditor; a summary to the Attorney General within 30 business days; a summary posted on the operator's site within 90 days."
+ ],
+ "independent_check": {
+  "level": "required",
+  "what": "An independent third-party child safety audit, first due by 2029-01-01, then every two years."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "companion chatbots",
+  "children",
+  "independent audit",
+  "third-party audit"
+ ],
+ "known_as": [],
+ "themes": [
+  "Independent audits and verifiers",
+  "Chatbots and AI-made content"
+ ]
+}

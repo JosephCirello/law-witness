@@ -1,0 +1,79 @@
+{
+ "id": "MD-HB1202",
+ "law": "Maryland Labor and Employment Article Section 3-717, Use of Facial Recognition Services - Prohibition (HB 1202 of 2020, Chapter 446 of the 2020 Laws of Maryland)",
+ "jurisdiction": "Maryland",
+ "status": {
+  "value": "in force",
+  "date": "2020-10-01",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2020-10-01",
+   "what": "The ban on creating a facial template in a job interview without the applicant's signed waiver",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Employers that use a facial recognition service during a job applicant's interview.",
+ "requires": [
+  "An employer may not use a facial recognition service to create a facial template during an applicant's interview unless the applicant consents by signing a waiver."
+ ],
+ "quotes": [
+  {
+   "text": "Effective Date(s): October 1, 2020",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1202?ys=2020RS",
+   "note": "Bill details page",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Enacted under Article II, Section 17(c) of the Maryland Constitution - Chapter 446",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1202?ys=2020RS",
+   "note": "Status line: became law without the Governor's signature; there is no signing date",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "5/08/2020",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1202?ys=2020RS",
+   "note": "Enactment date: the date cell of the Post Passage row carrying the status line above",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "technology during an interview by signing a waiver",
+   "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-717&enactments=false",
+   "note": "Section 3-717(c)(1)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The fiscal and policy note."
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Employer"
+ ],
+ "proof": [
+  "A waiver signed by the applicant, stating in plain language the applicant's name, the date of the interview, that the applicant consents to facial recognition during the interview, and whether the applicant read the waiver."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "Nobody outside the employer is required to check anything."
+ },
+ "standing": "law",
+ "topics": [
+  "facial recognition",
+  "job interview",
+  "hiring",
+  "waiver",
+  "applicants",
+  "AI"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in hiring"
+ ]
+}

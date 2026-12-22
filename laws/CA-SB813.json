@@ -1,0 +1,109 @@
+{
+ "id": "CA-SB813",
+ "law": "California SB 813 (2026): independent verification organizations for AI",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2026-09-09",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "the statute",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "rule"
+  },
+  {
+   "date": "2028-01-01",
+   "what": "the Government Operations Agency's deadline to set up the designation of independent verification organizations",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "AI auditors that seek the state's designation as an independent verification organization (IVO), and the Government Operations Agency that designates them. It requires no one to buy an audit.",
+ "requires": [
+  "An applicant submits its qualifications and the benchmarks, technologies, metrics and methodologies it proposes to use.",
+  "An IVO must be independent of the party assessed; it may be paid at market rates but not on terms that depend on its results.",
+  "The agency consults AI auditors and IVOs in carrying out the chapter."
+ ],
+ "audit": "this law designates the verifiers; it creates no duty to be audited",
+ "quotes": [
+  {
+   "text": "Approved by Governor September 09, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "On or before January 1, 2028, the agency shall do all of the following",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "conducts a covered audit on behalf of a third party",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+   "read": "2026-12-21",
+   "note": "From the definition of an AI auditor",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall not accept terms which condition any payment",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "benchmarks, technologies, metrics, and methodologies the IVO proposes using",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall go into effect on January 1 next following a 90-day period",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+   "read": "2026-12-21",
+   "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "Executive Order N-9-26, reported to move implementation to 2027-05-01 (read at the Governor's office on 2026-11-05, not re-read for this entry)",
+  "history tab",
+  "bill analysis"
+ ],
+ "claims_settled": [
+  {
+   "claim": "California requires frontier labs to have onsite independent evaluators",
+   "seen_on": "a senator's press release, as some read it",
+   "verdict": "WRONG",
+   "why": "SB 813 creates a designation and requires no one to be audited; the onsite-evaluator idea was a proposal under study, not law, in what was read."
+  }
+ ],
+ "applies_to": [
+  "AI auditor",
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "For a verifier: its qualifications and the benchmarks, technologies, metrics and methodologies it proposes to use.",
+  "Independence from the party assessed, and payment that does not depend on the result."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "It designates independent verifiers; it does not require anyone to hire one."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "independent verification organization",
+  "IVO",
+  "AI auditor",
+  "audit",
+  "designation"
+ ],
+ "known_as": [],
+ "themes": [
+  "Independent audits and verifiers"
+ ]
+}

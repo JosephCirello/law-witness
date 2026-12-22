@@ -1,0 +1,76 @@
+{
+ "id": "US-FDA-CDS-2026",
+ "law": "FDA guidance: Clinical Decision Support Software (docket FDA-2017-D-6569)",
+ "jurisdiction": "United States (FDA)",
+ "status": {
+  "value": "final guidance, nonbinding",
+  "date": "2026-01-29",
+  "note": "supersedes the version issued 2026-01-06",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-29",
+   "what": "FDA's current thinking from issue; guidance has no effective date",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Makers of clinical decision support software for health care professionals that might be a regulated device.",
+ "requires": [
+  "Nothing binding. Per FDA's 2026-03-11 town hall: enforcement discretion for software giving one clinically appropriate recommendation; 'time-critical' moved to criterion 4 with automation level and automation bias; the four statutory criteria unchanged."
+ ],
+ "quotes": [
+  {
+   "text": "Document issued on January 29, 2026.",
+   "url": "https://www.fda.gov/media/109618/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "issued on January 6, 2026 and re-issued on January 29, 2026",
+   "url": "https://www.fda.gov/media/191560/download",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "the January 6 version, so what changed between the two January issues is not known"
+ ],
+ "claims_settled": [
+  {
+   "claim": "issued January 6, 2026",
+   "seen_on": "a tracker",
+   "verdict": "OUT OF DATE",
+   "why": "First issue; superseded January 29, 2026."
+  },
+  {
+   "claim": "issued January 29, 2026",
+   "seen_on": "a tracker",
+   "verdict": "CONFIRMED",
+   "why": "Cover of the current document."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "Nothing binding: this is guidance, and it contains nonbinding recommendations."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "Guidance only."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "clinical decision support",
+  "medical devices",
+  "software",
+  "FDA"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in clinical care"
+ ]
+}

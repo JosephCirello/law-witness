@@ -1,0 +1,90 @@
+{
+ "id": "UT-HB452",
+ "law": "Utah HB 452 (2025), Laws of Utah 2025 ch. 269: mental health chatbots; Utah Code 13-72a and 58-60-118",
+ "jurisdiction": "Utah",
+ "status": {
+  "value": "signed",
+  "date": "2025-03-25",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-05-07",
+   "what": "all duties: disclosure, limits on selling or sharing user data, advertising limits, enforcement and the affirmative defense",
+   "date_source": "quote"
+  },
+  {
+   "date": "2026-05-06",
+   "what": "amended definitions and enforcement sections (13-72a-101 and 13-72a-204), as the code pages show",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Suppliers of mental health chatbots: generative AI offered to Utah users that is presented as, or would reasonably be taken as, mental health therapy.",
+ "requires": [
+  "The chatbot tells a Utah user it is AI and not a human before first use, after seven days away, and whenever asked.",
+  "The supplier may not sell or share a user's health information or input with third parties, apart from narrow exceptions, or use it to target advertising.",
+  "A supplier gains a defense in licensing actions if it keeps and follows a written safety policy, documents how the chatbot was built, and files the policy with the Division of Consumer Protection."
+ ],
+ "quotes": [
+  {
+   "text": "is an artificial intelligence technology and not a human",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
+   "read": "2026-12-21",
+   "note": "Utah Code 13-72a-203(1)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective 5/7/2025",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
+   "read": "2026-12-21",
+   "note": "The section's header",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "filed the policy with the division as described in Subsection (4)",
+   "url": "https://le.utah.gov/xcode/Title58/Chapter60/C58-60-S118_2025050720250507.html",
+   "read": "2026-12-21",
+   "note": "Utah Code 58-60-118(2)(c)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "3/25/2025 7:07 PM",
+   "url": "https://le.utah.gov/data/2025GS/HB0452.json",
+   "read": "2026-12-21",
+   "note": "The date of the 'Governor Signed' action in the bill's status data",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "the 2026 bill behind the amended sections",
+  "any Division of Consumer Protection rules or filing instructions"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "For the defense: a written policy filed with the Division of Consumer Protection.",
+  "For the defense: documentation of the foundation models, training data, privacy compliance and work on accuracy, reliability, fairness and safety.",
+  "The policy describes testing before release and regularly after, and regular objective reviews that may include internal or external audits."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "No outside check is required; the optional safety policy calls for regular objective reviews that may include external audits."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "mental health chatbot",
+  "chatbot",
+  "therapy",
+  "disclosure"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in mental health",
+  "Chatbots and AI-made content"
+ ]
+}

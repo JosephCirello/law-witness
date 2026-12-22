@@ -1,0 +1,16 @@
+# The Law Witness
+
+> US AI laws for hospitals, health insurers, AI developers, employers and AI auditors, read on government pages. It checks claims about a law against the law's own words, with the source link and the date read. Not legal advice. Built by Potestas AI.
+
+## For agents
+
+- [library.json](library.json): the whole library as one file: each law's status, dates (with where each date comes from), who it reaches, what it requires, what proof it asks for, whether it asks for an outside check, the law's own words with source URLs and read dates, what was not read, and claims already checked.
+- [laws/](laws/): one plain HTML page per law, with no script: dates, duties, proof, the law's own words with source links.
+- [agent-manifest.json](agent-manifest.json): the agent network (Worldwide Agentic Web MVP spec). The network is this folder plus `law_witness`.
+
+## Rules the Law Witness follows
+
+- A fact is only what the library holds. A law not in the library is NOT IN THE LIBRARY. It is built never to answer from memory, and each answer is checked against the library by fixed rules.
+- Quotation marks are only for a law's exact words. Everything else is a summary in the library's words.
+- Verdicts: CONFIRMED, WRONG, OUT OF DATE, IMPRECISE, CANNOT SETTLE, NOT IN THE LIBRARY.
+- A law can change after the date it was read. Follow the source link before acting.

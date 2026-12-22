@@ -1,0 +1,105 @@
+{
+ "id": "CA-SB243",
+ "law": "California SB 243 (Stats. 2025 ch. 677), Companion Chatbots; Bus. & Prof. Code 22601 to 22606",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2025-10-13",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-01-01",
+   "what": "not-human notice, suicide and self-harm protocol and its publication, duties toward users known to be minors, the notice that companion chatbots may not suit some minors, private right of action",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-01-01",
+   "what": "two 2026 laws change the chapter: SB 1119 (Stats. 2026 ch. 190) rewrites 22602 without subdivision (c), the duties toward known minors; SB 867 (Stats. 2026 ch. 189) adds 22604.5, a ban on toys that include a companion chatbot, until 2031-01-01",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; neither bill states a date of its own for these sections",
+   "date_source": "summary"
+  },
+  {
+   "date": "2027-07-01",
+   "what": "first yearly report to the Office of Suicide Prevention",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Operators, meaning anyone who makes a companion chatbot platform available to a user in California; customer-service bots, some video-game bots and voice-assistant speakers are excluded.",
+ "requires": [
+  "Tell users clearly that the chatbot is artificially generated and not human whenever a reasonable person could be misled.",
+  "Keep a protocol that prevents suicidal-ideation, suicide and self-harm content and refers at-risk users to crisis services, and publish its details on the operator's website; without one the chatbot may not engage users.",
+  "For users the operator knows are minors (until SB 1119's rewrite on 2027-01-01): disclose the AI, remind them at least every three hours to take a break, and take reasonable measures against sexually explicit material."
+ ],
+ "quotes": [
+  {
+   "text": "Approved by Governor October 13, 2025.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243",
+   "note": "Chaptered bill header, Chapter 677",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective January 1, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22603",
+   "note": "History note under Bus. & Prof. Code 22603: Added by Stats. 2025, Ch. 677, Sec. 1. (SB 243). Section 22603 is used because no 2026 bill touches it; the 22602 page will change on 2027-01-01",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Beginning July 1, 2027, an operator shall annually report to the office",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243",
+   "note": "22603(a)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall publish details on the protocol required by this subdivision",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243",
+   "note": "22602(b)(2)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The rest of SB 1119 beyond its amended 22602 and its definitions (the library holds it as CA-SB1119)",
+  "Whether any other 2026 bill adds a new section to chapter 22.6: the cross-reference of chaptered bills was checked for the six existing sections only",
+  "The Office of Suicide Prevention's page for the report",
+  "Committee analyses and the history tab"
+ ],
+ "claims_settled": [
+  {
+   "claim": "California SB 243 takes effect July 1, 2027",
+   "seen_on": "a law-firm page",
+   "verdict": "IMPRECISE",
+   "why": "Only the yearly report to the Office of Suicide Prevention starts July 1, 2027. The code's own note says the law is effective January 1, 2026."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "Details of the suicide and self-harm protocol, published on the operator's website.",
+  "From July 1, 2027, a yearly report to the Office of Suicide Prevention: the number of crisis-referral notices issued in the prior calendar year and the protocols for detecting and responding to suicidal ideation; the Office posts data from it."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No audit or outside review in this chapter; a person injured by a violation may sue (injunction, the greater of actual damages or $1,000 per violation, fees). The independent child safety audit belongs to SB 1119, a separate 2026 law."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "companion chatbots",
+  "chatbot",
+  "minors",
+  "suicide",
+  "self-harm"
+ ],
+ "known_as": [],
+ "themes": [
+  "Chatbots and AI-made content"
+ ]
+}

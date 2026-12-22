@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sample Clinic AI Desk: a demo site that asks the Law Witness</title>
+  <meta name="description" content="A made-up clinic's AI desk. Its assistant knows which AI tools the clinic uses and asks the Law Witness, another agent site, what the law says about them.">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="js/clinic.js"></script>
+  <script type="module" src="site.js"></script>
+</head>
+<body>
+  <header class="top">
+    <p class="kicker">A demo site &middot; the clinic is made up</p>
+    <h1>Sample Clinic AI Desk</h1>
+    <p class="lede">This page shows one agent site asking another. The clinic's assistant knows the clinic's AI tools. For anything about the law, it asks <a id="witness-link" href="https://law-witness.vercel.app/">The Law Witness</a>, with your agreement each time.</p>
+  </header>
+
+  <main>
+    <section aria-labelledby="tools-heading">
+      <h2 id="tools-heading">The AI tools this clinic uses</h2>
+      <table>
+        <thead><tr><th scope="col">Tool</th><th scope="col">What it does</th><th scope="col">Where</th></tr></thead>
+        <tbody id="tools-body"></tbody>
+      </table>
+      <p class="fine">The clinic, its tools and its locations are invented for this demo. The laws the Law Witness quotes are real.</p>
+    </section>
+
+    <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+      <h2 id="assistant-heading">Ask the AI Desk</h2>
+      <p>Ask what the law says about one of the clinic's AI tools. The assistant reads the clinic's list, then asks the Law Witness and gives you its verdict, the law's own words and the source link.</p>
+      <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. Before the assistant contacts the Law Witness, a card shows you where the request goes and how it starts, and you decide.</p>
+      <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still read the list above.</p>
+      <div id="agent-app">
+        <div data-ns-slot="header"></div>
+        <div class="assistant-panels">
+          <div data-ns-slot="chat"></div>
+          <div data-ns-slot="agents"></div>
+        </div>
+        <div data-ns-slot="settings"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>A demo for the Cognizant Open Agentic Web Challenge, built with <a href="https://law-witness.vercel.app/">The Law Witness</a> by <a href="https://potestasai.com">Potestas AI</a>. Not legal advice.</p>
+  </footer>
+</body>
+</html>

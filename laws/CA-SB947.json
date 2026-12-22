@@ -1,0 +1,107 @@
+{
+ "id": "CA-SB947",
+ "law": "California SB 947 (2025-2026 session), Chapter 859, Statutes of 2026: Employment: automated decision systems, adding Labor Code Part 5.5.5 (Sections 1520 to 1526.7)",
+ "jurisdiction": "California",
+ "status": {
+  "value": "signed",
+  "date": "2026-09-30",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-07-01",
+   "what": "The whole part: limits on automated decision systems in discipline and termination, human corroboration, the data description on request and the written post-use notice",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Employers in California, private and public, including labor contractors, that use an automated decision system in decisions about their employees.",
+ "requires": [
+  "An employer may not rely solely on an automated decision system to discipline or terminate an employee; if it relies primarily on the system's output, a human must corroborate the decision, and an output that cannot be corroborated may not be used.",
+  "An employer may not use such a system to break labor, safety or civil rights laws, to infer an employee's protected status, or to predict and punish workers for exercising legal rights.",
+  "When the system was primarily relied on, the employer must give a written post-use notice with the decision and, on request, a description of the employee's own data the system used."
+ ],
+ "quotes": [
+  {
+   "text": "This part shall become operative on July 1, 2027.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB947",
+   "note": "Labor Code 1526.7",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall not rely solely on an ADS when making a disciplinary or termination decision",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB947",
+   "note": "Labor Code 1522(b)(1). The same page carries the line Approved by Governor September 30, 2026",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Governor Newsom today signed the following legislation",
+   "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
+   "note": "SB 947 is in the list that follows",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Sep 30, 2026",
+   "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
+   "note": "Signing date: the date line of the Governor's page",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "The leginfo bill status and history pages: the browser met a CAPTCHA page, which I did not complete.",
+  "The Governor's signing message."
+ ],
+ "claims_settled": [
+  {
+   "claim": "California's new law on automated decision systems at work takes effect January 1, 2027",
+   "seen_on": "a search summary",
+   "verdict": "WRONG",
+   "why": "Its own text says the part becomes operative on July 1, 2027."
+  },
+  {
+   "claim": "California SB 947 limits the use of automated decision systems in hiring",
+   "seen_on": "a search summary",
+   "verdict": "WRONG",
+   "why": "The text covers discipline and termination of employees. Hiring is not in it."
+  }
+ ],
+ "applies_to": [
+  "Employer"
+ ],
+ "proof": [
+  "A written, plain-language, stand-alone post-use notice given when the employee is told of the decision: that the system was primarily relied on, that a human reviewed and corroborated it, who to contact, and that retaliation is barred.",
+  "On the employee's request, a meaningful, objective description of the employee's own data used by the system.",
+  "In an enforcement case the employer must show it did not primarily rely on the system or that it complied."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside checker; the corroborating human is directed by the employer. The Labor Commissioner and public prosecutors enforce, with a $500 civil penalty per violation."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "automated decision systems",
+  "ADS",
+  "employment",
+  "discipline",
+  "termination",
+  "firing",
+  "workers",
+  "robo bosses"
+ ],
+ "known_as": [
+  {
+   "name": "No Robo Bosses Act",
+   "in_the_law": false
+  }
+ ],
+ "themes": [
+  "AI in hiring",
+  "Automated decisions in general"
+ ]
+}

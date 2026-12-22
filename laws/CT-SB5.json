@@ -1,0 +1,122 @@
+{
+ "id": "CT-SB5",
+ "law": "Connecticut Substitute Senate Bill No. 5 (2026), Public Act No. 26-15, An Act Concerning Online Safety: Sections 7 to 14 (automated employment-related decision technology) and Section 26 (layoff notices)",
+ "jurisdiction": "Connecticut",
+ "status": {
+  "value": "signed",
+  "date": "2026-05-27",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-10-01",
+   "what": "Sections 7 to 14 and 26 take effect: use of the technology is no defense to an employment discrimination complaint, and an employer filing a federal layoff notice must say whether the layoffs relate to AI",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-10-01",
+   "what": "The disclosure and written-notice duties apply to technology deployed on or after this date, as does the developer's duty to give the deployer information",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-07-01",
+   "what": "Section 33: a Department of Consumer Protection pilot that approves up to five independent verification organizations for AI models, running until 2030-06-30 (read in full by the reader; not among the quotes here)",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Persons doing business in Connecticut that deploy automated employment-related decision technology on employees or job applicants in the state, and the developers of that technology.",
+ "requires": [
+  "A deployer must make sure employees and applicants are told in plain language when they are interacting with the technology, and must give a written notice before an employment decision made with it.",
+  "The developer must give the deployer the information the deployer needs for those duties, and may take the duties over by contract.",
+  "Using the technology is not a defense to an employment discrimination complaint, and an employer filing a federal mass-layoff notice must disclose whether the layoffs relate to its use of AI."
+ ],
+ "quotes": [
+  {
+   "text": "Effective October 1, 2026",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+   "note": "Effective-date tag on Sections 7 to 14 and 26",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "a deployer who, on or after October 1, 2027, deploys",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+   "note": "Sections 9 and 10: when the disclosure and notice duties bite",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "5/27/2026",
+   "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5",
+   "note": "Signing date: the date cell of the Bill History row reading Signed by the Governor. The PDF's last line reads Approved May 27, 2026",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "provide to such employee or applicant a written notice disclosing",
+   "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+   "note": "Section 10",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "Sections 1 to 6, 16 to 25, 27 to 32 and 34 to 39 of the 74-page act, beyond a keyword search and the section headings. Sections 7 to 15, 26 and 33 were read in full.",
+  "The Office of Legislative Research summary and the bill analysis."
+ ],
+ "claims_settled": [
+  {
+   "claim": "Connecticut's 2026 AI act was signed on June 2, 2026",
+   "seen_on": "a search summary",
+   "verdict": "WRONG",
+   "why": "The legislature's bill history and the act itself give May 27, 2026. Summaries give four different dates."
+  },
+  {
+   "claim": "Connecticut's rules on AI in employment take effect in October 2027",
+   "seen_on": "a search summary",
+   "verdict": "IMPRECISE",
+   "why": "The employment sections take effect October 1, 2026. The disclosure and notice duties attach to technology deployed on or after October 1, 2027."
+  }
+ ],
+ "applies_to": [
+  "Employer",
+  "AI developer or vendor",
+  "AI auditor"
+ ],
+ "proof": [
+  "Plain-language disclosure to each employee or applicant who interacts with the technology, unless that would be obvious to a reasonable person.",
+  "Written notice before the decision: that the technology is deployed, its purpose and the nature of the decision, its trade name, the categories of personal data analysed and how they are assessed, the data sources, and the deployer's contact information.",
+  "If trade-secret information is withheld, a notice saying so and why; and, with a federal layoff notice to the Labor Department, a statement of whether the layoffs relate to AI or another technological change."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "No outside audit is required of employers; the commission or a court may consider evidence of anti-bias testing. Separately, Section 33 sets up a state pilot of independent verification organizations for AI models from 2027-07-01."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "employment",
+  "hiring",
+  "automated employment-related decision technology",
+  "notice",
+  "layoffs",
+  "independent verification organization",
+  "online safety"
+ ],
+ "known_as": [
+  {
+   "name": "CART Act",
+   "in_the_law": false
+  },
+  {
+   "name": "Connecticut Artificial Intelligence Responsibility and Transparency Act",
+   "in_the_law": false
+  }
+ ],
+ "themes": [
+  "AI in hiring",
+  "Independent audits and verifiers"
+ ]
+}

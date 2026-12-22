@@ -1,0 +1,99 @@
+{
+ "id": "IN-HEA1271",
+ "law": "Indiana HEA 1271 (2026), Payment of health claims, P.L. 88-2026, new IC 27-1-52",
+ "jurisdiction": "Indiana",
+ "status": {
+  "value": "signed",
+  "date": "2026-03-04",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-07-01",
+   "what": "every section",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Health insurers, HMOs, dental PPO plans and their contractors, and providers; not Medicaid or Medicaid managed care.",
+ "requires": [
+  "No automated tool, AI included, as the sole basis to downcode a claim on medical necessity without human review of the record (Sec. 9(a)).",
+  "Providers may not submit claims through such tools without human review (9(b)).",
+  "Insurers disclose AI use in prior-authorization denials and downcoding (9(c)); reason codes, criteria and a 180-day appeal for downcoded claims."
+ ],
+ "quotes": [
+  {
+   "text": "as the sole basis to downcode a claim based on medical necessity",
+   "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/HB1271.07.ENRS.pdf",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "An insurer must disclose in an easily accessible and readable manner",
+   "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/HB1271.07.ENRS.pdf",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "EFFECTIVE JULY 1, 2026",
+   "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/HB1271.07.ENRS.pdf",
+   "note": "The effective-date tag on each of the act's 16 sections",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "HEA 1271 Payment of health claims 3/2/2026 3/9/2026 3/4/2026",
+   "url": "https://www.in.gov/gov/newsroom/2026-bill-watch/",
+   "note": "The Governor's bill watch table; its columns are the date received, the due date for action, and the date signed",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "iga.in.gov bill details page (needs JavaScript)"
+ ],
+ "claims_settled": [
+  {
+   "claim": "only requires disclosure",
+   "seen_on": "Site H",
+   "verdict": "WRONG",
+   "why": "Sec. 9(a) bars AI-only medical-necessity downcoding and 9(b) restricts providers; disclosure is only 9(c)."
+  },
+  {
+   "claim": "limits AI-only downcoding of claims",
+   "seen_on": "Sites F and G",
+   "verdict": "CONFIRMED",
+   "why": "Sec. 9(a), medical-necessity downcoding without record review."
+  },
+  {
+   "claim": "insurers must report the number of AI prior-authorization denials to the commissioner",
+   "seen_on": "a trade summary",
+   "verdict": "WRONG",
+   "why": "No such duty in the enrolled text."
+  }
+ ],
+ "applies_to": [
+  "Health insurer or reviewer",
+  "Hospital or clinic"
+ ],
+ "proof": [
+  "Human review of the medical record before a medical-necessity downcode.",
+  "Disclosure of AI use in prior-authorization denials and downcoding; reason codes and the clinical criteria on each downcoded claim."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is named."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "health insurance",
+  "claims",
+  "downcoding",
+  "prior authorization"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

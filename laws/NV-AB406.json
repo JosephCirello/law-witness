@@ -1,0 +1,88 @@
+{
+ "id": "NV-AB406",
+ "law": "Nevada AB 406 (2025), Statutes of Nevada 2025 ch. 283: AI in mental and behavioral health care",
+ "jurisdiction": "Nevada",
+ "status": {
+  "value": "signed",
+  "date": "2025-06-05",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-06-05",
+   "what": "in effect for adopting regulations and other preparation",
+   "date_source": "quote"
+  },
+  {
+   "date": "2025-07-01",
+   "what": "all duties and prohibitions",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Licensed mental and behavioral health providers in Nevada, anyone who operates or provides an AI system offered to people in Nevada, and public schools.",
+ "requires": [
+  "A mental or behavioral health provider may not use an AI system in giving care directly to a patient; AI is allowed for administrative support such as scheduling, records, billing and session notes.",
+  "The provider independently reviews the accuracy of anything an AI system produces for billing or session notes.",
+  "An AI provider may not offer a system programmed to deliver professional mental health care, or say or imply that it can."
+ ],
+ "quotes": [
+  {
+   "text": "shall not use an artificial intelligence",
+   "url": "https://www.leg.state.nv.us/Statutes/83rd2025/Stats202515.html",
+   "read": "2026-12-21",
+   "note": "Chapter 283, section 8, subsection 1",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "provider of mental and behavioral health care shall independently review the",
+   "url": "https://www.leg.state.nv.us/Statutes/83rd2025/Stats202515.html",
+   "read": "2026-12-21",
+   "note": "Section 8, subsection 4",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "On July 1, 2025, for all other purposes.",
+   "url": "https://www.leg.state.nv.us/Statutes/83rd2025/Stats202515.html",
+   "read": "2026-12-21",
+   "note": "Section 10",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Section 10 effective June 5, 2025.",
+   "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/FillSelectedBillTab?selectedTab=Overview&billKey=12575",
+   "read": "2026-12-21",
+   "note": "The bill's overview on the legislature's site; its history row 'Approved by the Governor' is dated June 5, 2025",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "the codified NRS sections",
+  "any regulations adopted under the act"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Hospital or clinic",
+  "AI developer or vendor"
+ ],
+ "proof": [
+  "The provider's own accuracy review of AI output used for billing and session notes; no record of that review is named."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check of providers is required; the state may investigate and seek penalties up to $15,000 per violation."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "mental health",
+  "behavioral health",
+  "therapy",
+  "chatbot"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in mental health"
+ ]
+}

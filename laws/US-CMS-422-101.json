@@ -1,0 +1,110 @@
+{
+ "id": "US-CMS-422-101",
+ "law": "Medicare Advantage medical necessity decisions: 42 CFR 422.101(c) and 422.566(d), final rule CMS-4201-F (88 FR 22120)",
+ "jurisdiction": "United States (CMS)",
+ "status": {
+  "value": "final rule",
+  "date": "2023-04-12",
+  "note": "the date it was published in the Federal Register",
+  "date_source": "summary"
+ },
+ "effective": [
+  {
+   "date": "2023-06-05",
+   "what": "the final rule's regulations take effect",
+   "date_source": "quote"
+  },
+  {
+   "date": "2024-01-01",
+   "what": "the rule applies to Medicare Advantage coverage beginning on this date",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Medicare Advantage organizations deciding whether a Medicare-covered item or service is medically necessary.",
+ "requires": [
+  "A plan decides medical necessity from Medicare's coverage criteria and the individual enrollee's medical history, physician recommendations and clinical notes.",
+  "Before a plan issues a fully or partly adverse medical necessity decision, a physician or other appropriate health professional reviews it."
+ ],
+ "quotes": [
+  {
+   "text": "MA organizations must make medical necessity determinations based on all of the following:",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-C/section-422.101",
+   "read": "2026-12-21",
+   "note": "42 CFR 422.101(c)(1)(i)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "must be reviewed by a physician or other appropriate health care professional",
+   "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-M/section-422.566",
+   "read": "2026-12-21",
+   "note": "42 CFR 422.566(d)",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "These regulations are effective on June 5, 2023.",
+   "url": "https://www.federalregister.gov/documents/full_text/html/2023/04/12/2023-07115.html",
+   "read": "2026-12-21",
+   "note": "The final rule's DATES section",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "algorithms or artificial intelligence alone cannot be used as the basis to deny admission",
+   "url": "https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf",
+   "read": "2026-12-21",
+   "note": "CMS's FAQ memo of February 6, 2024, question 2: guidance, not regulation",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "warning": "The regulation's text never uses the words algorithm or artificial intelligence. What is said about AI comes from the rule's preamble and from CMS's memo of February 6, 2024, which is guidance, not regulation.",
+ "read_at_source": "yes",
+ "not_read": [
+  "42 CFR 422.137 and 422.138 (the utilization management committee, prior authorization)",
+  "later Medicare Advantage rules, including an amendment at 90 FR 15910 (April 2025)",
+  "the rule's preamble in full"
+ ],
+ "claims_settled": [
+  {
+   "claim": "42 CFR 422.101 bans Medicare Advantage plans from using AI to deny care",
+   "seen_on": "trackers",
+   "verdict": "IMPRECISE",
+   "why": "The regulation names no AI or algorithm. It requires decisions on the individual's circumstances and a clinician's review of a denial; CMS guidance says AI alone cannot be the basis to deny an admission."
+  }
+ ],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "Where a plan uses its own internal coverage criteria: the criteria posted publicly, with a summary of the evidence, the sources and the rationale.",
+  "No record of an algorithm or of the reviewer's check is named in the sections read."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "The required reviewer is the plan's own physician or health professional; no one outside is named."
+ },
+ "standing": "law",
+ "topics": [
+  "Medicare Advantage",
+  "CMS",
+  "federal",
+  "medical necessity",
+  "algorithm",
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "denials",
+  "prior authorization"
+ ],
+ "known_as": [
+  {
+   "name": "CMS-4201-F",
+   "in_the_law": true
+  },
+  {
+   "name": "Medicare Advantage rule",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

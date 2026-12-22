@@ -1,0 +1,102 @@
+{
+ "id": "CA-CRD-ADS",
+ "law": "California Civil Rights Council, Modifications to Employment Regulations Regarding Automated-Decision Systems (Fair Employment and Housing Act regulations): 2 CCR 11008.1 adopted and 19 sections from 11008 to 11079 amended; OAL Matter 2025-0515-01",
+ "jurisdiction": "California",
+ "status": {
+  "value": "final rule",
+  "date": "2025-06-27",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-10-01",
+   "what": "All of the adopted and amended sections",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Employers with five or more employees, employment agencies, labor organizations and apprenticeship programs, and anyone acting as their agent, that use an automated-decision system for hiring, promotion or other employment benefits.",
+ "requires": [
+  "It is unlawful to use an automated-decision system or selection criteria that discriminate against an applicant or employee on a protected basis; evidence of anti-bias testing, or the lack of it, is named as relevant to the claim or the defense.",
+  "Personnel and employment records, expressly including selection criteria and automated-decision system data, must be kept for four years.",
+  "The existing rules on recruitment, applications, interviews, medical inquiries and disability testing apply when the step is done through an automated-decision system, and an accommodation may be needed."
+ ],
+ "quotes": [
+  {
+   "text": "The effective date of the regulations is October 1, 2025.",
+   "url": "https://calcivilrights.ca.gov/civilrightscouncil/rulemaking-actions/",
+   "note": "Council's rulemaking page, under the automated-decision systems heading",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "were filed with the Secretary of State on June 27, 2025",
+   "url": "https://calcivilrights.ca.gov/civilrightscouncil/rulemaking-actions/",
+   "note": "Same paragraph: approved by the Office of Administrative Law and filed",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "the regulations were approved on June 27, 2025",
+   "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/",
+   "note": "Council press release of June 30, 2025",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "maintain employment records, including automated-decision data, for a minimum of four years",
+   "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/",
+   "note": "The agency's own summary of the record rule in 2 CCR 11013(c)",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "Final Text PDF pages 13 to 29, 31 to 35 and 37 to 39. Pages 1 to 12, 30 and 36 were read as page images, because the PDF is a scan with no text layer.",
+  "The codified text on the official California Code of Regulations site (govt.westlaw.com/calregs): not opened.",
+  "The Final Statement of Reasons (256 pages): keyword-searched only.",
+  "Notice of Approval PDF beyond pages 1 and 2 (also a scan)."
+ ],
+ "claims_settled": [
+  {
+   "claim": "California's civil rights rules require employers to run bias audits of automated-decision systems",
+   "seen_on": "a search summary",
+   "verdict": "CANNOT SETTLE",
+   "why": "In the pages read, anti-bias testing is named only as evidence, not ordered. The scanned final text was read in part, so the rest is not ruled out."
+  }
+ ],
+ "applies_to": [
+  "Employer"
+ ],
+ "proof": [
+  "Keep applications, personnel records, selection criteria and automated-decision system data for four years from the making of the record or the personnel action, whichever is later.",
+  "After notice of a complaint, keep the relevant records, including automated-decision system data, until the complaint and related proceedings are over.",
+  "Anti-bias testing is not ordered, but its quality, efficacy, recency, scope, results and the response to them are named as relevant evidence."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "No outside audit is required; anti-bias testing or similar proactive efforts, or their absence, count as evidence, and the rule does not say who must do them."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "employment",
+  "hiring",
+  "automated-decision systems",
+  "discrimination",
+  "anti-bias testing",
+  "records",
+  "FEHA",
+  "Civil Rights Council"
+ ],
+ "known_as": [
+  {
+   "name": "FEHA automated-decision systems regulations",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "AI in hiring"
+ ]
+}

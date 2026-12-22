@@ -1,0 +1,76 @@
+{
+ "id": "OK-HB3675",
+ "law": "Oklahoma HB 3675 (2026): health insurance, review agents, AI in adverse determinations (not enacted)",
+ "jurisdiction": "Oklahoma",
+ "status": {
+  "value": "not enacted",
+  "date": "2026-02-11",
+  "note": "its last action: referred to the Rules committee",
+  "date_source": "quote"
+ },
+ "effective": [],
+ "covers": "It would have reached review agents for health insurance. It is in the library because it is described as enacted; it was not.",
+ "requires": [
+  "Nothing: the bill was not enacted. Its last action was a referral to the House Rules committee."
+ ],
+ "quotes": [
+  {
+   "text": "Health insurance; review agents; artificial intelligence system; adverse determinations; effective date.",
+   "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3675&Session=2600",
+   "read": "2026-12-21",
+   "note": "The bill's title on the legislature's page",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "First Reading 115 02/02/2026 H",
+   "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3675&Session=2600",
+   "read": "2026-12-21",
+   "note": "The history row: action, journal page, date, chamber",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Referred to Rules 324 02/11/2026 H",
+   "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3675&Session=2600",
+   "read": "2026-12-21",
+   "note": "The last history row: action, journal page, date, chamber",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "warning": "A law-firm summary describes this bill as enacted. The legislature's own page shows a first reading and a referral to committee, and nothing after.",
+ "read_at_source": "yes",
+ "not_read": [
+  "the introduced bill's text",
+  "any other Oklahoma bill on the subject"
+ ],
+ "claims_settled": [
+  {
+   "claim": "Oklahoma enacted HB 3675, limiting AI in insurers' adverse determinations",
+   "seen_on": "a law-firm summary",
+   "verdict": "WRONG",
+   "why": "The legislature's page shows a first reading on 2026-02-02 and a referral to the Rules committee on 2026-02-11, and nothing after: no vote and no approval."
+  }
+ ],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "Nothing enacted."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "Nothing enacted."
+ },
+ "standing": "not enacted",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "adverse determination",
+  "review agents",
+  "not enacted"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

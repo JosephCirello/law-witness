@@ -1,0 +1,113 @@
+{
+ "id": "UT-AIPA",
+ "law": "Utah Artificial Intelligence Policy Act (SB 149, 2024; Utah Code 13-72) with the disclosure duty moved by SB 226 (2025) to Utah Code 13-77",
+ "jurisdiction": "Utah",
+ "status": {
+  "value": "in force",
+  "date": "2024-05-01",
+  "note": "SB 226 and SB 332 (2025) moved the chapter 72 repeal from 2025-05-01 to 2027-07-01; disclosure duties now in ch. 13-77, effective 2025-05-07",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-05-07",
+   "what": "current disclosure duties (ch. 13-77)",
+   "date_source": "quote"
+  },
+  {
+   "date": "2027-07-01",
+   "what": "chapter 72 (the Policy Act) repealed unless extended; prefiled 2027 bills HB 54 and HB 65 touch the date",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "People in state-licensed or certified occupations, health care included, when they use generative AI.",
+ "requires": [
+  "Prominently disclose generative AI in high-risk interactions (collecting health, financial or biometric data; medical, mental health, legal or financial advice): spoken at the start of a spoken interaction, written before a written one.",
+  "Fines up to $2,500 per violation."
+ ],
+ "quotes": [
+  {
+   "text": "prominently disclose when an individual receiving services is interacting with generative artificial intelligence",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77-S103.html",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "verbally at the start of a verbal interaction",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77-S103.html",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Artificial Intelligence Policy Act, is repealed July 1, 2027.",
+   "url": "https://le.utah.gov/xcode/Title63I/Chapter2/63I-2-S213.html",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Artificial Intelligence Policy Act (Effective 5/1/2024)",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter72/13-72.html",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Required disclosures. (Effective 5/7/2025)",
+   "url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77-S103.html",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "SB 149 (2024) text",
+  "SB 226 and SB 332 status pages",
+  "prefiled 2027 bills HB 54 and HB 65",
+  "a full search for a repeal date on ch. 13-77",
+  "ch. 13-72a (AI mental health applications)"
+ ],
+ "claims_settled": [
+  {
+   "claim": "repealed May 1, 2025",
+   "seen_on": "older summaries",
+   "verdict": "OUT OF DATE",
+   "why": "Moved to July 1, 2027 by SB 226 and SB 332."
+  },
+  {
+   "claim": "disclosure duty at Utah Code 13-75",
+   "seen_on": "older summaries",
+   "verdict": "OUT OF DATE",
+   "why": "Renumbered; now 13-77."
+  }
+ ],
+ "applies_to": [
+  "Hospital or clinic"
+ ],
+ "proof": [
+  "The disclosure itself: spoken at the start of a spoken interaction, written before a written one."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check is named."
+ },
+ "standing": "law",
+ "topics": [
+  "generative AI",
+  "artificial intelligence",
+  "disclosure",
+  "licensed professions",
+  "health care"
+ ],
+ "known_as": [
+  {
+   "name": "Utah AI Policy Act",
+   "in_the_law": true
+  },
+  {
+   "name": "AIPA",
+   "in_the_law": true
+  }
+ ],
+ "themes": [
+  "Telling patients about AI"
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "TX-SB815",
+ "law": "Texas SB 815 (2025), Acts 2025 ch. 989; Insurance Code 4201.156",
+ "jurisdiction": "Texas",
+ "status": {
+  "value": "signed",
+  "date": "2025-06-20",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-09-01",
+   "what": "the act takes effect",
+   "date_source": "quote"
+  },
+  {
+   "date": "2026-01-01",
+   "what": "it applies only to utilization review for a health benefit plan delivered, issued or renewed on or after this date",
+   "date_source": "summary"
+  }
+ ],
+ "covers": "Utilization review agents reviewing for health benefit plans under Insurance Code chapter 4201.",
+ "requires": [
+  "A utilization review agent may not use an automated decision system (an algorithm, including one that uses AI) to make an adverse determination, in whole or in part.",
+  "Such systems may still be used for administrative support and fraud detection.",
+  "A notice of adverse determination describes the screening criteria and review procedures used, and their source."
+ ],
+ "quotes": [
+  {
+   "text": "automated decision system to make, wholly or partly, an adverse",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+   "read": "2026-12-21",
+   "note": "Section 4201.156(a), enrolled text; the line ends before the word 'determination'",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "This Act takes effect September 1, 2025.",
+   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+   "read": "2026-12-21",
+   "note": "Section 5",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Signed by the Governor",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB815",
+   "read": "2026-12-21",
+   "note": "The bill history row dated 06/20/2025",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "06/20/2025",
+   "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB815",
+   "read": "2026-12-21",
+   "note": "The date cell of the 'Signed by the Governor' row",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "Department of Insurance rules or bulletins under the act",
+  "the rest of chapter 4201"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "The notice of an adverse determination: the principal reasons, the clinical basis, the screening criteria and their source, and the appeal procedure.",
+  "The agent's use of an automated decision system open to audit and inspection by the Insurance Commissioner at any time."
+ ],
+ "independent_check": {
+  "level": "optional",
+  "what": "The Commissioner of Insurance may audit and inspect at any time; an audit is not required."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "denials",
+  "medical necessity",
+  "automated decision system",
+  "adverse determination"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

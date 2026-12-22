@@ -1,0 +1,91 @@
+{
+ "id": "IL-HB2472",
+ "law": "Illinois HB 2472, Public Act 103-0656; Managed Care Reform and Patient Rights Act, 215 ILCS 134",
+ "jurisdiction": "Illinois",
+ "status": {
+  "value": "signed",
+  "date": "2024-07-19",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2025-01-01",
+   "what": "the whole act, including the clinical-peer rule and the registration duties for programs using algorithmic automated processes",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Health care plans and other utilization review programs in Illinois that use an algorithmic automated process in utilization review for medical necessity.",
+ "requires": [
+  "Even when an algorithmic automated process is used, only a clinical peer makes an adverse determination based on medical necessity, and only a clinical peer reviews an appeal.",
+  "Programs using such a process use objective, evidence-based criteria that meet URAC or NCQA utilization management accreditation requirements.",
+  "Licensed, board-certified physicians set every criterion the automated process uses and verify that it gives results consistent with them."
+ ],
+ "quotes": [
+  {
+   "text": "clinical peer makes any adverse determination based on medical",
+   "url": "https://www.ilga.gov/documents/legislation/PublicActs/103/103-0656.htm",
+   "read": "2026-12-21",
+   "note": "215 ILCS 134/45(i); the line ends before the word 'necessity'",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective Date January 1, 2025",
+   "url": "https://ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB2472.html",
+   "read": "2026-12-21",
+   "note": "The bill status row dated 7/19/2024",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Governor Approved",
+   "url": "https://ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB2472.html",
+   "read": "2026-12-21",
+   "note": "The bill status row dated 7/19/2024",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "7/19/2024",
+   "url": "https://ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB2472.html",
+   "read": "2026-12-21",
+   "note": "The date cell shared by the 'Governor Approved' and 'Effective Date' rows",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "the parts of the act on billing forms, network adequacy and prior authorization penalties",
+  "the current compiled 215 ILCS 134",
+  "any Department of Insurance rule or bulletin"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "Registration of the utilization review program with the Department of Insurance every 2 years, with proof of current accreditation.",
+  "Proof, at each registration and renewal, that the automated process's criteria meet the URAC or NCQA requirements.",
+  "Written policies and procedures showing physician-set criteria and a program integrity system for checking the automated process."
+ ],
+ "independent_check": {
+  "level": "required",
+  "what": "Accreditation of the review program to an outside body's standards (URAC, NCQA or another authorized accreditor), proven to the Department of Insurance at registration. This accredits the program; it is not an audit of the AI itself."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "denials",
+  "medical necessity",
+  "algorithmic automated process",
+  "clinical peer",
+  "accreditation",
+  "URAC",
+  "NCQA"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

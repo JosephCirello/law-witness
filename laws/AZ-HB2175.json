@@ -1,0 +1,92 @@
+{
+ "id": "AZ-HB2175",
+ "law": "Arizona HB 2175 (2025), Laws 2025 ch. 165; A.R.S. 20-3103 and 20-3407",
+ "jurisdiction": "Arizona",
+ "status": {
+  "value": "signed",
+  "date": "2025-05-12",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-06-30",
+   "what": "both duties: the medical director's review of claim denials and of prior authorization denials (the act says 'from and after June 30, 2026')",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Health care insurers, through their medical director, when they deny a provider's claim or prior authorization request on medical necessity.",
+ "requires": [
+  "Before a claim or a prior authorization is denied for medical necessity, the insurer's medical director reviews that denial individually.",
+  "The medical director uses independent medical judgment and may not rely only on a recommendation from any other source."
+ ],
+ "quotes": [
+  {
+   "text": "may not rely solely on recommendations from any other source",
+   "url": "https://www.azleg.gov/ars/20/03103.htm",
+   "read": "2026-12-21",
+   "note": "A.R.S. 20-3103, claim denials; the same words are in 20-3407",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "the medical director shall individually review the denial",
+   "url": "https://www.azleg.gov/ars/20/03407.htm",
+   "read": "2026-12-21",
+   "note": "A.R.S. 20-3407, prior authorization denials",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "APPROVED BY THE GOVERNOR MAY 12, 2025.",
+   "url": "https://www.azleg.gov/legtext/57leg/1R/laws/0165.htm",
+   "read": "2026-12-21",
+   "note": "The last lines of the chaptered act",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "June 30, 2026.",
+   "url": "https://www.azleg.gov/legtext/57leg/1R/laws/0165.htm",
+   "read": "2026-12-21",
+   "note": "Section 3, effective date: 'This act is effective from and after' this date",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "warning": "The enacted text never uses the words 'artificial intelligence' or 'algorithm'. It bars relying solely on any other source. It is widely described as an AI law; the text does not say so.",
+ "read_at_source": "yes",
+ "not_read": [
+  "the definitions of health care insurer and medical director elsewhere in Title 20",
+  "any Department of Insurance rule or bulletin"
+ ],
+ "claims_settled": [
+  {
+   "claim": "Arizona HB 2175 bans AI from denying claims",
+   "seen_on": "trackers",
+   "verdict": "IMPRECISE",
+   "why": "The enacted text names no AI or algorithm: it requires the medical director's own review and bars relying solely on any other source."
+  }
+ ],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "No record or filing is named in what was read."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "The reviewer is the insurer's own medical director; no one outside is named."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "denials",
+  "medical necessity",
+  "medical director",
+  "claims"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

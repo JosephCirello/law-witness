@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "law_witness",
+      "front_man": "law_witness",
+      "aliases": [
+        "law_witness"
+      ],
+      "url": "law_witness"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

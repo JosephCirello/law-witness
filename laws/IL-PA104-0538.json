@@ -1,0 +1,114 @@
+{
+ "id": "IL-PA104-0538",
+ "law": "Illinois Public Act 104-0538 (SB 315): frontier AI safety, with an annual independent audit",
+ "jurisdiction": "Illinois",
+ "status": {
+  "value": "signed",
+  "date": "2026-07-06",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "the Act; from this date transparency reports say how far third-party evaluators were involved",
+   "date_source": "quote"
+  },
+  {
+   "date": "2028-01-01",
+   "what": "the annual independent audit (or 90 days after a developer first qualifies as a large frontier developer, whichever is later)",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Frontier developers (models trained with more than 10^26 operations); the audit duty falls on large frontier developers, those with more than $500,000,000 in annual gross revenue with affiliates.",
+ "requires": [
+  "A large frontier developer retains a third party every year to perform an independent audit of its compliance.",
+  "The auditor must have demonstrated competence, including people with technical expertise in the safety of frontier models; payment may not depend on the audit's result.",
+  "Transparency reports state how far third-party evaluators were involved."
+ ],
+ "audit": "YES: 'shall annually retain a third party to perform an independent audit', from 2028-01-01",
+ "quotes": [
+  {
+   "text": "This Act takes effect January 1, 2027.",
+   "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall annually retain a third party to perform an independent audit",
+   "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Beginning on January 1, 2028 or 90 days after a developer first qualifies",
+   "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall not condition any payment or the amount of any payment",
+   "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "annual gross revenues in excess of $500,000,000 in the preceding calendar year",
+   "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "7/06/2026 Senate Governor Approved",
+   "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=315&GAID=18&DocTypeID=SB&LegId=157797&SessionID=114",
+   "read": "2026-12-21",
+   "note": "The General Assembly's bill status for SB 315",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "the penalty provisions (a figure of $3 million per violation seen elsewhere was not found in the text read; that figure is New York's)",
+  "any 2026 trailer amendment"
+ ],
+ "claims_settled": [
+  {
+   "claim": "the audit duty starts when the Act does, on January 1, 2027",
+   "seen_on": "secondary summaries",
+   "verdict": "WRONG",
+   "why": "The Act takes effect 2027-01-01; the annual independent audit begins 2028-01-01 or 90 days after a developer first qualifies, whichever is later."
+  },
+  {
+   "claim": "a penalty of $3 million per violation",
+   "seen_on": "working notes",
+   "verdict": "CANNOT SETTLE",
+   "why": "Not found in the text read; the penalty provisions were not read in full. New York's RAISE Act carries a $3M figure."
+  }
+ ],
+ "applies_to": [
+  "AI developer or vendor",
+  "AI auditor"
+ ],
+ "proof": [
+  "An annual independent audit by a third party, from 2028.",
+  "Transparency reports that say how far third-party evaluators were involved, from 2027."
+ ],
+ "independent_check": {
+  "level": "required",
+  "what": "An annual independent audit by a third party with demonstrated competence, paid without regard to the result, from 2028-01-01."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "frontier models",
+  "AI safety",
+  "independent audit",
+  "third-party audit",
+  "third-party evaluators",
+  "SB 315"
+ ],
+ "known_as": [],
+ "themes": [
+  "Independent audits and verifiers",
+  "Frontier AI developers"
+ ]
+}

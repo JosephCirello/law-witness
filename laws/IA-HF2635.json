@@ -1,0 +1,76 @@
+{
+ "id": "IA-HF2635",
+ "law": "Iowa HF 2635 (2026), 2026 Iowa Acts ch. 1087; Iowa Code 514F.8",
+ "jurisdiction": "Iowa",
+ "status": {
+  "value": "signed",
+  "date": "2026-05-13",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2026-07-01",
+   "what": "the act, including the AI rule for prior authorization (the date is from the legislature's bill history; the AI section carries no date of its own)",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Utilization review organizations, including health carriers reviewing for their own health benefit plans.",
+ "requires": [
+  "A utilization review organization may use an AI-based algorithm or system for the first review of a prior authorization request.",
+  "For a request based on medical necessity, that algorithm or system may not be the sole basis for a decision to deny, delay or downgrade it."
+ ],
+ "quotes": [
+  {
+   "text": "artificial intelligence-based algorithm or system as the sole basis for the utilization review",
+   "url": "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1087.pdf",
+   "read": "2026-12-21",
+   "note": "Section 2",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved May 13, 2026",
+   "url": "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1087.pdf",
+   "read": "2026-12-21",
+   "note": "The last line of the chapter",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Effective date: 07/01/2026.",
+   "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF2635&ga=91",
+   "read": "2026-12-21",
+   "note": "The bill's description line",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "partly",
+ "not_read": [
+  "divisions II to IV in full (peer review, exemptions, Medicaid managed care)",
+  "Iowa Code chapters 505 and 507B, which hold the remedies"
+ ],
+ "claims_settled": [],
+ "applies_to": [
+  "Health insurer or reviewer"
+ ],
+ "proof": [
+  "No record or filing is named in what was read."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "No outside check of AI use is named; the Insurance Commissioner enforces through existing remedies."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI",
+  "health insurance",
+  "utilization review",
+  "prior authorization",
+  "denials",
+  "medical necessity",
+  "algorithm"
+ ],
+ "known_as": [],
+ "themes": [
+  "AI in health insurance decisions"
+ ]
+}

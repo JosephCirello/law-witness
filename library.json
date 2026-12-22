@@ -1,0 +1,4706 @@
+{
+ "about": "The Law Witness library: US AI laws read on government pages. Each quote carries its url and the date read. Not legal advice.",
+ "read_dates": [
+  "2026-12-21"
+ ],
+ "recheck": {
+  "date": "2026-12-22",
+  "quotes": 191,
+  "confirmed": 191,
+  "changed": 0
+ },
+ "changes": [
+  {
+   "date": "2026-12-21",
+   "what": "The library opened: 22 laws from 11 states, New York City and the FDA, each read on a government page."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Every quote was fetched again at its source and found, word for word."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Every date now names where it comes from: the law's own words, or a quoted rule such as California's constitutional start date."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Seven more laws on AI in health insurance decisions were added (Arizona, Illinois, Iowa, Maryland, Nebraska, Texas, Washington), each read at its legislature's site."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Five more were added: the federal Medicare Advantage rule on medical necessity decisions, Colorado's insurance algorithm law and its regulation, Texas SB 1188 on AI in health records, Nevada's and Utah's laws on AI in mental health."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Two entries were added for bills described as AI laws that are not: Connecticut SB 10 (enacted with no AI provision) and Oklahoma HB 3675 (not enacted). They are kept apart from the laws that reach you."
+  },
+  {
+   "date": "2026-12-21",
+   "what": "Twelve more laws were added, for AI developers and for employers: California SB 53, AB 489, SB 243, the AI Transparency Act, the privacy agency's automated-decision rules, the civil rights rules on hiring tools and SB 947; Illinois HB 3773 and its video interview act; Maryland's facial recognition interview law; Connecticut's 2026 act; Alabama SB 63."
+  }
+ ],
+ "roles": [
+  "Hospital or clinic",
+  "Health insurer or reviewer",
+  "AI developer or vendor",
+  "Employer",
+  "AI auditor"
+ ],
+ "themes": [
+  "AI in health insurance decisions",
+  "Telling patients about AI",
+  "AI in clinical care",
+  "AI in mental health",
+  "Independent audits and verifiers",
+  "Frontier AI developers",
+  "Automated decisions in general",
+  "AI in hiring",
+  "Chatbots and AI-made content"
+ ],
+ "laws": [
+  {
+   "id": "AL-SB63",
+   "law": "Alabama SB 63 (2026 Regular Session), Act No. 2026-589: limits on artificial intelligence in health benefit plan coverage determinations",
+   "jurisdiction": "Alabama",
+   "status": {
+    "value": "signed",
+    "date": "2026-04-16",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-10-01",
+     "what": "all duties",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Health benefit plan providers in Alabama (insurers, HMOs, nonprofit health care service plans and other issuers) and their internal or contracted utilization review units, when they use AI on prior authorization requests.",
+   "requires": [
+    "AI used to decide medical necessity on prior authorization must rest on the enrollee's own medical history and clinical circumstances, must not rely on a group dataset and must not discriminate.",
+    "A decision to deny, delay or modify a prior authorization on medical necessity must always be made by a licensed physician or other competent health care professional.",
+    "The plan must disclose its AI use in its written policies and procedures, have the AI and its outcomes reviewed periodically, and keep patient data to its stated purpose."
+   ],
+   "quotes": [
+    {
+     "text": "Approved Date and Time 4-16-2026",
+     "url": "https://arc-sos.state.al.us/cgi/actdetail.mbr/detail?page=act&year=2026&act=589",
+     "note": "Alabama Secretary of State act record; the same page reads ACT NUMBER 2026 - 589, Bill Number S - 63, Signed by Governor Yes; the time 9:00 AM follows after non-breaking spaces",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This act shall become effective on October 1, 2026.",
+     "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB63-enr.pdf",
+     "note": "Section 2 of the enrolled act",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall certify annually to the department that the artificial intelligence",
+     "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB63-enr.pdf",
+     "note": "Section 1(b)(2)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "based on reasonable reliance upon internal policies,",
+     "url": "https://alaleg.gov/files/pdf/SearchableInstruments/2026RS/SB63-enr.pdf",
+     "note": "Section 1(c)(4): the attestation that satisfies subsections (b) and (c)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "Any Alabama Department of Insurance rule under subsection (e)",
+    "Where the act sits in the Code of Alabama (the act names no code section)",
+    "The fiscal note"
+   ],
+   "claims_settled": [
+    {
+     "claim": "Alabama SB 63 was enacted on April 17, 2026",
+     "seen_on": "a bill tracker's listing",
+     "verdict": "IMPRECISE",
+     "why": "The Governor approved it on 4-16-2026, by the Secretary of State's record; the Legislature's history logs it as enacted on 4/17."
+    },
+    {
+     "claim": "Alabama SB 63 bars AI from relying solely on a group dataset",
+     "seen_on": "a search summary",
+     "verdict": "OUT OF DATE",
+     "why": "That was the wording as introduced. The enrolled act drops the word solely: the AI must not rely on a group dataset."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "A yearly certification to the Alabama Department of Insurance that the AI does not rely on a group dataset, is fairly and equitably applied and does not discriminate.",
+    "Prominent written disclosure of AI use in the plan's utilization review policies and procedures.",
+    "An attestation by an authorized representative of the plan, which the act says satisfies these requirements; a response within 30 days if the Department sends notice of an alleged violation."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is required: the plan certifies and attests for itself, relying on its own policies and its vendors; the Department of Insurance may investigate when it has reasonable grounds."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "health benefit plan",
+    "prior authorization",
+    "utilization review",
+    "denials",
+    "medical necessity"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "AZ-HB2175",
+   "law": "Arizona HB 2175 (2025), Laws 2025 ch. 165; A.R.S. 20-3103 and 20-3407",
+   "jurisdiction": "Arizona",
+   "status": {
+    "value": "signed",
+    "date": "2025-05-12",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-06-30",
+     "what": "both duties: the medical director's review of claim denials and of prior authorization denials (the act says 'from and after June 30, 2026')",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Health care insurers, through their medical director, when they deny a provider's claim or prior authorization request on medical necessity.",
+   "requires": [
+    "Before a claim or a prior authorization is denied for medical necessity, the insurer's medical director reviews that denial individually.",
+    "The medical director uses independent medical judgment and may not rely only on a recommendation from any other source."
+   ],
+   "quotes": [
+    {
+     "text": "may not rely solely on recommendations from any other source",
+     "url": "https://www.azleg.gov/ars/20/03103.htm",
+     "read": "2026-12-21",
+     "note": "A.R.S. 20-3103, claim denials; the same words are in 20-3407",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "the medical director shall individually review the denial",
+     "url": "https://www.azleg.gov/ars/20/03407.htm",
+     "read": "2026-12-21",
+     "note": "A.R.S. 20-3407, prior authorization denials",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "APPROVED BY THE GOVERNOR MAY 12, 2025.",
+     "url": "https://www.azleg.gov/legtext/57leg/1R/laws/0165.htm",
+     "read": "2026-12-21",
+     "note": "The last lines of the chaptered act",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "June 30, 2026.",
+     "url": "https://www.azleg.gov/legtext/57leg/1R/laws/0165.htm",
+     "read": "2026-12-21",
+     "note": "Section 3, effective date: 'This act is effective from and after' this date",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "warning": "The enacted text never uses the words 'artificial intelligence' or 'algorithm'. It bars relying solely on any other source. It is widely described as an AI law; the text does not say so.",
+   "read_at_source": "yes",
+   "not_read": [
+    "the definitions of health care insurer and medical director elsewhere in Title 20",
+    "any Department of Insurance rule or bulletin"
+   ],
+   "claims_settled": [
+    {
+     "claim": "Arizona HB 2175 bans AI from denying claims",
+     "seen_on": "trackers",
+     "verdict": "IMPRECISE",
+     "why": "The enacted text names no AI or algorithm: it requires the medical director's own review and bars relying solely on any other source."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "No record or filing is named in what was read."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "The reviewer is the insurer's own medical director; no one outside is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials",
+    "medical necessity",
+    "medical director",
+    "claims"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "CA-AB1405",
+   "law": "California AB 1405 (Stats. 2026 ch. 178), AI Auditor Registry; Gov. Code 11549.82 and following",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2026-09-09",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "the statute",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "rule"
+    },
+    {
+     "date": "2029-01-01",
+     "what": "registry at GovOps due; no one may offer, sell or conduct a covered AI audit unless registered",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Anyone offering, selling or conducting a 'covered AI audit' (assessing an AI system's controls for compliance with state law) in California.",
+   "requires": [
+    "Register; file a standard operating procedure naming the standards used and the basis for any accuracy claim.",
+    "Independence rules, 10-year records, a signed and dated statement of compliance to the auditee; registration number on all audit advertising. CPAs under AICPA standards deemed compliant on report and independence."
+   ],
+   "audit": "this law regulates the auditors themselves",
+   "quotes": [
+    {
+     "text": "Beginning January 1, 2029",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1405",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "a person shall not offer, sell, or conduct a covered AI audit unless",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1405",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by Governor September 09, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1405",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall go into effect on January 1 next following a 90-day period",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+     "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "history tab",
+    "how Executive Order N-9-26's acceleration (the Governor's office gave 2027-12-01 for implementation) sits against the statute's 2029-01-01 date"
+   ],
+   "claims_settled": [
+    {
+     "claim": "AI auditor registry, registration mandatory from 2029",
+     "seen_on": "working notes",
+     "verdict": "CONFIRMED",
+     "why": "Gov. Code 11549.82.5."
+    }
+   ],
+   "applies_to": [
+    "AI auditor"
+   ],
+   "proof": [
+    "Auditors register with the state and file a standard operating procedure naming the standards they use and the basis for any accuracy claim.",
+    "Records kept 10 years; a signed and dated statement of compliance given to the party audited; the registration number on all audit advertising."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "This law sets rules for the auditors themselves."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI audit",
+    "auditor registry",
+    "independent auditor"
+   ],
+   "known_as": [],
+   "themes": [
+    "Independent audits and verifiers"
+   ]
+  },
+  {
+   "id": "CA-AB1979",
+   "law": "California AB 1979 (Stats. 2026 ch. 854), Health care services: artificial intelligence; Bus. & Prof. Code 22758.5, Civ. Code 56.05, 56.06",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2026-09-30",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "all duties",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "rule"
+    }
+   ],
+   "covers": "Health facilities, clinics, physician and group practice offices; a business offering a 'health care chatbot' to consumers is treated as a provider of health care under the medical privacy law.",
+   "requires": [
+    "Keep licensed providers' independent judgment when AI decision support informs care.",
+    "AI may not independently perform a licensed clinical function, nor direct unlicensed staff to. Documentation tools without professional judgment exempt. Enforced by the medical boards."
+   ],
+   "audit": "none",
+   "quotes": [
+    {
+     "text": "Independently perform any clinical function that is required by law",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "retains the ability to exercise independent professional judgment",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1979",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Chaptered by Secretary of State - Chapter 854, Statutes of 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260AB1979",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by Governor September 30, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1979",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall go into effect on January 1 next following a 90-day period",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+     "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "history tab",
+    "bill analysis"
+   ],
+   "claims_settled": [
+    {
+     "claim": "dated 2027-01-01: AI may not perform licensed care on its own",
+     "seen_on": "a newsletter",
+     "verdict": "CONFIRMED",
+     "why": "Date by the constitutional default; the ban binds the named facility types, not every AI use."
+    }
+   ],
+   "applies_to": [
+    "Hospital or clinic",
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "No record or audit is named in the entry. Enforced by the medical boards."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "health care",
+    "licensed clinical functions",
+    "chatbots",
+    "clinical decision support"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in clinical care"
+   ]
+  },
+  {
+   "id": "CA-AB3030",
+   "law": "California AB 3030 (Stats. 2024 ch. 848): Health and Safety Code 1339.75",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2024-09-28",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-01-01",
+     "what": "all duties",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Health facilities, clinics and physician offices using generative AI to write patient communications about clinical information (not scheduling or billing).",
+   "requires": [
+    "A disclaimer that generative AI wrote it (top of letters and emails; on screen throughout chat and video; spoken at start and end of audio), and how to reach a human.",
+    "Exempt if a licensed or certified human provider read and reviewed it."
+   ],
+   "quotes": [
+    {
+     "text": "the disclaimer shall appear prominently at the beginning of each communication",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB3030",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "read and reviewed by a human licensed or certified health care provider",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB3030",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective January 1, 2025.",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1339.75",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by Governor September 28, 2024.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240AB3030",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "any 2026 bill amending the section"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Hospital or clinic"
+   ],
+   "proof": [
+    "The disclaimer itself on each AI-written clinical message, with how to reach a human.",
+    "Or, for the exemption: that a licensed or certified provider read and reviewed the message."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "generative AI",
+    "artificial intelligence",
+    "patient communications",
+    "disclaimer"
+   ],
+   "known_as": [],
+   "themes": [
+    "Telling patients about AI"
+   ]
+  },
+  {
+   "id": "CA-AB489",
+   "law": "California AB 489 (Stats. 2025 ch. 615), Health Advice From Artificial Intelligence; Bus. & Prof. Code 4999.8 and 4999.9",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2025-10-11",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "what": "all duties",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Any person or entity that develops or deploys an AI or generative AI system, program or device whose advertising or functionality uses terms, letters or phrases implying a health care license.",
+   "requires": [
+    "An AI system's advertising or functions may not use a term, letter or phrase that indicates or implies the care, advice, reports or assessments come from a natural person who holds a health care license.",
+    "The existing bans on unlicensed use of protected health care titles can be enforced against whoever develops or deploys such a system; each use of a prohibited term is a separate violation, and the licensing boards may seek an injunction."
+   ],
+   "quotes": [
+    {
+     "text": "Approved by Governor October 11, 2025.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+     "note": "Chaptered bill header, Chapter 615",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective January 1, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=4999.9",
+     "note": "History note under Bus. & Prof. Code 4999.9: Added by Stats. 2025, Ch. 615, Sec. 1. (AB 489)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall be enforceable against a person or entity who develops or deploys a system",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+     "note": "4999.9(b)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Each use of a prohibited term, letter, or phrase shall constitute a separate violation",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB489",
+     "note": "4999.9(d)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The individual title-protection sections of Division 2 that this law makes enforceable against AI developers and deployers",
+    "Bus. & Prof. Code 125.5, the injunction power it cites",
+    "The definitions it borrows: Government Code 11546.45.5 and 11549.64",
+    "Committee analyses and the history tab"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "AI developer or vendor",
+    "Hospital or clinic"
+   ],
+   "proof": [
+    "No record or filing is named in what was read."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is required; the health care licensing boards and enforcement agencies police it and may seek an injunction or restraining order."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health care license",
+    "chatbot",
+    "implying a license",
+    "health advice",
+    "nurse",
+    "doctor"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in clinical care"
+   ]
+  },
+  {
+   "id": "CA-AB853",
+   "law": "California AI Transparency Act as amended by AB 853 (Stats. 2025 ch. 674), SB 1000 (Stats. 2026 ch. 861) and AB 2713 (Stats. 2026 ch. 856); Bus. & Prof. Code 22757 to 22757.6 (first enacted by SB 942, Stats. 2024 ch. 291)",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2025-10-13",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-08-02",
+     "what": "the chapter becomes operative: duties on covered providers, the makers of generative AI systems",
+     "date_source": "quote"
+    },
+    {
+     "date": "2026-09-30",
+     "what": "SB 1000's changes, an urgency statute effective at once: the one-million-user threshold is removed from the definition of covered provider, the tool is renamed a disclosure verification tool, the manifest-disclosure option is dropped, and falsely claiming a system is assistive technology is barred",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "duties on large online platforms (22757.3.1, in AB 2713's wording) and on GenAI hosting platforms (22757.3.2)",
+     "date_source": "summary"
+    },
+    {
+     "date": "2028-01-01",
+     "what": "duties on capture device manufacturers, for devices first produced for sale in the state on or after that date (22757.3.3)",
+     "date_source": "summary"
+    },
+    {
+     "date": "2029-01-01",
+     "what": "the exemption for GenAI systems designed mainly as assistive technology ends",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Anyone who creates, codes or otherwise produces a generative AI system that is publicly accessible in California (covered providers), plus their licensees, large online platforms, sites that host downloadable models, and makers of cameras, phones and recorders.",
+   "requires": [
+    "A covered provider must offer a free, public disclosure verification tool that lets a user check whether image, video or audio content was made or altered by its system.",
+    "To the extent technically feasible it must put a hard-to-remove latent disclosure in that content: the provider's name, the system and version, the time and date, a unique identifier, and whether the system created or altered it.",
+    "When it licenses the system it must tell the licensee of these duties, and within 72 hours of learning a licensee broke the disclosure it must end the license or give notice; unresolved cases are reported to the Attorney General."
+   ],
+   "quotes": [
+    {
+     "text": "Approved by Governor October 13, 2025.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853",
+     "note": "AB 853 chaptered header, Chapter 674",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This chapter shall become operative on August 2, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB853",
+     "note": "Bus. & Prof. Code 22757.6 as amended by AB 853 sec. 6; the code page for 22757.6 reads the same",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall make available a disclosure verification tool at no cost to the user",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.2",
+     "note": "22757.2(a) as it stands today",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective September 30, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.2",
+     "note": "History note: Amended by Stats. 2026, Ch. 861, Sec. 3. (SB 1000)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The SB 942 (2024) bill page itself; the chapter was read as it stands today on the code pages and in the three amending bills",
+    "Any Attorney General page for the licensee-report mechanism",
+    "Committee analyses and history tabs"
+   ],
+   "claims_settled": [
+    {
+     "claim": "the AI Transparency Act applies only to providers with more than one million monthly users",
+     "seen_on": "summaries written before September 30, 2026",
+     "verdict": "OUT OF DATE",
+     "why": "SB 1000, an urgency statute effective September 30, 2026, removed the one-million-user threshold from the definition of a covered provider."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "The latent disclosure carried in each piece of content, and the public disclosure verification tool.",
+    "A report to the Attorney General of a licensee's noncompliance; the licensee tells the provider within 96 hours which fix it chose.",
+    "For large online platforms from 2027: a user interface that shows whether provenance data or a digital signature is attached to content."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No audit or outside review is required; the Attorney General, a city attorney or a county counsel may sue for $5,000 per violation, each day counting separately ($50,000 for a false assistive-technology claim, until 2029)."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "generative AI",
+    "AI Transparency Act",
+    "SB 942",
+    "watermark",
+    "provenance",
+    "latent disclosure",
+    "detection tool"
+   ],
+   "known_as": [
+    {
+     "name": "AI Transparency Act",
+     "in_the_law": true
+    },
+    {
+     "name": "SB 942",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Chatbots and AI-made content"
+   ]
+  },
+  {
+   "id": "CA-CCPA-ADMT",
+   "law": "California Privacy Protection Agency regulations on cybersecurity audits, risk assessments and automated decisionmaking technology (ADMT); Cal. Code Regs. tit. 11, 7120 to 7124, 7150 to 7157, 7200 to 7222 (OAL matter 2025-0808-04)",
+   "jurisdiction": "California",
+   "status": {
+    "value": "final rule",
+    "date": "2025-09-22",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "what": "the regulations take effect; a risk assessment is required before starting any new covered processing",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "ADMT duties (pre-use notice, opt-out or human appeal, access) for a business that uses ADMT for a significant decision",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-12-31",
+     "what": "risk assessments finished for processing begun before 2026-01-01 that continues after it",
+     "date_source": "summary"
+    },
+    {
+     "date": "2028-04-01",
+     "what": "first filing of risk assessment information with the Agency (assessments done in 2026 and 2027); first cybersecurity audit report and certification for businesses with 2026 revenue over $100 million",
+     "date_source": "summary"
+    },
+    {
+     "date": "2029-04-01",
+     "what": "first cybersecurity audit report for businesses with 2027 revenue between $50 million and $100 million",
+     "date_source": "summary"
+    },
+    {
+     "date": "2030-04-01",
+     "what": "first cybersecurity audit report for businesses with 2028 revenue under $50 million",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Businesses under the California Consumer Privacy Act that use ADMT to make significant decisions about consumers (lending, housing, education, employment or pay, healthcare services), do other high-risk processing of personal information, or meet the size tests for a cybersecurity audit.",
+   "requires": [
+    "Before using ADMT for a significant decision, give consumers a pre-use notice, let them opt out (or offer an appeal to a human reviewer who can overturn the decision), and on request explain the logic and the outcome for them.",
+    "Do and document a risk assessment before any covered high-risk processing, including using ADMT for significant decisions or training it on personal information; review it at least every three years and update it within 45 days of a material change.",
+    "A business that makes ADMT available to another business must hand over the facts that business needs for its own risk assessment; larger data processors must also complete a yearly cybersecurity audit."
+   ],
+   "quotes": [
+    {
+     "text": "On September 22, 2025, the regulations were approved by the Office of Administrative Law",
+     "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+     "note": "Agency rulemaking page, Status of the Proposal",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective Date: January 1, 2026",
+     "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+     "note": "Agency rulemaking page",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "requirements of this Article no later than January 1, 2027",
+     "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+     "note": "Section 7200(b), Article 11; the Agency's current consolidated text reads the same",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "The auditor may be internal or external to the business",
+     "url": "https://cppa.ca.gov/regulations/pdf/ccpa_updates_cyber_risk_admt_appr_text.pdf",
+     "note": "Section 7122(a)(2)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The rest of the 127-page approved text outside sections 7001(e), 7001(ddd), 7120 to 7124, 7150 to 7157 and 7200 to 7222 (the updates to the older rules and the insurance article were skimmed only)",
+    "The Final Statement of Reasons and its appendices",
+    "The official California Code of Regulations site; the text was read on the Agency's own PDFs"
+   ],
+   "claims_settled": [
+    {
+     "claim": "the regulations were approved on September 23, 2025",
+     "seen_on": "a search summary",
+     "verdict": "IMPRECISE",
+     "why": "The Agency's page says the Office of Administrative Law approved them on September 22, 2025. The 23rd is the date of the Agency's announcement."
+    },
+    {
+     "claim": "businesses with revenue between $50 million and $100 million owe their first cybersecurity audit report by April 1, 2027",
+     "seen_on": "a law-firm page",
+     "verdict": "WRONG",
+     "why": "The regulation's section 7121 gives April 1, 2029 for that tier, as read in the Agency's approved text; that line is not among the quotes here."
+    }
+   ],
+   "applies_to": [
+    "Employer",
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "A risk assessment report for each covered activity, kept for as long as the processing continues or five years after completion, whichever is later, and produced to the Agency or the Attorney General within 30 days of a request.",
+    "A yearly filing with the Agency of risk assessment counts and categories, with an executive's attestation under penalty of perjury (first due April 1, 2028).",
+    "A cybersecurity audit report with the auditor's signed statement of independence, and a yearly certification of completion to the Agency signed by an executive under penalty of perjury; audit documents kept five years.",
+    "The pre-use notice and the answers given to consumers' access requests."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "A yearly cybersecurity audit is required, but the auditor may be internal or external so long as they are independent of the security program; risk assessments are done by the business itself and may include outside parties; the Agency or the Attorney General can demand the reports."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "automated decisionmaking",
+    "ADMT",
+    "CCPA",
+    "privacy",
+    "risk assessment",
+    "cybersecurity audit",
+    "employment",
+    "opt-out"
+   ],
+   "known_as": [
+    {
+     "name": "CCPA ADMT regulations",
+     "in_the_law": true
+    },
+    {
+     "name": "ADMT regulations",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Automated decisions in general",
+    "AI in hiring"
+   ]
+  },
+  {
+   "id": "CA-CRD-ADS",
+   "law": "California Civil Rights Council, Modifications to Employment Regulations Regarding Automated-Decision Systems (Fair Employment and Housing Act regulations): 2 CCR 11008.1 adopted and 19 sections from 11008 to 11079 amended; OAL Matter 2025-0515-01",
+   "jurisdiction": "California",
+   "status": {
+    "value": "final rule",
+    "date": "2025-06-27",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-10-01",
+     "what": "All of the adopted and amended sections",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Employers with five or more employees, employment agencies, labor organizations and apprenticeship programs, and anyone acting as their agent, that use an automated-decision system for hiring, promotion or other employment benefits.",
+   "requires": [
+    "It is unlawful to use an automated-decision system or selection criteria that discriminate against an applicant or employee on a protected basis; evidence of anti-bias testing, or the lack of it, is named as relevant to the claim or the defense.",
+    "Personnel and employment records, expressly including selection criteria and automated-decision system data, must be kept for four years.",
+    "The existing rules on recruitment, applications, interviews, medical inquiries and disability testing apply when the step is done through an automated-decision system, and an accommodation may be needed."
+   ],
+   "quotes": [
+    {
+     "text": "The effective date of the regulations is October 1, 2025.",
+     "url": "https://calcivilrights.ca.gov/civilrightscouncil/rulemaking-actions/",
+     "note": "Council's rulemaking page, under the automated-decision systems heading",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "were filed with the Secretary of State on June 27, 2025",
+     "url": "https://calcivilrights.ca.gov/civilrightscouncil/rulemaking-actions/",
+     "note": "Same paragraph: approved by the Office of Administrative Law and filed",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "the regulations were approved on June 27, 2025",
+     "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/",
+     "note": "Council press release of June 30, 2025",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "maintain employment records, including automated-decision data, for a minimum of four years",
+     "url": "https://calcivilrights.ca.gov/2025/06/30/civil-rights-council-secures-approval-for-regulations-to-protect-against-employment-discrimination-related-to-artificial-intelligence/",
+     "note": "The agency's own summary of the record rule in 2 CCR 11013(c)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "Final Text PDF pages 13 to 29, 31 to 35 and 37 to 39. Pages 1 to 12, 30 and 36 were read as page images, because the PDF is a scan with no text layer.",
+    "The codified text on the official California Code of Regulations site (govt.westlaw.com/calregs): not opened.",
+    "The Final Statement of Reasons (256 pages): keyword-searched only.",
+    "Notice of Approval PDF beyond pages 1 and 2 (also a scan)."
+   ],
+   "claims_settled": [
+    {
+     "claim": "California's civil rights rules require employers to run bias audits of automated-decision systems",
+     "seen_on": "a search summary",
+     "verdict": "CANNOT SETTLE",
+     "why": "In the pages read, anti-bias testing is named only as evidence, not ordered. The scanned final text was read in part, so the rest is not ruled out."
+    }
+   ],
+   "applies_to": [
+    "Employer"
+   ],
+   "proof": [
+    "Keep applications, personnel records, selection criteria and automated-decision system data for four years from the making of the record or the personnel action, whichever is later.",
+    "After notice of a complaint, keep the relevant records, including automated-decision system data, until the complaint and related proceedings are over.",
+    "Anti-bias testing is not ordered, but its quality, efficacy, recency, scope, results and the response to them are named as relevant evidence."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "No outside audit is required; anti-bias testing or similar proactive efforts, or their absence, count as evidence, and the rule does not say who must do them."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "employment",
+    "hiring",
+    "automated-decision systems",
+    "discrimination",
+    "anti-bias testing",
+    "records",
+    "FEHA",
+    "Civil Rights Council"
+   ],
+   "known_as": [
+    {
+     "name": "FEHA automated-decision systems regulations",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "AI in hiring"
+   ]
+  },
+  {
+   "id": "CA-SB1119",
+   "law": "California SB 1119, Adam's Law (Stats. 2026 ch. 190), Companion chatbots: children's safety; Bus. & Prof. Code 21810-21818",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2026-09-10",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "age assurance, enforcement, 22602 change",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "rule"
+    },
+    {
+     "date": "2027-07-01",
+     "what": "risk assessment and child-safety duties, crisis and records, ad and data limits (21812, 21812.5, 21813)",
+     "date_source": "quote"
+    },
+    {
+     "date": "2028-01-01",
+     "what": "interface testing with children and parents (then every two years); AG complaint mechanism",
+     "date_source": "quote"
+    },
+    {
+     "date": "2029-01-01",
+     "what": "first independent child safety audit (or before first offered, whichever later), then every two years; operators under $500M revenue exempt from the audit section until 2032-01-01",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Operators making companion chatbots available in California; most duties only where children may use them.",
+   "requires": [
+    "Child-safety risk assessment, public policy, crisis protocols, parent-set default limits, banned behaviors toward children.",
+    "Recurring audits by an independent third-party auditor; operator sends the AG a summary within 30 business days; a high-level summary posted on its website within 90 days."
+   ],
+   "audit": "YES: 'an audit conducted by an independent third-party auditor' (21810.5(b)); pay may not depend on the result",
+   "quotes": [
+    {
+     "text": "On or before January 1, 2029, or before an operator first makes",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "operative only if Assembly Bill 1405 of the 2025–26 Regular Session is not chaptered",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Within 30 business days of receiving an independent audit",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB1119",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by Governor September 10, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall go into effect on January 1 next following a 90-day period",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+     "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This section shall become operative on July 1, 2027.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+     "note": "Section 21812; sections 21812.5 and 21813 carry the same date",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "On or before January 1, 2028, and every two years thereafter",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB1119",
+     "note": "The interface testing with children and parents",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "history tab",
+    "bill analysis",
+    "whether a referendum was filed against AB 1405"
+   ],
+   "claims_settled": [
+    {
+     "claim": "signed 2026-09-10",
+     "seen_on": "working notes",
+     "verdict": "CONFIRMED",
+     "why": "Status page."
+    },
+    {
+     "claim": "first audit by 2029-01-01 or before first offered, whichever later",
+     "seen_on": "working notes",
+     "verdict": "CONFIRMED",
+     "why": "21814, both versions."
+    },
+    {
+     "claim": "repeated about every two years",
+     "seen_on": "working notes",
+     "verdict": "CONFIRMED",
+     "why": "'every two years thereafter', plus before a risky substantial change."
+    },
+    {
+     "claim": "lead auditor certifies under penalty of perjury",
+     "seen_on": "working notes",
+     "verdict": "WRONG",
+     "why": "That version of 21814 operates only if AB 1405 is not chaptered; AB 1405 was chaptered 2026-09-09, so the operative version has no perjury certification."
+    },
+    {
+     "claim": "report to the Attorney General within 90 days",
+     "seen_on": "working notes",
+     "verdict": "WRONG",
+     "why": "A summary goes to the AG within 30 business days; 90 days is the deadline to post a summary on the operator's website."
+    },
+    {
+     "claim": "core duties operative 2027-07-01",
+     "seen_on": "working notes",
+     "verdict": "CONFIRMED",
+     "why": "21812, 21812.5, 21813; a blanket 2027-01-01 date is IMPRECISE."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "A documented child-safety risk assessment and a public child safety policy.",
+    "An audit by an independent third-party auditor; a summary to the Attorney General within 30 business days; a summary posted on the operator's site within 90 days."
+   ],
+   "independent_check": {
+    "level": "required",
+    "what": "An independent third-party child safety audit, first due by 2029-01-01, then every two years."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "companion chatbots",
+    "children",
+    "independent audit",
+    "third-party audit"
+   ],
+   "known_as": [],
+   "themes": [
+    "Independent audits and verifiers",
+    "Chatbots and AI-made content"
+   ]
+  },
+  {
+   "id": "CA-SB1120",
+   "law": "California SB 1120 (Stats. 2024 ch. 879): Health and Safety Code 1367.01, Insurance Code 10123.135",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2024-09-28",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-01-01",
+     "what": "all duties",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Health plans and disability insurers (and their contractors) using AI or algorithms in utilization review.",
+   "requires": [
+    "The tool decides on the patient's own clinical history, not only group data; no discrimination; open to regulator audit; disclosed in policies; periodically reviewed.",
+    "Only a licensed physician or competent licensed professional may deny, delay or modify care on medical necessity."
+   ],
+   "quotes": [
+    {
+     "text": "does not supplant health care provider decisionmaking",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB1120",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall not deny, delay, or modify health care services",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB1120",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by Governor September 28, 2024.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202320240SB1120",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective January 1, 2025.",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=HSC&sectionNum=1367.01",
+     "note": "Health and Safety Code 1367.01, as amended by Stats. 2024, Ch. 879 (SB 1120)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "the text from subdivision (k)(5) onward (page cut off)",
+    "any 2026 amendment taking effect in 2027"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "The tool is open to audit by the regulator, disclosed in the plan's written policies, and reviewed periodically."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "The regulator may audit; no outside auditor is required."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "health insurance",
+    "utilization review",
+    "physicians make the decision",
+    "medical necessity"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "CA-SB243",
+   "law": "California SB 243 (Stats. 2025 ch. 677), Companion Chatbots; Bus. & Prof. Code 22601 to 22606",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2025-10-13",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "what": "not-human notice, suicide and self-harm protocol and its publication, duties toward users known to be minors, the notice that companion chatbots may not suit some minors, private right of action",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "two 2026 laws change the chapter: SB 1119 (Stats. 2026 ch. 190) rewrites 22602 without subdivision (c), the duties toward known minors; SB 867 (Stats. 2026 ch. 189) adds 22604.5, a ban on toys that include a companion chatbot, until 2031-01-01",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; neither bill states a date of its own for these sections",
+     "date_source": "summary"
+    },
+    {
+     "date": "2027-07-01",
+     "what": "first yearly report to the Office of Suicide Prevention",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Operators, meaning anyone who makes a companion chatbot platform available to a user in California; customer-service bots, some video-game bots and voice-assistant speakers are excluded.",
+   "requires": [
+    "Tell users clearly that the chatbot is artificially generated and not human whenever a reasonable person could be misled.",
+    "Keep a protocol that prevents suicidal-ideation, suicide and self-harm content and refers at-risk users to crisis services, and publish its details on the operator's website; without one the chatbot may not engage users.",
+    "For users the operator knows are minors (until SB 1119's rewrite on 2027-01-01): disclose the AI, remind them at least every three hours to take a break, and take reasonable measures against sexually explicit material."
+   ],
+   "quotes": [
+    {
+     "text": "Approved by Governor October 13, 2025.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243",
+     "note": "Chaptered bill header, Chapter 677",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective January 1, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22603",
+     "note": "History note under Bus. & Prof. Code 22603: Added by Stats. 2025, Ch. 677, Sec. 1. (SB 243). Section 22603 is used because no 2026 bill touches it; the 22602 page will change on 2027-01-01",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Beginning July 1, 2027, an operator shall annually report to the office",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243",
+     "note": "22603(a)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall publish details on the protocol required by this subdivision",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB243",
+     "note": "22602(b)(2)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The rest of SB 1119 beyond its amended 22602 and its definitions (the library holds it as CA-SB1119)",
+    "Whether any other 2026 bill adds a new section to chapter 22.6: the cross-reference of chaptered bills was checked for the six existing sections only",
+    "The Office of Suicide Prevention's page for the report",
+    "Committee analyses and the history tab"
+   ],
+   "claims_settled": [
+    {
+     "claim": "California SB 243 takes effect July 1, 2027",
+     "seen_on": "a law-firm page",
+     "verdict": "IMPRECISE",
+     "why": "Only the yearly report to the Office of Suicide Prevention starts July 1, 2027. The code's own note says the law is effective January 1, 2026."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "Details of the suicide and self-harm protocol, published on the operator's website.",
+    "From July 1, 2027, a yearly report to the Office of Suicide Prevention: the number of crisis-referral notices issued in the prior calendar year and the protocols for detecting and responding to suicidal ideation; the Office posts data from it."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No audit or outside review in this chapter; a person injured by a violation may sue (injunction, the greater of actual damages or $1,000 per violation, fees). The independent child safety audit belongs to SB 1119, a separate 2026 law."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "companion chatbots",
+    "chatbot",
+    "minors",
+    "suicide",
+    "self-harm"
+   ],
+   "known_as": [],
+   "themes": [
+    "Chatbots and AI-made content"
+   ]
+  },
+  {
+   "id": "CA-SB503",
+   "law": "California SB 503 (Stats. 2026 ch. 857), Health care services: artificial intelligence; Bus. & Prof. Code 22758",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2026-09-30",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "all duties",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "rule"
+    }
+   ],
+   "covers": "Developers of AI clinical decision support systems and the facilities, clinics and practices that deploy them.",
+   "requires": [
+    "Both identify systems with known or foreseeable risk of biased impacts; developers mitigate and give deployers intended uses, risks, and documentation of training data, evaluation and governance.",
+    "Deployers regularly monitor and mitigate."
+   ],
+   "audit": "none required; developers MAY use 'regularly conducted algorithmic impact assessments using industry-accepted methodologies'; no third party named",
+   "quotes": [
+    {
+     "text": "Deployers shall regularly monitor the clinical decision support systems",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB503",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Chaptered by Secretary of State. Chapter 857, Statutes of 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billStatusClient.xhtml?bill_id=202520260SB503",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by Governor September 30, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB503",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall go into effect on January 1 next following a 90-day period",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+     "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "history tab",
+    "bill analysis"
+   ],
+   "claims_settled": [
+    {
+     "claim": "bias in clinical AI, dated 2027-01-01",
+     "seen_on": "a newsletter",
+     "verdict": "CONFIRMED",
+     "why": "Date by the constitutional default."
+    }
+   ],
+   "applies_to": [
+    "Hospital or clinic",
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "Developers give deployers intended uses, risks, and documentation of training data, evaluation and governance.",
+    "Deployers monitor the system regularly and mitigate bias risk."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "A developer may use regularly conducted algorithmic impact assessments; no third party is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "bias",
+    "clinical decision support",
+    "health care"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in clinical care"
+   ]
+  },
+  {
+   "id": "CA-SB53",
+   "law": "California SB 53 (Stats. 2025 ch. 138), Transparency in Frontier Artificial Intelligence Act; Bus. & Prof. Code 22757.10 to 22757.16, Labor Code 1107 to 1107.2, Gov. Code 11546.8",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2025-09-29",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "what": "all developer duties: published framework, transparency reports, incident reports, internal-use risk summaries to the Office of Emergency Services, no false statements, whistleblower protections",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "state side only: the Office of Emergency Services and the Attorney General begin yearly anonymized reports; Department of Technology recommendations on the definitions are due",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Developers that train a foundation model with more than 10^26 operations of computing power (frontier developers), with heavier duties for those whose group revenue topped $500 million in the prior year (large frontier developers).",
+   "requires": [
+    "A large frontier developer must write, follow and publish a frontier AI framework for managing catastrophic risk, review it at least once a year, and publish any material change with its reasons within 30 days.",
+    "Before or when it deploys a new or substantially changed frontier model, every frontier developer must publish a transparency report; large ones must add summaries of their catastrophic-risk assessments, the results, and how far third-party evaluators were involved.",
+    "Every frontier developer must report a critical safety incident to the Office of Emergency Services within 15 days (within 24 hours to an appropriate authority if there is imminent risk of death or serious injury), may not make materially false or misleading statements about catastrophic risk, and may not block or punish covered employees who report."
+   ],
+   "quotes": [
+    {
+     "text": "Approved by Governor September 29, 2025.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+     "note": "Chaptered bill header, Chapter 138",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective January 1, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=BPC&sectionNum=22757.12",
+     "note": "History note under Bus. & Prof. Code 22757.12: Added by Stats. 2025, Ch. 138, Sec. 2. (SB 53)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "clearly and conspicuously publish on its internet website a frontier AI framework",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+     "note": "Bus. & Prof. Code 22757.12(a)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "The extent to which third-party evaluators were involved.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB53",
+     "note": "22757.12(c)(2)(C): a required item of a large frontier developer's transparency report",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The Office of Emergency Services' pages for the reporting mechanism (whether it is live)",
+    "Any Office of Emergency Services regulation under 22757.13(h)",
+    "Committee analyses and the bill's history tab"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "The frontier AI framework and each transparency report, published on the developer's own website.",
+    "Summaries of catastrophic-risk assessments from internal use of its models, sent to the Office of Emergency Services every three months or on another reasonable schedule the developer sets in writing (large developers).",
+    "Critical safety incident reports filed with the Office of Emergency Services.",
+    "Where a published document is redacted, the unredacted information kept for five years.",
+    "Notice of whistleblower rights to covered employees; for large developers, an anonymous internal reporting process with monthly status updates to the reporter and quarterly sharing with officers and directors."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "No outside audit is required: the framework must say how the developer uses third parties to assess catastrophic risk, and the transparency report must say how far third-party evaluators were involved; only the Attorney General enforces (civil penalty up to $1,000,000 per violation)."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "frontier models",
+    "frontier developers",
+    "transparency report",
+    "catastrophic risk",
+    "incident reporting",
+    "whistleblower",
+    "third-party evaluators"
+   ],
+   "known_as": [
+    {
+     "name": "TFAIA",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Frontier AI developers"
+   ]
+  },
+  {
+   "id": "CA-SB813",
+   "law": "California SB 813 (2026): independent verification organizations for AI",
+   "jurisdiction": "California",
+   "status": {
+    "value": "chaptered",
+    "date": "2026-09-09",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "the statute",
+     "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+     "date_source": "rule"
+    },
+    {
+     "date": "2028-01-01",
+     "what": "the Government Operations Agency's deadline to set up the designation of independent verification organizations",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "AI auditors that seek the state's designation as an independent verification organization (IVO), and the Government Operations Agency that designates them. It requires no one to buy an audit.",
+   "requires": [
+    "An applicant submits its qualifications and the benchmarks, technologies, metrics and methodologies it proposes to use.",
+    "An IVO must be independent of the party assessed; it may be paid at market rates but not on terms that depend on its results.",
+    "The agency consults AI auditors and IVOs in carrying out the chapter."
+   ],
+   "audit": "this law designates the verifiers; it creates no duty to be audited",
+   "quotes": [
+    {
+     "text": "Approved by Governor September 09, 2026.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "On or before January 1, 2028, the agency shall do all of the following",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "conducts a covered audit on behalf of a third party",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+     "read": "2026-12-21",
+     "note": "From the definition of an AI auditor",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall not accept terms which condition any payment",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "benchmarks, technologies, metrics, and methodologies the IVO proposes using",
+     "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260SB813",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall go into effect on January 1 next following a 90-day period",
+     "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+     "read": "2026-12-21",
+     "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "Executive Order N-9-26, reported to move implementation to 2027-05-01 (read at the Governor's office on 2026-11-05, not re-read for this entry)",
+    "history tab",
+    "bill analysis"
+   ],
+   "claims_settled": [
+    {
+     "claim": "California requires frontier labs to have onsite independent evaluators",
+     "seen_on": "a senator's press release, as some read it",
+     "verdict": "WRONG",
+     "why": "SB 813 creates a designation and requires no one to be audited; the onsite-evaluator idea was a proposal under study, not law, in what was read."
+    }
+   ],
+   "applies_to": [
+    "AI auditor",
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "For a verifier: its qualifications and the benchmarks, technologies, metrics and methodologies it proposes to use.",
+    "Independence from the party assessed, and payment that does not depend on the result."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "It designates independent verifiers; it does not require anyone to hire one."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "independent verification organization",
+    "IVO",
+    "AI auditor",
+    "audit",
+    "designation"
+   ],
+   "known_as": [],
+   "themes": [
+    "Independent audits and verifiers"
+   ]
+  },
+  {
+   "id": "CA-SB947",
+   "law": "California SB 947 (2025-2026 session), Chapter 859, Statutes of 2026: Employment: automated decision systems, adding Labor Code Part 5.5.5 (Sections 1520 to 1526.7)",
+   "jurisdiction": "California",
+   "status": {
+    "value": "signed",
+    "date": "2026-09-30",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-07-01",
+     "what": "The whole part: limits on automated decision systems in discipline and termination, human corroboration, the data description on request and the written post-use notice",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Employers in California, private and public, including labor contractors, that use an automated decision system in decisions about their employees.",
+   "requires": [
+    "An employer may not rely solely on an automated decision system to discipline or terminate an employee; if it relies primarily on the system's output, a human must corroborate the decision, and an output that cannot be corroborated may not be used.",
+    "An employer may not use such a system to break labor, safety or civil rights laws, to infer an employee's protected status, or to predict and punish workers for exercising legal rights.",
+    "When the system was primarily relied on, the employer must give a written post-use notice with the decision and, on request, a description of the employee's own data the system used."
+   ],
+   "quotes": [
+    {
+     "text": "This part shall become operative on July 1, 2027.",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB947",
+     "note": "Labor Code 1526.7",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall not rely solely on an ADS when making a disciplinary or termination decision",
+     "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB947",
+     "note": "Labor Code 1522(b)(1). The same page carries the line Approved by Governor September 30, 2026",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Governor Newsom today signed the following legislation",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
+     "note": "SB 947 is in the list that follows",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Sep 30, 2026",
+     "url": "https://www.gov.ca.gov/2026/09/30/californias-nation-leading-ai-framework-just-got-stronger-governor-newsom-signs-more-first-in-the-nation-worker-protections-and-more/",
+     "note": "Signing date: the date line of the Governor's page",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The leginfo bill status and history pages: the browser met a CAPTCHA page, which I did not complete.",
+    "The Governor's signing message."
+   ],
+   "claims_settled": [
+    {
+     "claim": "California's new law on automated decision systems at work takes effect January 1, 2027",
+     "seen_on": "a search summary",
+     "verdict": "WRONG",
+     "why": "Its own text says the part becomes operative on July 1, 2027."
+    },
+    {
+     "claim": "California SB 947 limits the use of automated decision systems in hiring",
+     "seen_on": "a search summary",
+     "verdict": "WRONG",
+     "why": "The text covers discipline and termination of employees. Hiring is not in it."
+    }
+   ],
+   "applies_to": [
+    "Employer"
+   ],
+   "proof": [
+    "A written, plain-language, stand-alone post-use notice given when the employee is told of the decision: that the system was primarily relied on, that a human reviewed and corroborated it, who to contact, and that retaliation is barred.",
+    "On the employee's request, a meaningful, objective description of the employee's own data used by the system.",
+    "In an enforcement case the employer must show it did not primarily rely on the system or that it complied."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside checker; the corroborating human is directed by the employer. The Labor Commissioner and public prosecutors enforce, with a $500 civil penalty per violation."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "automated decision systems",
+    "ADS",
+    "employment",
+    "discipline",
+    "termination",
+    "firing",
+    "workers",
+    "robo bosses"
+   ],
+   "known_as": [
+    {
+     "name": "No Robo Bosses Act",
+     "in_the_law": false
+    }
+   ],
+   "themes": [
+    "AI in hiring",
+    "Automated decisions in general"
+   ]
+  },
+  {
+   "id": "CO-10-3-1104-9",
+   "law": "Colorado SB 21-169 (Session Laws 2021 ch. 436), C.R.S. 10-3-1104.9, with Division of Insurance Regulation 10-1-1 (3 CCR 702-10)",
+   "jurisdiction": "Colorado",
+   "status": {
+    "value": "signed",
+    "date": "2021-07-06",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2021-09-07",
+     "what": "the statute takes effect: September 7, 2021 is the date on the legislature's bill page (the act itself gives only a formula, the day after the ninety-day period following adjournment)",
+     "date_source": "summary"
+    },
+    {
+     "date": "2023-11-14",
+     "what": "Regulation 10-1-1 first takes effect, for life insurers",
+     "date_source": "summary"
+    },
+    {
+     "date": "2025-10-15",
+     "what": "amended Regulation 10-1-1 takes effect, adding private passenger auto insurers and health benefit plan insurers",
+     "date_source": "quote"
+    },
+    {
+     "date": "2025-12-01",
+     "what": "a progress report due from auto and health benefit plan insurers; a yearly December 1 attestation from insurers that use no external consumer data",
+     "date_source": "summary"
+    },
+    {
+     "date": "2026-07-01",
+     "what": "auto and health benefit plan insurers have the full governance framework available to the Division and file the first annual compliance report",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Insurers doing business in Colorado; the regulation in force reaches life, private passenger auto and health benefit plan insurers that use external consumer data, algorithms or predictive models.",
+   "requires": [
+    "An insurer may not unfairly discriminate on protected characteristics in any insurance practice, including through external consumer data, algorithms or predictive models.",
+    "Covered insurers run a board-overseen governance and risk management framework: documented policies, an inventory of data sources and models, testing, monitoring and a complaint process.",
+    "A health benefit plan insurer makes a provider acting for it ultimately responsible when these tools inform a decision to modify or deny a prior or concurrent authorization request."
+   ],
+   "quotes": [
+    {
+     "text": "Approved: July 6, 2021",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB21-169/436/download",
+     "read": "2026-12-21",
+     "note": "The last line of the session law",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "PROVIDE AN ATTESTATION BY ONE OR MORE OFFICERS THAT THE INSURER HAS",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB21-169/436/download",
+     "read": "2026-12-21",
+     "note": "C.R.S. 10-3-1104.9(3)(b)(V) as enacted",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "The amended regulation, as adopted, will be effective on October 15, 2025",
+     "url": "https://doi.colorado.gov/for-consumers/sb21-169-protecting-consumers-from-unfair-discrimination-in-insurance-practices",
+     "read": "2026-12-21",
+     "note": "The Division of Insurance's page",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall ensure that a provider acting on behalf of the insurer is",
+     "url": "https://www.sos.state.co.us/CCR/GenerateRulePdf.do?ruleVersionId=12182&fileName=3%20CCR%20702-10",
+     "read": "2026-12-21",
+     "note": "Regulation 10-1-1, section 5.A.5, the version effective October 15, 2025",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "the current codified C.R.S. 10-3-1104.9 (the legislature's site sends readers to a commercial publisher); later amendments were not checked",
+    "the Division's draft quantitative testing regulation, labelled draft",
+    "the 2023 version of Regulation 10-1-1"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "An annual compliance report filed with the Division of Insurance, signed by an officer attesting to compliance, or a corrective action plan.",
+    "A documented inventory of data and models with version control, descriptions of testing and monitoring, and the vendor selection process, available to the Division on request.",
+    "For insurers using none of these tools: a signed attestation each December 1."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "No outside auditor is required; the Commissioner of Insurance may examine and investigate, and receives the reports and attestations."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "algorithm",
+    "predictive model",
+    "external consumer data",
+    "unfair discrimination",
+    "health insurance",
+    "SB 21-169",
+    "governance",
+    "prior authorization"
+   ],
+   "known_as": [
+    {
+     "name": "SB 21-169",
+     "in_the_law": true
+    },
+    {
+     "name": "Colorado insurance algorithm law",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "AI in health insurance decisions",
+    "Automated decisions in general"
+   ]
+  },
+  {
+   "id": "CO-HB26-1139",
+   "law": "Colorado HB 26-1139 (Session Laws 2026 ch. 325), Use of Artificial Intelligence in Health Care; C.R.S. 10-16-112.7, 25.5-1-209",
+   "jurisdiction": "Colorado",
+   "status": {
+    "value": "signed",
+    "date": "2026-06-02",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "all duties, for actions on or after; unless a referendum petition was filed (not checked)",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Health insurers using AI in utilization review, their PBMs and review contractors, and Medicaid behavioral health managed care entities.",
+   "requires": [
+    "Decide on the individual's clinical data, not group data alone; no unlawful discrimination; keep documentation, audit logs, governance records.",
+    "Periodically review performance, use and outcomes; written disclosures to the regulators.",
+    "No medical-necessity denial on AI output alone without a licensed professional; no coverage for psychotherapy conducted by AI."
+   ],
+   "audit": "none independent; periodic review and self-kept audit logs, reviewer not named",
+   "quotes": [
+    {
+     "text": "PERIODICALLY REVIEWED TO MAXIMIZE ACCURACY AND RELIABILITY",
+     "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "SHALL NOT BE ISSUED SOLELY ON THE OUTPUT OF AN ARTIFICIAL INTELLIGENCE SYSTEM",
+     "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This act takes effect January 1, 2027",
+     "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved: June 2, 2026",
+     "url": "https://leg.colorado.gov/laws/session-laws/HB26-1139/325/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "bill history tab",
+    "whether a referendum petition was filed",
+    "signed-act scan (no text layer)"
+   ],
+   "claims_settled": [
+    {
+     "claim": "AI in insurance review, periodic review of accuracy, from 2027-01-01",
+     "seen_on": "a newsletter and the bill-page summary",
+     "verdict": "CONFIRMED",
+     "why": "Session law; the summary says 'ensure', the statute says 'maximize'."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "Documentation, audit logs and model-governance records kept by the carrier.",
+    "Periodic review of the system's performance, use and outcomes; written disclosures to the state regulators."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "Periodic review is required; the reviewer is not named and need not be outside."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "medical necessity",
+    "behavioral health"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "CO-SB24-205",
+   "law": "Consumer Protections for Artificial Intelligence (SB 24-205), start date moved by SB 25B-004",
+   "jurisdiction": "Colorado",
+   "status": {
+    "value": "signed",
+    "date": "2024-05-17",
+    "note": "SB 25B-004 signed 2025-08-28 moved every 'February 1, 2026' to 'June 30, 2026'; SB 26-189 repeals and reenacts the part from 2027-01-01",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-02-01",
+     "what": "original start of duties; moved by SB 25B-004 (signed 2025-08-28) before it arrived",
+     "date_source": "quote"
+    },
+    {
+     "date": "2026-06-30",
+     "what": "moved start of duties: on the session laws as read (the published C.R.S. was not read), they formally began on this date and run until SB 26-189 replaces them on 2027-01-01; Attorney General enforcement stayed by federal court order since 2026-04-27",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Developers and deployers of high-risk AI systems making consequential decisions about Colorado consumers.",
+   "requires": [
+    "Deployer risk management programs and impact assessments; a contracted third party MAY do them, none is required."
+   ],
+   "replaced_by": [
+    "CO-SB26-189"
+   ],
+   "quotes": [
+    {
+     "text": "APPROVED by Governor May 17, 2024",
+     "url": "https://leg.colorado.gov/bills/sb24-205",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "extends the effective date of the requirements of Senate Bill 24-205",
+     "url": "https://leg.colorado.gov/bills/sb25b-004",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "The defendant shall not initiate enforcement",
+     "url": "https://storage.courtlistener.com/recap/gov.uscourts.cod.253513/gov.uscourts.cod.253513.24.0.pdf",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "On and after February 1, 2026, the act requires a developer",
+     "url": "https://leg.colorado.gov/bills/sb24-205",
+     "note": "The legislature's own bill summary, as enacted in 2024",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "to June 30, 2026",
+     "url": "https://leg.colorado.gov/bills/sb25b-004",
+     "note": "The legislature's summary of SB 25B-004: it extends the effective date of the requirements of SB 24-205 to this date",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "court": {
+    "case": "D. Colo. 1:26-cv-01515 (xAI v. Colorado AG; United States intervenor)",
+    "order": "Minute Order ECF 24, Magistrate Judge Cyrus Y. Chung, entered 2026-04-27, granting the REVISED joint motion (ECF 22): no AG enforcement of SB 24-205 or any 2026 successor until 14 days after the court rules on xAI's preliminary injunction motion",
+    "after": "status after 2026-04-27 CANNOT SETTLE (docket page refused)"
+   },
+   "warning": "The legislature's own page for SB 24-205 still carries the February 1, 2026 summary with no note that it moved or was replaced.",
+   "read_at_source": "yes",
+   "not_read": [
+    "current published C.R.S. text",
+    "full court docket after April 2026"
+   ],
+   "claims_settled": [
+    {
+     "claim": "effective February 2026",
+     "seen_on": "Site C",
+     "verdict": "OUT OF DATE",
+     "why": "SB 25B-004 moved it to June 30, 2026 before it arrived; SB 26-189 then replaced the part from 2027-01-01."
+    },
+    {
+     "claim": "Enacted, June 30, 2026",
+     "seen_on": "Site D",
+     "verdict": "IMPRECISE",
+     "why": "Nothing was enacted that day; it was signed 2024-05-17. June 30, 2026 was only its moved start date."
+    },
+    {
+     "claim": "a federal magistrate froze enforcement on 2026-04-27 on a joint motion by xAI and the Colorado AG",
+     "seen_on": "working notes",
+     "verdict": "IMPRECISE",
+     "why": "Right date and effect; the motion granted was the revised one, joined also by the United States, and it is not limited to xAI."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor",
+    "Hospital or clinic",
+    "Health insurer or reviewer",
+    "Employer"
+   ],
+   "proof": [
+    "A deployer's risk management program and impact assessments (replaced from 2027-01-01)."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "A third party contracted by the deployer may do the assessments; none is required."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "high-risk AI",
+    "consequential decisions",
+    "impact assessment"
+   ],
+   "known_as": [
+    {
+     "name": "Colorado AI Act",
+     "in_the_law": true
+    },
+    {
+     "name": "Colorado Artificial Intelligence Act",
+     "in_the_law": true
+    },
+    {
+     "name": "CAIA",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Automated decisions in general"
+   ]
+  },
+  {
+   "id": "CO-SB26-189",
+   "law": "Automated Decision-Making Technology (SB 26-189), Session Laws 2026 ch. 131",
+   "jurisdiction": "Colorado",
+   "status": {
+    "value": "signed",
+    "date": "2026-05-14",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-05-14",
+     "what": "AG rulemaking powers, joinder, insurance commissioner rule power, appropriation",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "the act; applies to consequential decisions made on or after this date",
+     "date_source": "quote"
+    },
+    {
+     "date": "2030-01-01",
+     "what": "60-day notice-and-cure subsection repealed",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Developers and deployers of automated decision tools that materially influence decisions on education, jobs, housing, lending, insurance, health care, government services. Insurers under 10-3-1104.9 deemed compliant; HIPAA covered entities largely exempt but owe a general patient notice; FDA-overseen devices exempt.",
+   "requires": [
+    "Developers give deployers documentation and notice of material updates; records kept 3 years.",
+    "Deployers give notice at interaction, an explanation after an adverse outcome, rights to correct data and to ask for human review.",
+    "AG enforces as a deceptive trade practice; no private right of action. No audit, impact assessment or risk management duty."
+   ],
+   "replaces": [
+    "CO-SB24-205"
+   ],
+   "quotes": [
+    {
+     "text": "this act takes effect January 1, 2027.",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This act applies to consequential decisions made on or after January 1, 2027.",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved: May 14, 2026",
+     "url": "https://leg.colorado.gov/laws/session-laws/SB26-189/131/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Before initiating an action before January 1, 2030",
+     "url": "https://leg.colorado.gov/bills/sb26-189",
+     "note": "The legislature's bill summary: the notice-and-cure period ends with this date",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "the signed-act PDF (session law read instead)",
+    "AG rules: a search result says adopted 2026-11-19, filed 2026-12-09 as 4 CCR 904-6, UNVERIFIED (coag.gov returned nothing)"
+   ],
+   "claims_settled": [
+    {
+     "claim": "repealed and replaced by SB 26-189, effective 2027-01-01",
+     "seen_on": "Sites A and B",
+     "verdict": "CONFIRMED",
+     "why": "Section 5: takes effect 2027-01-01 and applies to decisions from that date; only the rulemaking pieces started at signing."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor",
+    "Hospital or clinic",
+    "Health insurer or reviewer",
+    "Employer"
+   ],
+   "proof": [
+    "Developers' documentation to deployers; records kept 3 years.",
+    "Deployers' notices to consumers and explanations after an adverse outcome."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No audit, impact assessment or risk management duty."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "automated decisions",
+    "ADMT",
+    "consequential decisions",
+    "health care",
+    "insurance"
+   ],
+   "known_as": [],
+   "themes": [
+    "Automated decisions in general"
+   ]
+  },
+  {
+   "id": "CT-SB10",
+   "law": "Connecticut SB 10 (2025), Public Act 25-94: An Act Concerning Health Insurance and Patient Protection",
+   "jurisdiction": "Connecticut",
+   "status": {
+    "value": "signed",
+    "date": "2025-06-24",
+    "date_source": "quote"
+   },
+   "effective": [],
+   "covers": "Health insurers in Connecticut. It is in the library because it is described as an AI law; as enacted it holds no AI provision.",
+   "requires": [
+    "Nothing about artificial intelligence. The enacted act contains none of the words artificial, intelligence, algorithm, automated, machine or software."
+   ],
+   "quotes": [
+    {
+     "text": "AN ACT CONCERNING HEALTH INSURANCE AND PATIENT PROTECTION",
+     "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00094-R00SB-00010-PA.PDF",
+     "read": "2026-12-21",
+     "note": "The enacted act's title",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Governor's Action: Approved June 24, 2025",
+     "url": "https://www.cga.ct.gov/2025/ACT/PA/PDF/2025PA-00094-R00SB-00010-PA.PDF",
+     "read": "2026-12-21",
+     "note": "The act's last line",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "prohibit the use of artificial intelligence to make an adverse determination",
+     "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2025&bill_num=SB10",
+     "read": "2026-12-21",
+     "note": "From the bill's statement of purpose on its status page. This purpose is not in the enacted act",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "warning": "The bill's statement of purpose, still shown on the legislature's status page, lists a ban on using AI to make adverse determinations. The enacted Public Act does not contain it.",
+   "read_at_source": "partly",
+   "not_read": [
+    "the act's sections in full: the whole text was searched for AI terms, not read",
+    "its effective dates"
+   ],
+   "claims_settled": [
+    {
+     "claim": "Connecticut SB 10 bans insurers from using AI to make adverse determinations",
+     "seen_on": "the bill's own statement of purpose, and summaries that repeat it",
+     "verdict": "WRONG",
+     "why": "Public Act 25-94 as enacted contains none of the words artificial, intelligence, algorithm or automated. The ban is in the statement of purpose only."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "Nothing about AI."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "Nothing about AI is in the enacted act."
+   },
+   "standing": "no AI provision",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "adverse determination",
+    "utilization review",
+    "not an AI law"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "CT-SB5",
+   "law": "Connecticut Substitute Senate Bill No. 5 (2026), Public Act No. 26-15, An Act Concerning Online Safety: Sections 7 to 14 (automated employment-related decision technology) and Section 26 (layoff notices)",
+   "jurisdiction": "Connecticut",
+   "status": {
+    "value": "signed",
+    "date": "2026-05-27",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-10-01",
+     "what": "Sections 7 to 14 and 26 take effect: use of the technology is no defense to an employment discrimination complaint, and an employer filing a federal layoff notice must say whether the layoffs relate to AI",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-10-01",
+     "what": "The disclosure and written-notice duties apply to technology deployed on or after this date, as does the developer's duty to give the deployer information",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-07-01",
+     "what": "Section 33: a Department of Consumer Protection pilot that approves up to five independent verification organizations for AI models, running until 2030-06-30 (read in full by the reader; not among the quotes here)",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Persons doing business in Connecticut that deploy automated employment-related decision technology on employees or job applicants in the state, and the developers of that technology.",
+   "requires": [
+    "A deployer must make sure employees and applicants are told in plain language when they are interacting with the technology, and must give a written notice before an employment decision made with it.",
+    "The developer must give the deployer the information the deployer needs for those duties, and may take the duties over by contract.",
+    "Using the technology is not a defense to an employment discrimination complaint, and an employer filing a federal mass-layoff notice must disclose whether the layoffs relate to its use of AI."
+   ],
+   "quotes": [
+    {
+     "text": "Effective October 1, 2026",
+     "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+     "note": "Effective-date tag on Sections 7 to 14 and 26",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "a deployer who, on or after October 1, 2027, deploys",
+     "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+     "note": "Sections 9 and 10: when the disclosure and notice duties bite",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "5/27/2026",
+     "url": "https://www.cga.ct.gov/asp/cgabillstatus/cgabillstatus.asp?selBillType=Bill&which_year=2026&bill_num=5",
+     "note": "Signing date: the date cell of the Bill History row reading Signed by the Governor. The PDF's last line reads Approved May 27, 2026",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "provide to such employee or applicant a written notice disclosing",
+     "url": "https://www.cga.ct.gov/2026/ACT/PA/PDF/2026PA-00015-R00SB-00005-PA.PDF",
+     "note": "Section 10",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "Sections 1 to 6, 16 to 25, 27 to 32 and 34 to 39 of the 74-page act, beyond a keyword search and the section headings. Sections 7 to 15, 26 and 33 were read in full.",
+    "The Office of Legislative Research summary and the bill analysis."
+   ],
+   "claims_settled": [
+    {
+     "claim": "Connecticut's 2026 AI act was signed on June 2, 2026",
+     "seen_on": "a search summary",
+     "verdict": "WRONG",
+     "why": "The legislature's bill history and the act itself give May 27, 2026. Summaries give four different dates."
+    },
+    {
+     "claim": "Connecticut's rules on AI in employment take effect in October 2027",
+     "seen_on": "a search summary",
+     "verdict": "IMPRECISE",
+     "why": "The employment sections take effect October 1, 2026. The disclosure and notice duties attach to technology deployed on or after October 1, 2027."
+    }
+   ],
+   "applies_to": [
+    "Employer",
+    "AI developer or vendor",
+    "AI auditor"
+   ],
+   "proof": [
+    "Plain-language disclosure to each employee or applicant who interacts with the technology, unless that would be obvious to a reasonable person.",
+    "Written notice before the decision: that the technology is deployed, its purpose and the nature of the decision, its trade name, the categories of personal data analysed and how they are assessed, the data sources, and the deployer's contact information.",
+    "If trade-secret information is withheld, a notice saying so and why; and, with a federal layoff notice to the Labor Department, a statement of whether the layoffs relate to AI or another technological change."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "No outside audit is required of employers; the commission or a court may consider evidence of anti-bias testing. Separately, Section 33 sets up a state pilot of independent verification organizations for AI models from 2027-07-01."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "employment",
+    "hiring",
+    "automated employment-related decision technology",
+    "notice",
+    "layoffs",
+    "independent verification organization",
+    "online safety"
+   ],
+   "known_as": [
+    {
+     "name": "CART Act",
+     "in_the_law": false
+    },
+    {
+     "name": "Connecticut Artificial Intelligence Responsibility and Transparency Act",
+     "in_the_law": false
+    }
+   ],
+   "themes": [
+    "AI in hiring",
+    "Independent audits and verifiers"
+   ]
+  },
+  {
+   "id": "GA-SB444",
+   "law": "Georgia SB 444 (Act 411, 2026), private review agents; O.C.G.A. 33-46-7.1",
+   "jurisdiction": "Georgia",
+   "status": {
+    "value": "signed",
+    "date": "2026-05-05",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "all duties",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Private review agents and utilization review entities for health insurance coverage.",
+   "requires": [
+    "AI may be used within a compliant utilization review plan, but no adverse determination until a natural person does a review with a clinical peer; AI never supersedes the clinical peer."
+   ],
+   "audit": "none",
+   "quotes": [
+    {
+     "text": "shall not issue an adverse determination to a patient until a natural person",
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This Act shall become effective on January 1, 2027.",
+     "url": "https://www.legis.ga.gov/api/legislation/document/20252026/247655",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "05/05/2026 Senate Date Signed by Governor",
+     "url": "https://www.legis.ga.gov/legislation/72666",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "a separate signed Act 411 print (the as-passed text is the site's current version)"
+   ],
+   "claims_settled": [
+    {
+     "claim": "limits AI coverage decisions, dated 2027-01-01",
+     "seen_on": "a newsletter",
+     "verdict": "CONFIRMED",
+     "why": "Effective-date clause and status history."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "A utilization review plan that meets the chapter and the Commissioner's rules.",
+    "A review by a natural person, with a clinical peer, before any adverse determination."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "health insurance",
+    "utilization review",
+    "adverse determinations"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "IA-HF2635",
+   "law": "Iowa HF 2635 (2026), 2026 Iowa Acts ch. 1087; Iowa Code 514F.8",
+   "jurisdiction": "Iowa",
+   "status": {
+    "value": "signed",
+    "date": "2026-05-13",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-07-01",
+     "what": "the act, including the AI rule for prior authorization (the date is from the legislature's bill history; the AI section carries no date of its own)",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Utilization review organizations, including health carriers reviewing for their own health benefit plans.",
+   "requires": [
+    "A utilization review organization may use an AI-based algorithm or system for the first review of a prior authorization request.",
+    "For a request based on medical necessity, that algorithm or system may not be the sole basis for a decision to deny, delay or downgrade it."
+   ],
+   "quotes": [
+    {
+     "text": "artificial intelligence-based algorithm or system as the sole basis for the utilization review",
+     "url": "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1087.pdf",
+     "read": "2026-12-21",
+     "note": "Section 2",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved May 13, 2026",
+     "url": "https://www.legis.iowa.gov/docs/publications/iactc/91.2/CH1087.pdf",
+     "read": "2026-12-21",
+     "note": "The last line of the chapter",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective date: 07/01/2026.",
+     "url": "https://www.legis.iowa.gov/legislation/billTracking/billHistory?billName=HF2635&ga=91",
+     "read": "2026-12-21",
+     "note": "The bill's description line",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "divisions II to IV in full (peer review, exemptions, Medicaid managed care)",
+    "Iowa Code chapters 505 and 507B, which hold the remedies"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "No record or filing is named in what was read."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check of AI use is named; the Insurance Commissioner enforces through existing remedies."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials",
+    "medical necessity",
+    "algorithm"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "IL-AIVIA",
+   "law": "Illinois Artificial Intelligence Video Interview Act, 820 ILCS 42 (HB 2557, Public Act 101-0260; Section 20 added by HB 53, Public Act 102-0047)",
+   "jurisdiction": "Illinois",
+   "status": {
+    "value": "signed",
+    "date": "2019-08-09",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2020-01-01",
+     "what": "Sections 5, 10 and 15: notice, explanation and consent before an AI-analysed video interview, limits on sharing videos, deletion on request",
+     "date_source": "quote"
+    },
+    {
+     "date": "2022-01-01",
+     "what": "Section 20: yearly race and ethnicity report by employers that rely solely on AI analysis to choose who gets an in-person interview",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Employers that ask applicants for Illinois-based positions to record video interviews and use artificial intelligence to analyze the videos.",
+   "requires": [
+    "Before asking for a video interview, the employer must tell each applicant AI may be used to analyze it, explain how the AI works and what general kinds of characteristics it uses, and get the applicant's consent; without consent it may not use AI to evaluate the applicant.",
+    "Videos may be shared only with people whose expertise or technology is needed to evaluate the applicant, and must be deleted, copies included, within 30 days of the applicant's request.",
+    "An employer that relies solely on AI analysis to decide who gets an in-person interview must collect race and ethnicity data on applicants and hires and report it to the state every year."
+   ],
+   "quotes": [
+    {
+     "text": "P.A. 101-260, eff. 1-1-20",
+     "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4015&ChapterID=68",
+     "note": "Source note under Sections 1, 5, 10 and 15",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "P.A. 102-47, eff. 1-1-22",
+     "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4015&ChapterID=68",
+     "note": "Source note under Section 20",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "8/9/2019",
+     "url": "https://www.ilga.gov/ftp/legislation/101/BillStatus/HTML/10100HB2557.html",
+     "note": "Signing date of HB 2557: the date cell of the row whose action cell reads Governor Approved",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Obtain, before the interview, consent from the applicant",
+     "url": "https://www.ilga.gov/Legislation/ILCS/Articles?ActID=4015&ChapterID=68",
+     "note": "820 ILCS 42/5(3)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The enrolled PDFs of the two public acts (the HTML public act pages were read instead)."
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Employer"
+   ],
+   "proof": [
+    "Notice to each applicant before the interview, information on how the AI works, and the applicant's consent.",
+    "Deletion of the videos, and an instruction to anyone holding copies to delete them, within 30 days of the applicant's request.",
+    "For employers relying solely on AI analysis: a yearly report of race and ethnicity data to the Department of Commerce and Economic Opportunity by December 31."
+   ],
+   "independent_check": {
+    "level": "required",
+    "what": "By the state, and narrow: for employers relying solely on AI video analysis, the Department of Commerce and Economic Opportunity must analyze the reported data and report yearly whether it discloses a racial bias. No outside audit of the tool itself."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "video interview",
+    "hiring",
+    "consent",
+    "applicants"
+   ],
+   "known_as": [
+    {
+     "name": "AI Video Interview Act",
+     "in_the_law": true
+    },
+    {
+     "name": "AIVIA",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "AI in hiring"
+   ]
+  },
+  {
+   "id": "IL-HB1806",
+   "law": "Illinois Wellness and Oversight for Psychological Resources Act (HB 1806, Public Act 104-0054)",
+   "jurisdiction": "Illinois",
+   "status": {
+    "value": "signed",
+    "date": "2025-08-01",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-08-01",
+     "what": "all duties",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Anyone offering therapy or psychotherapy in Illinois, AI products online included, and licensed therapists; physicians, religious counseling, peer support and self-help materials excluded.",
+   "requires": [
+    "Only a licensed professional provides therapy; AI only for administrative or supplementary support, with written notice and consent if sessions are recorded or transcribed.",
+    "AI may not make therapeutic decisions, talk with clients therapeutically, set treatment plans without approval, or detect emotions. Up to $10,000 per violation."
+   ],
+   "quotes": [
+    {
+     "text": "make independent therapeutic decisions",
+     "url": "https://www.ilga.gov/Legislation/publicacts/view/104-0054",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "directly interact with clients in any form of therapeutic communication",
+     "url": "https://www.ilga.gov/Legislation/publicacts/view/104-0054",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective Date August 1, 2025",
+     "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=1806&GAID=18&DocTypeID=HB&SessionID=114&GA=104",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "any 2026 amendment",
+    "the compiled ILCS cite"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Hospital or clinic",
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "Written notice to the patient and written consent before a session is recorded or transcribed with AI."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "therapy",
+    "mental health",
+    "psychotherapy"
+   ],
+   "known_as": [
+    {
+     "name": "WOPR Act",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "AI in mental health"
+   ]
+  },
+  {
+   "id": "IL-HB2472",
+   "law": "Illinois HB 2472, Public Act 103-0656; Managed Care Reform and Patient Rights Act, 215 ILCS 134",
+   "jurisdiction": "Illinois",
+   "status": {
+    "value": "signed",
+    "date": "2024-07-19",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-01-01",
+     "what": "the whole act, including the clinical-peer rule and the registration duties for programs using algorithmic automated processes",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Health care plans and other utilization review programs in Illinois that use an algorithmic automated process in utilization review for medical necessity.",
+   "requires": [
+    "Even when an algorithmic automated process is used, only a clinical peer makes an adverse determination based on medical necessity, and only a clinical peer reviews an appeal.",
+    "Programs using such a process use objective, evidence-based criteria that meet URAC or NCQA utilization management accreditation requirements.",
+    "Licensed, board-certified physicians set every criterion the automated process uses and verify that it gives results consistent with them."
+   ],
+   "quotes": [
+    {
+     "text": "clinical peer makes any adverse determination based on medical",
+     "url": "https://www.ilga.gov/documents/legislation/PublicActs/103/103-0656.htm",
+     "read": "2026-12-21",
+     "note": "215 ILCS 134/45(i); the line ends before the word 'necessity'",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective Date January 1, 2025",
+     "url": "https://ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB2472.html",
+     "read": "2026-12-21",
+     "note": "The bill status row dated 7/19/2024",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Governor Approved",
+     "url": "https://ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB2472.html",
+     "read": "2026-12-21",
+     "note": "The bill status row dated 7/19/2024",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "7/19/2024",
+     "url": "https://ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB2472.html",
+     "read": "2026-12-21",
+     "note": "The date cell shared by the 'Governor Approved' and 'Effective Date' rows",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "the parts of the act on billing forms, network adequacy and prior authorization penalties",
+    "the current compiled 215 ILCS 134",
+    "any Department of Insurance rule or bulletin"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "Registration of the utilization review program with the Department of Insurance every 2 years, with proof of current accreditation.",
+    "Proof, at each registration and renewal, that the automated process's criteria meet the URAC or NCQA requirements.",
+    "Written policies and procedures showing physician-set criteria and a program integrity system for checking the automated process."
+   ],
+   "independent_check": {
+    "level": "required",
+    "what": "Accreditation of the review program to an outside body's standards (URAC, NCQA or another authorized accreditor), proven to the Department of Insurance at registration. This accredits the program; it is not an audit of the AI itself."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials",
+    "medical necessity",
+    "algorithmic automated process",
+    "clinical peer",
+    "accreditation",
+    "URAC",
+    "NCQA"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "IL-HB3773",
+   "law": "Illinois HB 3773 (103rd General Assembly), Public Act 103-0804: use of artificial intelligence in employment, amending the Illinois Human Rights Act, 775 ILCS 5/2-101 and 5/2-102(L)",
+   "jurisdiction": "Illinois",
+   "status": {
+    "value": "signed",
+    "date": "2024-08-09",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "what": "The whole act: the ban on AI use that has a discriminatory effect or uses zip codes as a proxy, and the duty to give notice of AI use",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Employers under the employment article of the Illinois Human Rights Act that use artificial intelligence in recruitment, hiring, promotion, discipline, discharge or other terms of employment.",
+   "requires": [
+    "An employer may not use AI in employment decisions in a way that has the effect of discriminating on the basis of a protected class, and may not use zip codes as a stand-in for a protected class.",
+    "An employer must give notice to an employee that it is using AI for those employment purposes.",
+    "The Department of Human Rights is told to write rules on when notice is required, how soon and by what means; the act itself sets none of these."
+   ],
+   "quotes": [
+    {
+     "text": "This Act takes effect January 1, 2026.",
+     "url": "https://www.ilga.gov/Legislation/publicacts/view/103-0804",
+     "note": "Section 99 of the public act",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "8/9/2024",
+     "url": "https://www.ilga.gov/ftp/legislation/103/BillStatus/HTML/10300HB3773.html",
+     "note": "Signing date: the date cell of the row whose action cell reads Governor Approved",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "fail to provide notice to an employee that the employer is using artificial intelligence",
+     "url": "https://www.ilga.gov/Legislation/publicacts/view/103-0804",
+     "note": "775 ILCS 5/2-102(L)(2)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "use artificial intelligence that has the effect of subjecting employees to discrimination",
+     "url": "https://www.ilga.gov/Legislation/publicacts/view/103-0804",
+     "note": "775 ILCS 5/2-102(L)(1)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "Any Department of Human Rights rule on the notice: the Department's AI page returned 404 and the Illinois Register was not opened.",
+    "The enrolled PDF (fetched, not read; the public act HTML page was read instead)."
+   ],
+   "claims_settled": [
+    {
+     "claim": "Illinois has adopted regulations on AI in employment under HB 3773",
+     "seen_on": "law-firm headlines",
+     "verdict": "CANNOT SETTLE",
+     "why": "The act tells the Department of Human Rights to write rules. The Administrative Code on the legislature's site showed no AI rule when read, and the Illinois Register was not opened."
+    }
+   ],
+   "applies_to": [
+    "Employer"
+   ],
+   "proof": [
+    "Notice to the employee that AI is being used for the listed employment purposes; timing, trigger and means are left to Department rules.",
+    "No record, filing, audit or retention period is named in the AI subsection that was read."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "Nobody outside the employer is required to test or audit the AI; a breach is a civil rights violation under the Human Rights Act."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "employment",
+    "hiring",
+    "recruitment",
+    "discrimination",
+    "notice",
+    "Human Rights Act",
+    "zip code"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in hiring"
+   ]
+  },
+  {
+   "id": "IL-PA104-0538",
+   "law": "Illinois Public Act 104-0538 (SB 315): frontier AI safety, with an annual independent audit",
+   "jurisdiction": "Illinois",
+   "status": {
+    "value": "signed",
+    "date": "2026-07-06",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "the Act; from this date transparency reports say how far third-party evaluators were involved",
+     "date_source": "quote"
+    },
+    {
+     "date": "2028-01-01",
+     "what": "the annual independent audit (or 90 days after a developer first qualifies as a large frontier developer, whichever is later)",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Frontier developers (models trained with more than 10^26 operations); the audit duty falls on large frontier developers, those with more than $500,000,000 in annual gross revenue with affiliates.",
+   "requires": [
+    "A large frontier developer retains a third party every year to perform an independent audit of its compliance.",
+    "The auditor must have demonstrated competence, including people with technical expertise in the safety of frontier models; payment may not depend on the audit's result.",
+    "Transparency reports state how far third-party evaluators were involved."
+   ],
+   "audit": "YES: 'shall annually retain a third party to perform an independent audit', from 2028-01-01",
+   "quotes": [
+    {
+     "text": "This Act takes effect January 1, 2027.",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall annually retain a third party to perform an independent audit",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Beginning on January 1, 2028 or 90 days after a developer first qualifies",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "shall not condition any payment or the amount of any payment",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "annual gross revenues in excess of $500,000,000 in the preceding calendar year",
+     "url": "https://www.ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0538",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "7/06/2026 Senate Governor Approved",
+     "url": "https://www.ilga.gov/Legislation/BillStatus?DocNum=315&GAID=18&DocTypeID=SB&LegId=157797&SessionID=114",
+     "read": "2026-12-21",
+     "note": "The General Assembly's bill status for SB 315",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "the penalty provisions (a figure of $3 million per violation seen elsewhere was not found in the text read; that figure is New York's)",
+    "any 2026 trailer amendment"
+   ],
+   "claims_settled": [
+    {
+     "claim": "the audit duty starts when the Act does, on January 1, 2027",
+     "seen_on": "secondary summaries",
+     "verdict": "WRONG",
+     "why": "The Act takes effect 2027-01-01; the annual independent audit begins 2028-01-01 or 90 days after a developer first qualifies, whichever is later."
+    },
+    {
+     "claim": "a penalty of $3 million per violation",
+     "seen_on": "working notes",
+     "verdict": "CANNOT SETTLE",
+     "why": "Not found in the text read; the penalty provisions were not read in full. New York's RAISE Act carries a $3M figure."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor",
+    "AI auditor"
+   ],
+   "proof": [
+    "An annual independent audit by a third party, from 2028.",
+    "Transparency reports that say how far third-party evaluators were involved, from 2027."
+   ],
+   "independent_check": {
+    "level": "required",
+    "what": "An annual independent audit by a third party with demonstrated competence, paid without regard to the result, from 2028-01-01."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "frontier models",
+    "AI safety",
+    "independent audit",
+    "third-party audit",
+    "third-party evaluators",
+    "SB 315"
+   ],
+   "known_as": [],
+   "themes": [
+    "Independent audits and verifiers",
+    "Frontier AI developers"
+   ]
+  },
+  {
+   "id": "IN-HEA1271",
+   "law": "Indiana HEA 1271 (2026), Payment of health claims, P.L. 88-2026, new IC 27-1-52",
+   "jurisdiction": "Indiana",
+   "status": {
+    "value": "signed",
+    "date": "2026-03-04",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-07-01",
+     "what": "every section",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Health insurers, HMOs, dental PPO plans and their contractors, and providers; not Medicaid or Medicaid managed care.",
+   "requires": [
+    "No automated tool, AI included, as the sole basis to downcode a claim on medical necessity without human review of the record (Sec. 9(a)).",
+    "Providers may not submit claims through such tools without human review (9(b)).",
+    "Insurers disclose AI use in prior-authorization denials and downcoding (9(c)); reason codes, criteria and a 180-day appeal for downcoded claims."
+   ],
+   "quotes": [
+    {
+     "text": "as the sole basis to downcode a claim based on medical necessity",
+     "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/HB1271.07.ENRS.pdf",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "An insurer must disclose in an easily accessible and readable manner",
+     "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/HB1271.07.ENRS.pdf",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "EFFECTIVE JULY 1, 2026",
+     "url": "https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1271/HB1271.07.ENRS.pdf",
+     "note": "The effective-date tag on each of the act's 16 sections",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "HEA 1271 Payment of health claims 3/2/2026 3/9/2026 3/4/2026",
+     "url": "https://www.in.gov/gov/newsroom/2026-bill-watch/",
+     "note": "The Governor's bill watch table; its columns are the date received, the due date for action, and the date signed",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "iga.in.gov bill details page (needs JavaScript)"
+   ],
+   "claims_settled": [
+    {
+     "claim": "only requires disclosure",
+     "seen_on": "Site H",
+     "verdict": "WRONG",
+     "why": "Sec. 9(a) bars AI-only medical-necessity downcoding and 9(b) restricts providers; disclosure is only 9(c)."
+    },
+    {
+     "claim": "limits AI-only downcoding of claims",
+     "seen_on": "Sites F and G",
+     "verdict": "CONFIRMED",
+     "why": "Sec. 9(a), medical-necessity downcoding without record review."
+    },
+    {
+     "claim": "insurers must report the number of AI prior-authorization denials to the commissioner",
+     "seen_on": "a trade summary",
+     "verdict": "WRONG",
+     "why": "No such duty in the enrolled text."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer",
+    "Hospital or clinic"
+   ],
+   "proof": [
+    "Human review of the medical record before a medical-necessity downcode.",
+    "Disclosure of AI use in prior-authorization denials and downcoding; reason codes and the clinical criteria on each downcoded claim."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "health insurance",
+    "claims",
+    "downcoding",
+    "prior authorization"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "MD-HB1202",
+   "law": "Maryland Labor and Employment Article Section 3-717, Use of Facial Recognition Services - Prohibition (HB 1202 of 2020, Chapter 446 of the 2020 Laws of Maryland)",
+   "jurisdiction": "Maryland",
+   "status": {
+    "value": "in force",
+    "date": "2020-10-01",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2020-10-01",
+     "what": "The ban on creating a facial template in a job interview without the applicant's signed waiver",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Employers that use a facial recognition service during a job applicant's interview.",
+   "requires": [
+    "An employer may not use a facial recognition service to create a facial template during an applicant's interview unless the applicant consents by signing a waiver."
+   ],
+   "quotes": [
+    {
+     "text": "Effective Date(s): October 1, 2020",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1202?ys=2020RS",
+     "note": "Bill details page",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Enacted under Article II, Section 17(c) of the Maryland Constitution - Chapter 446",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1202?ys=2020RS",
+     "note": "Status line: became law without the Governor's signature; there is no signing date",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "5/08/2020",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb1202?ys=2020RS",
+     "note": "Enactment date: the date cell of the Post Passage row carrying the status line above",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "technology during an interview by signing a waiver",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-717&enactments=false",
+     "note": "Section 3-717(c)(1)",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "The fiscal and policy note."
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Employer"
+   ],
+   "proof": [
+    "A waiver signed by the applicant, stating in plain language the applicant's name, the date of the interview, that the applicant consents to facial recognition during the interview, and whether the applicant read the waiver."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "Nobody outside the employer is required to check anything."
+   },
+   "standing": "law",
+   "topics": [
+    "facial recognition",
+    "job interview",
+    "hiring",
+    "waiver",
+    "applicants",
+    "AI"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in hiring"
+   ]
+  },
+  {
+   "id": "MD-HB820",
+   "law": "Maryland HB 820 (2025), ch. 747: Health Insurance, Utilization Review, Use of Artificial Intelligence",
+   "jurisdiction": "Maryland",
+   "status": {
+    "value": "signed",
+    "date": "2025-05-20",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-10-01",
+     "what": "the whole act",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Carriers (insurers, nonprofit health plans, HMOs, dental plans) that use an AI, algorithm or other software tool for utilization review, and the pharmacy benefits managers and private review agents that do it for them.",
+   "requires": [
+    "An AI, algorithm or other software tool may not deny, delay or modify health care services, and may not replace the provider's role in the determination.",
+    "The tool decides on the individual enrollee's clinical record, not solely on a group dataset, and must not discriminate unfairly.",
+    "The tool's performance, use and outcomes are reviewed, and revised if needed, at least every quarter."
+   ],
+   "quotes": [
+    {
+     "text": "TOOL MAY NOT DENY, DELAY OR MODIFY HEALTH CARE SERVICES.",
+     "url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_747_hb0820t.pdf",
+     "read": "2026-12-21",
+     "note": "15-10B-05.1(D); new text is printed in capitals",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by the Governor, May 20, 2025.",
+     "url": "https://mgaleg.maryland.gov/2025RS/Chapters_noln/CH_747_hb0820t.pdf",
+     "read": "2026-12-21",
+     "note": "The last line of the chapter",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective Date(s): October 1, 2025",
+     "url": "https://mgaleg.maryland.gov/mgawebsite/Legislation/Details/hb0820?ys=2025RS",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "the codified Insurance Article sections",
+    "the Fiscal and Policy Note"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "Written policies and procedures on the tool's use and oversight, in the utilization plan filed with the state.",
+    "The tool open to inspection by the Insurance Commissioner.",
+    "A quarterly report to the Commissioner saying whether such a tool was used in each counted adverse decision."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "The Insurance Commissioner gets the quarterly report and may inspect the tool; the text read does not order an audit."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials",
+    "medical necessity",
+    "quarterly report",
+    "algorithm"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "MN-HF4188",
+   "law": "Minnesota Laws 2026, ch. 124 (HF 4188), art. 3 sec. 6, amending Minn. Stat. 62M.09 subd. 3",
+   "jurisdiction": "Minnesota",
+   "status": {
+    "value": "signed",
+    "date": "2026-05-27",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "health plans offered, sold, issued or renewed on or after this date",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Utilization review organizations making adverse determinations (prior authorization, medical necessity) for health plans.",
+   "requires": [
+    "No adverse determination on automated processing alone; a clinician must review."
+   ],
+   "quotes": [
+    {
+     "text": "prohibited from using any form of automated processing alone without a clinician review",
+     "url": "https://www.revisor.mn.gov/laws/2026/0/Session+Law/Chapter/124/",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This section is effective January 1, 2027, and applies to health plans",
+     "url": "https://www.revisor.mn.gov/laws/2026/0/Session+Law/Chapter/124/",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Signed by the governor May 27, 2026, 12:30 p.m.",
+     "url": "https://www.revisor.mn.gov/laws/2026/0/Session+Law/Chapter/124/",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "warning": "The words 'artificial intelligence' do not appear in chapter 124. The standalone AI bills (HF 2500, SF 1856) failed; the rule passed inside the commerce bill. A tracker searching for 'AI' misses it.",
+   "read_at_source": "yes",
+   "not_read": [
+    "other 2026 Minnesota chapters (e.g. the HHS omnibus) for a second provision"
+   ],
+   "claims_settled": [
+    {
+     "claim": "effective 2026-08-25",
+     "seen_on": "Site F",
+     "verdict": "WRONG",
+     "why": "Its own effective clause says 2027-01-01; no August date appears in it."
+    },
+    {
+     "claim": "effective Jan 1, 2027",
+     "seen_on": "Site G",
+     "verdict": "CONFIRMED",
+     "why": "Section 6 effective clause."
+    },
+    {
+     "claim": "only failed bills, nothing enacted",
+     "seen_on": "Site H",
+     "verdict": "WRONG",
+     "why": "The standalone bills failed; the rule was enacted in ch. 124 art. 3 sec. 6."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "A clinician's review of any adverse determination: none may rest on automated processing alone."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "automated processing",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "NE-LB77",
+   "law": "Nebraska LB 77 (2025), Ensuring Transparency in Prior Authorization Act",
+   "jurisdiction": "Nebraska",
+   "status": {
+    "value": "signed",
+    "date": "2025-06-04",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "what": "sections 1 to 5 and 7 to 13, including section 12 on AI-based algorithms",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Utilization review agents doing prior authorization and utilization review for health carriers in Nebraska.",
+   "requires": [
+    "An AI-based algorithm may not be the sole basis of a decision to deny, delay or modify health care services on medical necessity.",
+    "A utilization review agent discloses whether AI-based algorithms are or will be used: to the Department of Insurance, to every network provider, to every enrollee, and on its public website."
+   ],
+   "quotes": [
+    {
+     "text": "An artificial intelligence-based algorithm shall not be the",
+     "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB77.pdf",
+     "read": "2026-12-21",
+     "note": "Section 12(1)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "third-party entity to perform an audit pursuant to this section.",
+     "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB77.pdf",
+     "read": "2026-12-21",
+     "note": "Section 12(3)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "become operative on January 1, 2026.",
+     "url": "https://nebraskalegislature.gov/FloorDocs/109/PDF/Slip/LB77.pdf",
+     "read": "2026-12-21",
+     "note": "Section 17",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by Governor on June 4, 2025",
+     "url": "https://nebraskalegislature.gov/bills/view_bill.php?DocumentID=58825",
+     "read": "2026-12-21",
+     "note": "The bill's history table",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "sections 3 to 11 in full (prior authorization time limits and forms)",
+    "the codified section numbers",
+    "the general effective date for the sections not made operative on January 1, 2026"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "The disclosure of AI use to the Department of Insurance, to providers, to enrollees and on the website.",
+    "The automated utilization management system open to audit by the Department at any time."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "The Department of Insurance may audit at any time and may hire a third party to do it; an audit is not required."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials",
+    "medical necessity",
+    "algorithm",
+    "disclosure"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "NV-AB406",
+   "law": "Nevada AB 406 (2025), Statutes of Nevada 2025 ch. 283: AI in mental and behavioral health care",
+   "jurisdiction": "Nevada",
+   "status": {
+    "value": "signed",
+    "date": "2025-06-05",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-06-05",
+     "what": "in effect for adopting regulations and other preparation",
+     "date_source": "quote"
+    },
+    {
+     "date": "2025-07-01",
+     "what": "all duties and prohibitions",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Licensed mental and behavioral health providers in Nevada, anyone who operates or provides an AI system offered to people in Nevada, and public schools.",
+   "requires": [
+    "A mental or behavioral health provider may not use an AI system in giving care directly to a patient; AI is allowed for administrative support such as scheduling, records, billing and session notes.",
+    "The provider independently reviews the accuracy of anything an AI system produces for billing or session notes.",
+    "An AI provider may not offer a system programmed to deliver professional mental health care, or say or imply that it can."
+   ],
+   "quotes": [
+    {
+     "text": "shall not use an artificial intelligence",
+     "url": "https://www.leg.state.nv.us/Statutes/83rd2025/Stats202515.html",
+     "read": "2026-12-21",
+     "note": "Chapter 283, section 8, subsection 1",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "provider of mental and behavioral health care shall independently review the",
+     "url": "https://www.leg.state.nv.us/Statutes/83rd2025/Stats202515.html",
+     "read": "2026-12-21",
+     "note": "Section 8, subsection 4",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "On July 1, 2025, for all other purposes.",
+     "url": "https://www.leg.state.nv.us/Statutes/83rd2025/Stats202515.html",
+     "read": "2026-12-21",
+     "note": "Section 10",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Section 10 effective June 5, 2025.",
+     "url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/FillSelectedBillTab?selectedTab=Overview&billKey=12575",
+     "read": "2026-12-21",
+     "note": "The bill's overview on the legislature's site; its history row 'Approved by the Governor' is dated June 5, 2025",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "the codified NRS sections",
+    "any regulations adopted under the act"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Hospital or clinic",
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "The provider's own accuracy review of AI output used for billing and session notes; no record of that review is named."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check of providers is required; the state may investigate and seek penalties up to $15,000 per violation."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "mental health",
+    "behavioral health",
+    "therapy",
+    "chatbot"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in mental health"
+   ]
+  },
+  {
+   "id": "NY-HEALTH-UR-2026",
+   "law": "New York bills on AI in health-insurance utilization review (S7896/A8556; S10241/A11048)",
+   "jurisdiction": "New York State",
+   "status": {
+    "value": "pending, in committee",
+    "date": "2026-12-21",
+    "date_source": "read date"
+   },
+   "effective": [],
+   "covers": "Health insurers using AI in utilization review (if enacted).",
+   "requires": [
+    "Nothing yet. S7896/A8556: no medical-necessity denial without a licensed clinician. S10241/A11048: new Insurance Law 338, disclosure of AI use, AI not the sole basis of an adverse determination, DFS may audit the tools."
+   ],
+   "replaces": [],
+   "quotes": [],
+   "read_at_source": "yes (status pages)",
+   "not_read": [
+    "the full 2026 chapter list and budget bills, so 'nothing enacted' is not a strict negative"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "Nothing yet: these bills are pending."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "Nothing enacted."
+   },
+   "standing": "pending",
+   "topics": [
+    "artificial intelligence",
+    "health insurance",
+    "utilization review",
+    "pending bills"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "NY-RAISE",
+   "law": "RAISE Act (S6953B, Chapter 699 of 2025, rewritten by S8828/A9449, Chapter 96 of 2026)",
+   "jurisdiction": "New York State",
+   "status": {
+    "value": "signed",
+    "date": "2025-12-19",
+    "note": "chapter amendment S8828 signed 2026-03-27 as Chapter 96; replaces the 2025 article (GBL Art. 44-B)",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2027-01-01",
+     "what": "all duties (Chapter 96 section 3 sets the date)",
+     "date_source": "quote"
+    },
+    {
+     "date": "2028-01-01",
+     "what": "the office's first annual report, then yearly",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Frontier developers (models trained with more than 10^26 operations); heavier duties on those with more than $500M annual gross revenue with affiliates.",
+   "requires": [
+    "Large frontier developers write, publish and yearly review a frontier AI framework and publish transparency reports.",
+    "Critical safety incidents reported to a new office in the Department of Financial Services within 72 hours.",
+    "Attorney General civil penalties up to $1M first violation, $3M each later one; no private right of action."
+   ],
+   "replaces": [],
+   "quotes": [
+    {
+     "text": "annual gross revenues in excess of five hundred million dollars",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "the extent to which third-party evaluators were involved",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "using third parties to assess the potential for catastrophic risks",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "January 1, 2027",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+     "note": "S8828 section 3: the new effective date of the 2025 act, replacing 'on the ninetieth day after it shall have become a law'",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "trained using a quantity of computing power greater than 10^26 integer or floating-point operations",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+     "note": "The definition of frontier model; the bill prints 26 as a superscript",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "December 19, 2025",
+     "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nation-leading-legislation-require-ai-frameworks-ai-frontier-models",
+     "note": "The date on the Governor's announcement that she signed the legislation",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Beginning January first, two thousand twenty-eight",
+     "url": "https://legislation.nysenate.gov/pdf/bills/2025/S8828",
+     "note": "The office's first annual report",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "Governor's approval memo 76",
+    "the consolidated chaptered law text (bill prints were read)",
+    "the A9449 PDF"
+   ],
+   "claims_settled": [
+    {
+     "claim": "The RAISE Act requires third-party evaluation",
+     "seen_on": "working notes",
+     "verdict": "WRONG",
+     "why": "Enacted text requires DISCLOSING the extent third parties were used, not using them; the audit duty was only in draft S6953A and was cut before passage. The words 'audit' and 'independent' do not appear in S8828."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "A published frontier AI framework, reviewed yearly; transparency reports that say how far third-party evaluators were involved.",
+    "Critical safety incidents reported within 72 hours; a disclosure statement filed before operating in New York."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "The developer must disclose whether third parties were used; it need not use them."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "frontier models",
+    "AI safety",
+    "third-party evaluators",
+    "audit"
+   ],
+   "known_as": [
+    {
+     "name": "Responsible AI Safety and Education Act",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Frontier AI developers"
+   ]
+  },
+  {
+   "id": "NYC-LL144",
+   "law": "NYC Local Law 144 of 2021, Automated Employment Decision Tools (rules 6 RCNY 5-300 to 5-304)",
+   "jurisdiction": "New York City",
+   "status": {
+    "value": "in force",
+    "date": "2023-01-01",
+    "note": "rules effective and enforcement began 2023-07-05",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2023-07-05",
+     "what": "bias audit, posting of results, notices",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Employers and employment agencies using an automated tool for hiring or promotion decisions in NYC; not the vendor.",
+   "requires": [
+    "No use of the tool unless an independent auditor did a bias audit within one year before use.",
+    "Post the audit date, summary results and tool distribution date on the employment page before use, kept 6 months after last use.",
+    "Notice to candidates and employees (DCWP page says 10 business days; not text-verified against the rule)."
+   ],
+   "replaces": [],
+   "quotes": [
+    {
+     "text": "subject to a bias audit within one year of the use of the tool",
+     "url": "https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "is or was involved in using, developing, or distributing the AEDT",
+     "url": "https://rules.cityofnewyork.us/wp-content/uploads/2023/04/DCWP-NOA-for-Use-of-Automated-Employment-Decisionmaking-Tools-2.pdf",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "posted for at least 6 months after its latest use of the AEDT",
+     "url": "https://rules.cityofnewyork.us/wp-content/uploads/2023/04/DCWP-NOA-for-Use-of-Automated-Employment-Decisionmaking-Tools-2.pdf",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "It took effect on January 1, 2023.",
+     "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Enforcement begins on July 5, 2023.",
+     "url": "https://www.nyc.gov/assets/dca/downloads/pdf/about/DCWP-AEDT-FAQ.pdf",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "related": {
+    "what": "NY State Comptroller audit 2024-N-6, 2025-12-02: DCWP enforcement ineffective (2 complaints; 9 of 12 test calls to 311 never reached DCWP; at least 17 potential non-compliance instances where DCWP found one). The report says both 32 and 22 companies reviewed: cite neither without flagging.",
+    "url": "https://www.osc.ny.gov/files/state-agencies/audits/pdf/sga-2026-24n6.pdf",
+    "read": "2026-12-21"
+   },
+   "read_at_source": "partly",
+   "not_read": [
+    "Local Law 144 text on legistar.council.nyc.gov",
+    "Admin. Code 20-870/871"
+   ],
+   "claims_settled": [
+    {
+     "claim": "requires an annual independent bias audit",
+     "seen_on": "trackers",
+     "verdict": "IMPRECISE",
+     "why": "Independent, yes; but the rule is 'audited within one year before use', on the employer, not a calendar-annual duty on the vendor."
+    },
+    {
+     "claim": "the auditor must not be the tool's developer",
+     "seen_on": "trackers",
+     "verdict": "CONFIRMED",
+     "why": "Rule 5-300 excludes anyone involved in using, developing or distributing the tool."
+    },
+    {
+     "claim": "summary results must be posted publicly",
+     "seen_on": "trackers",
+     "verdict": "CONFIRMED",
+     "why": "Rule 5-303, on the employment section of the website, 6 months after last use."
+    }
+   ],
+   "applies_to": [
+    "Employer"
+   ],
+   "proof": [
+    "A bias audit by an independent auditor within one year before the tool is used.",
+    "The audit date and summary results posted on the employment page; notice to candidates and employees."
+   ],
+   "independent_check": {
+    "level": "required",
+    "what": "An independent bias audit: the auditor may not be anyone involved in using, developing or distributing the tool."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "hiring",
+    "employment",
+    "bias audit",
+    "independent auditor"
+   ],
+   "known_as": [
+    {
+     "name": "Local Law 144",
+     "in_the_law": true
+    },
+    {
+     "name": "AEDT law",
+     "in_the_law": true
+    },
+    {
+     "name": "bias audit law",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Independent audits and verifiers",
+    "AI in hiring"
+   ]
+  },
+  {
+   "id": "OK-HB3675",
+   "law": "Oklahoma HB 3675 (2026): health insurance, review agents, AI in adverse determinations (not enacted)",
+   "jurisdiction": "Oklahoma",
+   "status": {
+    "value": "not enacted",
+    "date": "2026-02-11",
+    "note": "its last action: referred to the Rules committee",
+    "date_source": "quote"
+   },
+   "effective": [],
+   "covers": "It would have reached review agents for health insurance. It is in the library because it is described as enacted; it was not.",
+   "requires": [
+    "Nothing: the bill was not enacted. Its last action was a referral to the House Rules committee."
+   ],
+   "quotes": [
+    {
+     "text": "Health insurance; review agents; artificial intelligence system; adverse determinations; effective date.",
+     "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3675&Session=2600",
+     "read": "2026-12-21",
+     "note": "The bill's title on the legislature's page",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "First Reading 115 02/02/2026 H",
+     "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3675&Session=2600",
+     "read": "2026-12-21",
+     "note": "The history row: action, journal page, date, chamber",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Referred to Rules 324 02/11/2026 H",
+     "url": "https://www.oklegislature.gov/BillInfo.aspx?Bill=HB3675&Session=2600",
+     "read": "2026-12-21",
+     "note": "The last history row: action, journal page, date, chamber",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "warning": "A law-firm summary describes this bill as enacted. The legislature's own page shows a first reading and a referral to committee, and nothing after.",
+   "read_at_source": "yes",
+   "not_read": [
+    "the introduced bill's text",
+    "any other Oklahoma bill on the subject"
+   ],
+   "claims_settled": [
+    {
+     "claim": "Oklahoma enacted HB 3675, limiting AI in insurers' adverse determinations",
+     "seen_on": "a law-firm summary",
+     "verdict": "WRONG",
+     "why": "The legislature's page shows a first reading on 2026-02-02 and a referral to the Rules committee on 2026-02-11, and nothing after: no vote and no approval."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "Nothing enacted."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "Nothing enacted."
+   },
+   "standing": "not enacted",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "adverse determination",
+    "review agents",
+    "not enacted"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "RI-23-108",
+   "law": "Use of Artificial Intelligence by Healthcare Providers Notification Act (H 7538 Sub A, P.L. 2026 ch. 199; S 2570 Sub A, ch. 372; R.I. Gen. Laws ch. 23-108)",
+   "jurisdiction": "Rhode Island",
+   "status": {
+    "value": "enacted",
+    "date": "2026-06-22",
+    "note": "governor's page refused (403): signer and signing date not confirmed",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-06-22",
+     "what": "notice and review duties (upon passage)",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Licensed health care providers and facilities that use AI to document in-person or telehealth visits.",
+   "requires": [
+    "Tell patients AI is used to document the visit.",
+    "Review the AI-written documentation for accuracy. No timing or form set for the notice; no consent or opt-out clause."
+   ],
+   "quotes": [
+    {
+     "text": "shall notify patients of the use of AI for that sole purpose",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-108/23-108-3.htm",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "P.L. 2026, ch. 199, § 1, effective June 22, 2026",
+     "url": "https://webserver.rilegislature.gov/Statutes/TITLE23/23-108/23-108-3.htm",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "governor.ri.gov",
+    "companion acts S 2197 (AI in mental health) and S 2195 (AI companions)",
+    "insurer bill H 7190 status"
+   ],
+   "claims_settled": [
+    {
+     "claim": "June 22, 2026",
+     "seen_on": "trackers",
+     "verdict": "CONFIRMED",
+     "why": "Enactment and effective date."
+    },
+    {
+     "claim": "June 23, 2026",
+     "seen_on": "a tracker",
+     "verdict": "WRONG",
+     "why": "June 23 is the legislature's press release date, not a date of the law."
+    },
+    {
+     "claim": "codified at R.I. Gen. Laws ch. 23-106",
+     "seen_on": "search results",
+     "verdict": "WRONG",
+     "why": "It is ch. 23-108; 23-106 is the Food-As-Medicine Pilot Program."
+    },
+    {
+     "claim": "patients may opt out",
+     "seen_on": "a law-firm headline",
+     "verdict": "IMPRECISE",
+     "why": "The statute has no opt-out; only the legislature's press release says so."
+    }
+   ],
+   "applies_to": [
+    "Hospital or clinic"
+   ],
+   "proof": [
+    "Notice to patients that AI documents the visit.",
+    "A review of the AI-written documentation for accuracy after the visit."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "health care",
+    "AI scribe",
+    "clinical documentation",
+    "patient notice"
+   ],
+   "known_as": [],
+   "themes": [
+    "Telling patients about AI"
+   ]
+  },
+  {
+   "id": "TX-HB149",
+   "law": "Texas Responsible Artificial Intelligence Governance Act (HB 149, 89th Legislature)",
+   "jurisdiction": "Texas",
+   "status": {
+    "value": "signed",
+    "date": "2025-06-22",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-01",
+     "what": "the whole act",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Anyone doing business in Texas or developing or deploying AI there; several duties on government only.",
+   "requires": [
+    "A health care provider discloses AI use to the patient no later than when care is first given (552.051(f)).",
+    "Bans AI built to incite self-harm, harm or crime, and certain government uses; AG enforces with a 60-day cure; penalties $10,000 to $200,000, and per-day for continuing violations."
+   ],
+   "quotes": [
+    {
+     "text": "This Act takes effect January 1, 2026.",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "the provider of the service or treatment shall provide the disclosure",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Signed by the Governor 06/22/2025",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=HB149",
+     "note": "The bill history",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "codified text at statutes.capitol.texas.gov",
+    "any later special-session amendment"
+   ],
+   "claims_settled": [
+    {
+     "claim": "Monitoring / Pending",
+     "seen_on": "Site E",
+     "verdict": "WRONG",
+     "why": "Signed 2025-06-22, in force since 2026-01-01."
+    },
+    {
+     "claim": "in force 2026-01-01",
+     "seen_on": "Sites A and D",
+     "verdict": "CONFIRMED",
+     "why": "Section 10 and the bill history."
+    }
+   ],
+   "applies_to": [
+    "Hospital or clinic",
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "The disclosure to the patient that AI is used, no later than when care is first given."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "TRAIGA",
+    "health care disclosure",
+    "patients"
+   ],
+   "known_as": [
+    {
+     "name": "TRAIGA",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Telling patients about AI"
+   ]
+  },
+  {
+   "id": "TX-SB1188",
+   "law": "Texas SB 1188 (2025): Health and Safety Code chapter 183, electronic health records and AI",
+   "jurisdiction": "Texas",
+   "status": {
+    "value": "signed",
+    "date": "2025-06-20",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-09-01",
+     "what": "the act; the AI review and disclosure duties apply to electronic health records prepared on or after this date",
+     "date_source": "quote"
+    },
+    {
+     "date": "2026-01-01",
+     "what": "electronic health records must be physically kept in the United States, whenever prepared",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Texas covered entities that hold electronic health records, including every licensed health care practitioner; listed long-term care and home care providers are excluded.",
+   "requires": [
+    "A practitioner may use AI for diagnosis or treatment recommendations only within the scope of their license, and reviews all records created with it.",
+    "A practitioner who uses AI for diagnostic purposes discloses that use to patients.",
+    "Covered entities keep electronic health records physically in the United States and limit access to those who need it."
+   ],
+   "quotes": [
+    {
+     "text": "must disclose the practitioner's use of that technology to the",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+     "read": "2026-12-21",
+     "note": "Section 183.005(b); the line ends before the word 'practitioner's'",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "the practitioner reviews all records created with",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+     "read": "2026-12-21",
+     "note": "Section 183.005(a)(3)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This Act takes effect September 1, 2025.",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
+     "read": "2026-12-21",
+     "note": "Section 4",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Signed by the Governor",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1188",
+     "read": "2026-12-21",
+     "note": "The bill history row dated 06/20/2025",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "06/20/2025",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB1188",
+     "read": "2026-12-21",
+     "note": "The date cell of the 'Signed by the Governor' row",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "Health and Safety Code 181.001, which defines covered entity",
+    "the Texas Medical Board's medical records standards",
+    "the codified chapter"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Hospital or clinic"
+   ],
+   "proof": [
+    "The practitioner's own review of every AI-created record, to the Texas Medical Board's record standards.",
+    "The disclosure to patients; no form, wording or record of it is named."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside review is required; the state investigates a credible allegation and the attorney general may sue for penalties."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "electronic health records",
+    "diagnosis",
+    "patient disclosure",
+    "practitioner",
+    "health care"
+   ],
+   "known_as": [],
+   "themes": [
+    "Telling patients about AI",
+    "AI in clinical care"
+   ]
+  },
+  {
+   "id": "TX-SB815",
+   "law": "Texas SB 815 (2025), Acts 2025 ch. 989; Insurance Code 4201.156",
+   "jurisdiction": "Texas",
+   "status": {
+    "value": "signed",
+    "date": "2025-06-20",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-09-01",
+     "what": "the act takes effect",
+     "date_source": "quote"
+    },
+    {
+     "date": "2026-01-01",
+     "what": "it applies only to utilization review for a health benefit plan delivered, issued or renewed on or after this date",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Utilization review agents reviewing for health benefit plans under Insurance Code chapter 4201.",
+   "requires": [
+    "A utilization review agent may not use an automated decision system (an algorithm, including one that uses AI) to make an adverse determination, in whole or in part.",
+    "Such systems may still be used for administrative support and fraud detection.",
+    "A notice of adverse determination describes the screening criteria and review procedures used, and their source."
+   ],
+   "quotes": [
+    {
+     "text": "automated decision system to make, wholly or partly, an adverse",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+     "read": "2026-12-21",
+     "note": "Section 4201.156(a), enrolled text; the line ends before the word 'determination'",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "This Act takes effect September 1, 2025.",
+     "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
+     "read": "2026-12-21",
+     "note": "Section 5",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Signed by the Governor",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB815",
+     "read": "2026-12-21",
+     "note": "The bill history row dated 06/20/2025",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "06/20/2025",
+     "url": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB815",
+     "read": "2026-12-21",
+     "note": "The date cell of the 'Signed by the Governor' row",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "Department of Insurance rules or bulletins under the act",
+    "the rest of chapter 4201"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "The notice of an adverse determination: the principal reasons, the clinical basis, the screening criteria and their source, and the appeal procedure.",
+    "The agent's use of an automated decision system open to audit and inspection by the Insurance Commissioner at any time."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "The Commissioner of Insurance may audit and inspect at any time; an audit is not required."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials",
+    "medical necessity",
+    "automated decision system",
+    "adverse determination"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "US-CMS-422-101",
+   "law": "Medicare Advantage medical necessity decisions: 42 CFR 422.101(c) and 422.566(d), final rule CMS-4201-F (88 FR 22120)",
+   "jurisdiction": "United States (CMS)",
+   "status": {
+    "value": "final rule",
+    "date": "2023-04-12",
+    "note": "the date it was published in the Federal Register",
+    "date_source": "summary"
+   },
+   "effective": [
+    {
+     "date": "2023-06-05",
+     "what": "the final rule's regulations take effect",
+     "date_source": "quote"
+    },
+    {
+     "date": "2024-01-01",
+     "what": "the rule applies to Medicare Advantage coverage beginning on this date",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Medicare Advantage organizations deciding whether a Medicare-covered item or service is medically necessary.",
+   "requires": [
+    "A plan decides medical necessity from Medicare's coverage criteria and the individual enrollee's medical history, physician recommendations and clinical notes.",
+    "Before a plan issues a fully or partly adverse medical necessity decision, a physician or other appropriate health professional reviews it."
+   ],
+   "quotes": [
+    {
+     "text": "MA organizations must make medical necessity determinations based on all of the following:",
+     "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-C/section-422.101",
+     "read": "2026-12-21",
+     "note": "42 CFR 422.101(c)(1)(i)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "must be reviewed by a physician or other appropriate health care professional",
+     "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-B/part-422/subpart-M/section-422.566",
+     "read": "2026-12-21",
+     "note": "42 CFR 422.566(d)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "These regulations are effective on June 5, 2023.",
+     "url": "https://www.federalregister.gov/documents/full_text/html/2023/04/12/2023-07115.html",
+     "read": "2026-12-21",
+     "note": "The final rule's DATES section",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "algorithms or artificial intelligence alone cannot be used as the basis to deny admission",
+     "url": "https://www.cms.gov/files/document/hpms-memo-faq-coverage-criteria-and-utilization-management-020604pdf.pdf",
+     "read": "2026-12-21",
+     "note": "CMS's FAQ memo of February 6, 2024, question 2: guidance, not regulation",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "warning": "The regulation's text never uses the words algorithm or artificial intelligence. What is said about AI comes from the rule's preamble and from CMS's memo of February 6, 2024, which is guidance, not regulation.",
+   "read_at_source": "yes",
+   "not_read": [
+    "42 CFR 422.137 and 422.138 (the utilization management committee, prior authorization)",
+    "later Medicare Advantage rules, including an amendment at 90 FR 15910 (April 2025)",
+    "the rule's preamble in full"
+   ],
+   "claims_settled": [
+    {
+     "claim": "42 CFR 422.101 bans Medicare Advantage plans from using AI to deny care",
+     "seen_on": "trackers",
+     "verdict": "IMPRECISE",
+     "why": "The regulation names no AI or algorithm. It requires decisions on the individual's circumstances and a clinician's review of a denial; CMS guidance says AI alone cannot be the basis to deny an admission."
+    }
+   ],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "Where a plan uses its own internal coverage criteria: the criteria posted publicly, with a summary of the evidence, the sources and the rationale.",
+    "No record of an algorithm or of the reviewer's check is named in the sections read."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "The required reviewer is the plan's own physician or health professional; no one outside is named."
+   },
+   "standing": "law",
+   "topics": [
+    "Medicare Advantage",
+    "CMS",
+    "federal",
+    "medical necessity",
+    "algorithm",
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "denials",
+    "prior authorization"
+   ],
+   "known_as": [
+    {
+     "name": "CMS-4201-F",
+     "in_the_law": true
+    },
+    {
+     "name": "Medicare Advantage rule",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  },
+  {
+   "id": "US-FDA-CDS-2026",
+   "law": "FDA guidance: Clinical Decision Support Software (docket FDA-2017-D-6569)",
+   "jurisdiction": "United States (FDA)",
+   "status": {
+    "value": "final guidance, nonbinding",
+    "date": "2026-01-29",
+    "note": "supersedes the version issued 2026-01-06",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-01-29",
+     "what": "FDA's current thinking from issue; guidance has no effective date",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "Makers of clinical decision support software for health care professionals that might be a regulated device.",
+   "requires": [
+    "Nothing binding. Per FDA's 2026-03-11 town hall: enforcement discretion for software giving one clinically appropriate recommendation; 'time-critical' moved to criterion 4 with automation level and automation bias; the four statutory criteria unchanged."
+   ],
+   "quotes": [
+    {
+     "text": "Document issued on January 29, 2026.",
+     "url": "https://www.fda.gov/media/109618/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "issued on January 6, 2026 and re-issued on January 29, 2026",
+     "url": "https://www.fda.gov/media/191560/download",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "the January 6 version, so what changed between the two January issues is not known"
+   ],
+   "claims_settled": [
+    {
+     "claim": "issued January 6, 2026",
+     "seen_on": "a tracker",
+     "verdict": "OUT OF DATE",
+     "why": "First issue; superseded January 29, 2026."
+    },
+    {
+     "claim": "issued January 29, 2026",
+     "seen_on": "a tracker",
+     "verdict": "CONFIRMED",
+     "why": "Cover of the current document."
+    }
+   ],
+   "applies_to": [
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "Nothing binding: this is guidance, and it contains nonbinding recommendations."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "Guidance only."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "clinical decision support",
+    "medical devices",
+    "software",
+    "FDA"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in clinical care"
+   ]
+  },
+  {
+   "id": "UT-AIPA",
+   "law": "Utah Artificial Intelligence Policy Act (SB 149, 2024; Utah Code 13-72) with the disclosure duty moved by SB 226 (2025) to Utah Code 13-77",
+   "jurisdiction": "Utah",
+   "status": {
+    "value": "in force",
+    "date": "2024-05-01",
+    "note": "SB 226 and SB 332 (2025) moved the chapter 72 repeal from 2025-05-01 to 2027-07-01; disclosure duties now in ch. 13-77, effective 2025-05-07",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-05-07",
+     "what": "current disclosure duties (ch. 13-77)",
+     "date_source": "quote"
+    },
+    {
+     "date": "2027-07-01",
+     "what": "chapter 72 (the Policy Act) repealed unless extended; prefiled 2027 bills HB 54 and HB 65 touch the date",
+     "date_source": "quote"
+    }
+   ],
+   "covers": "People in state-licensed or certified occupations, health care included, when they use generative AI.",
+   "requires": [
+    "Prominently disclose generative AI in high-risk interactions (collecting health, financial or biometric data; medical, mental health, legal or financial advice): spoken at the start of a spoken interaction, written before a written one.",
+    "Fines up to $2,500 per violation."
+   ],
+   "quotes": [
+    {
+     "text": "prominently disclose when an individual receiving services is interacting with generative artificial intelligence",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77-S103.html",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "verbally at the start of a verbal interaction",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77-S103.html",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Artificial Intelligence Policy Act, is repealed July 1, 2027.",
+     "url": "https://le.utah.gov/xcode/Title63I/Chapter2/63I-2-S213.html",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Artificial Intelligence Policy Act (Effective 5/1/2024)",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter72/13-72.html",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Required disclosures. (Effective 5/7/2025)",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter77/13-77-S103.html",
+     "read": "2026-12-21",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "SB 149 (2024) text",
+    "SB 226 and SB 332 status pages",
+    "prefiled 2027 bills HB 54 and HB 65",
+    "a full search for a repeal date on ch. 13-77",
+    "ch. 13-72a (AI mental health applications)"
+   ],
+   "claims_settled": [
+    {
+     "claim": "repealed May 1, 2025",
+     "seen_on": "older summaries",
+     "verdict": "OUT OF DATE",
+     "why": "Moved to July 1, 2027 by SB 226 and SB 332."
+    },
+    {
+     "claim": "disclosure duty at Utah Code 13-75",
+     "seen_on": "older summaries",
+     "verdict": "OUT OF DATE",
+     "why": "Renumbered; now 13-77."
+    }
+   ],
+   "applies_to": [
+    "Hospital or clinic"
+   ],
+   "proof": [
+    "The disclosure itself: spoken at the start of a spoken interaction, written before a written one."
+   ],
+   "independent_check": {
+    "level": "none",
+    "what": "No outside check is named."
+   },
+   "standing": "law",
+   "topics": [
+    "generative AI",
+    "artificial intelligence",
+    "disclosure",
+    "licensed professions",
+    "health care"
+   ],
+   "known_as": [
+    {
+     "name": "Utah AI Policy Act",
+     "in_the_law": true
+    },
+    {
+     "name": "AIPA",
+     "in_the_law": true
+    }
+   ],
+   "themes": [
+    "Telling patients about AI"
+   ]
+  },
+  {
+   "id": "UT-HB452",
+   "law": "Utah HB 452 (2025), Laws of Utah 2025 ch. 269: mental health chatbots; Utah Code 13-72a and 58-60-118",
+   "jurisdiction": "Utah",
+   "status": {
+    "value": "signed",
+    "date": "2025-03-25",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2025-05-07",
+     "what": "all duties: disclosure, limits on selling or sharing user data, advertising limits, enforcement and the affirmative defense",
+     "date_source": "quote"
+    },
+    {
+     "date": "2026-05-06",
+     "what": "amended definitions and enforcement sections (13-72a-101 and 13-72a-204), as the code pages show",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Suppliers of mental health chatbots: generative AI offered to Utah users that is presented as, or would reasonably be taken as, mental health therapy.",
+   "requires": [
+    "The chatbot tells a Utah user it is AI and not a human before first use, after seven days away, and whenever asked.",
+    "The supplier may not sell or share a user's health information or input with third parties, apart from narrow exceptions, or use it to target advertising.",
+    "A supplier gains a defense in licensing actions if it keeps and follows a written safety policy, documents how the chatbot was built, and files the policy with the Division of Consumer Protection."
+   ],
+   "quotes": [
+    {
+     "text": "is an artificial intelligence technology and not a human",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
+     "read": "2026-12-21",
+     "note": "Utah Code 13-72a-203(1)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective 5/7/2025",
+     "url": "https://le.utah.gov/xcode/Title13/Chapter72A/C13-72a-S203_2025050720250507.html",
+     "read": "2026-12-21",
+     "note": "The section's header",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "filed the policy with the division as described in Subsection (4)",
+     "url": "https://le.utah.gov/xcode/Title58/Chapter60/C58-60-S118_2025050720250507.html",
+     "read": "2026-12-21",
+     "note": "Utah Code 58-60-118(2)(c)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "3/25/2025 7:07 PM",
+     "url": "https://le.utah.gov/data/2025GS/HB0452.json",
+     "read": "2026-12-21",
+     "note": "The date of the 'Governor Signed' action in the bill's status data",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "yes",
+   "not_read": [
+    "the 2026 bill behind the amended sections",
+    "any Division of Consumer Protection rules or filing instructions"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "AI developer or vendor"
+   ],
+   "proof": [
+    "For the defense: a written policy filed with the Division of Consumer Protection.",
+    "For the defense: documentation of the foundation models, training data, privacy compliance and work on accuracy, reliability, fairness and safety.",
+    "The policy describes testing before release and regularly after, and regular objective reviews that may include internal or external audits."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "No outside check is required; the optional safety policy calls for regular objective reviews that may include external audits."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "mental health chatbot",
+    "chatbot",
+    "therapy",
+    "disclosure"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in mental health",
+    "Chatbots and AI-made content"
+   ]
+  },
+  {
+   "id": "WA-SB5395",
+   "law": "Washington E2SSB 5395, ch. 157, Laws of 2026: health carriers, prior authorization determinations",
+   "jurisdiction": "Washington",
+   "status": {
+    "value": "signed",
+    "date": "2026-03-23",
+    "date_source": "quote"
+   },
+   "effective": [
+    {
+     "date": "2026-06-11",
+     "what": "the act, including the AI limits on prior authorization",
+     "date_source": "quote"
+    },
+    {
+     "date": "2026-10-01",
+     "what": "the first annual report to the Insurance Commissioner showing the share of denials aided by AI (larger carriers), then yearly",
+     "date_source": "summary"
+    },
+    {
+     "date": "2027-01-01",
+     "what": "the later version of RCW 48.43.830 takes over, with the same AI language",
+     "date_source": "summary"
+    }
+   ],
+   "covers": "Health carriers, the health care benefit managers doing prior authorization for them, and the health plans for public employees and retirees.",
+   "requires": [
+    "Only a licensed physician or health professional may deny a prior authorization on medical necessity; AI may not be the sole means used to deny, delay or modify care.",
+    "A carrier using AI for prior authorization makes sure it decides on the individual enrollee's clinical history, does not discriminate, and is periodically reviewed for accuracy and reliability.",
+    "A denial notice gives the credentials, board certifications and specialty of the provider with clinical oversight of the decision."
+   ],
+   "quotes": [
+    {
+     "text": "Artificial intelligence shall not be the sole means used to deny,",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5395-S2.SL.pdf",
+     "read": "2026-12-21",
+     "note": "Section 2(3)(a)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "The percentage of total denials that were aided by artificial",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5395-S2.SL.pdf",
+     "read": "2026-12-21",
+     "note": "Section 8, RCW 48.43.0161(1)(a)(i)",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Approved by the Governor March 23, 2026.",
+     "url": "https://lawfilesext.leg.wa.gov/biennium/2025-26/Pdf/Bills/Session%20Laws/Senate/5395-S2.SL.pdf",
+     "read": "2026-12-21",
+     "note": "The last page",
+     "rechecked": "2026-12-22"
+    },
+    {
+     "text": "Effective date 6/11/2026*.",
+     "url": "https://app.leg.wa.gov/billsummary?BillNumber=5395&Year=2025&Initiative=false",
+     "read": "2026-12-21",
+     "note": "The bill history",
+     "rechecked": "2026-12-22"
+    }
+   ],
+   "read_at_source": "partly",
+   "not_read": [
+    "sections 5 to 7 (grievances and appeals)",
+    "the codified RCW pages",
+    "any Insurance Commissioner rule under the act"
+   ],
+   "claims_settled": [],
+   "applies_to": [
+    "Health insurer or reviewer"
+   ],
+   "proof": [
+    "The carrier's policies and procedures for using AI open to audit by the Office of the Insurance Commissioner.",
+    "A yearly report to the Commissioner, for carriers with at least one percent of state accident and health premiums, including the percentage of total denials aided by AI.",
+    "Each denial notice naming the overseeing clinician's credentials."
+   ],
+   "independent_check": {
+    "level": "optional",
+    "what": "The Office of the Insurance Commissioner gets the annual report and may audit the AI policies and procedures; an audit is not required."
+   },
+   "standing": "law",
+   "topics": [
+    "artificial intelligence",
+    "AI",
+    "health insurance",
+    "utilization review",
+    "prior authorization",
+    "denials",
+    "medical necessity",
+    "health carriers",
+    "annual report"
+   ],
+   "known_as": [],
+   "themes": [
+    "AI in health insurance decisions"
+   ]
+  }
+ ]
+}

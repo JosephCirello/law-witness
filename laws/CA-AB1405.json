@@ -1,0 +1,91 @@
+{
+ "id": "CA-AB1405",
+ "law": "California AB 1405 (Stats. 2026 ch. 178), AI Auditor Registry; Gov. Code 11549.82 and following",
+ "jurisdiction": "California",
+ "status": {
+  "value": "chaptered",
+  "date": "2026-09-09",
+  "date_source": "quote"
+ },
+ "effective": [
+  {
+   "date": "2027-01-01",
+   "what": "the statute",
+   "basis": "California Constitution Art. IV sec. 8(c): a regular-session statute takes effect January 1 after 90 days from enactment; the bill states no date of its own",
+   "date_source": "rule"
+  },
+  {
+   "date": "2029-01-01",
+   "what": "registry at GovOps due; no one may offer, sell or conduct a covered AI audit unless registered",
+   "date_source": "quote"
+  }
+ ],
+ "covers": "Anyone offering, selling or conducting a 'covered AI audit' (assessing an AI system's controls for compliance with state law) in California.",
+ "requires": [
+  "Register; file a standard operating procedure naming the standards used and the basis for any accuracy claim.",
+  "Independence rules, 10-year records, a signed and dated statement of compliance to the auditee; registration number on all audit advertising. CPAs under AICPA standards deemed compliant on report and independence."
+ ],
+ "audit": "this law regulates the auditors themselves",
+ "quotes": [
+  {
+   "text": "Beginning January 1, 2029",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1405",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "a person shall not offer, sell, or conduct a covered AI audit unless",
+   "url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1405",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "Approved by Governor September 09, 2026.",
+   "url": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1405",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  },
+  {
+   "text": "shall go into effect on January 1 next following a 90-day period",
+   "url": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CONS&article=IV&sectionNum=SEC.%208",
+   "note": "California Constitution, Art. IV, sec. 8(c)(1): the start date of a regular-session statute that names none of its own",
+   "read": "2026-12-21",
+   "rechecked": "2026-12-22"
+  }
+ ],
+ "read_at_source": "yes",
+ "not_read": [
+  "history tab",
+  "how Executive Order N-9-26's acceleration (the Governor's office gave 2027-12-01 for implementation) sits against the statute's 2029-01-01 date"
+ ],
+ "claims_settled": [
+  {
+   "claim": "AI auditor registry, registration mandatory from 2029",
+   "seen_on": "working notes",
+   "verdict": "CONFIRMED",
+   "why": "Gov. Code 11549.82.5."
+  }
+ ],
+ "applies_to": [
+  "AI auditor"
+ ],
+ "proof": [
+  "Auditors register with the state and file a standard operating procedure naming the standards they use and the basis for any accuracy claim.",
+  "Records kept 10 years; a signed and dated statement of compliance given to the party audited; the registration number on all audit advertising."
+ ],
+ "independent_check": {
+  "level": "none",
+  "what": "This law sets rules for the auditors themselves."
+ },
+ "standing": "law",
+ "topics": [
+  "artificial intelligence",
+  "AI audit",
+  "auditor registry",
+  "independent auditor"
+ ],
+ "known_as": [],
+ "themes": [
+  "Independent audits and verifiers"
+ ]
+}

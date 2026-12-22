@@ -38,7 +38,7 @@
       <p class="punch">Confident answers, citing a real law, and wrong.</p>
       <div class="tally" id="tally" aria-live="polite"></div>
       <p class="fine" id="tally-note"></p>
-      <p class="measured"><strong>Measured on 2026-12-21.</strong> The same AI model was asked 54 of these claims three times each way. From memory it was right 43 times in 162, and gave a firm verdict that was wrong 93 times. Through this site it was right 161 times in 162. The library already held these claims with their verdicts. How it was measured is in the code's README.</p>
+      <p class="measured"><strong>Measured on 2026-12-21.</strong> The same AI model was asked 54 of these claims three times each way. From memory it was right 43 times in 162, and gave a firm verdict that was wrong 93 times. Through this site it was right 161 times in 162. The library already held these claims with their verdicts. How it was measured is in <a href="https://github.com/JosephCirello/law-witness#what-we-measured">the code's README</a>.</p>
     </section>
 
     <section class="asked" aria-labelledby="asked-heading">
@@ -196,7 +196,7 @@
     <ul>
       <li><strong>Call it as an agent.</strong> The network is this site's address plus <code>law_witness</code>, described in <a href="agent-manifest.json">agent-manifest.json</a>. Add it to your own network as a tool, and name this site as a peer in your manifest:
         <pre class="call"><code id="call-sample"></code></pre>
-        Your visitor sees a card and agrees before anything is sent. Then the Law Witness's two agents run in your page with the library's four reads and nothing else. A small example site that does this is live at <a href="https://law-witness-clinic-desk.vercel.app/">law-witness-clinic-desk.vercel.app</a>, and in the code under <code>examples/clinic-desk/</code>.</li>
+        Your visitor sees a card and agrees before anything is sent. Then the Law Witness's two agents run in your page with the library's four reads and nothing else. A small example site that does this is live at <a href="https://law-witness-clinic-desk.vercel.app/">law-witness-clinic-desk.vercel.app</a>, and in <a href="https://github.com/JosephCirello/law-witness/tree/main/examples/clinic-desk">the code</a> under <code>examples/clinic-desk/</code>.</li>
       <li><strong>Read a page.</strong> Every law also has a plain page with no script, listed at <a href="laws/">laws/</a>.</li>
       <li><strong>Read the data.</strong> The whole library is one file, <a href="library.json">library.json</a>: every law, date, quote, source link and read date.</li>
       <li><strong>Link to a law or a view.</strong> Each law has its own address, such as <a href="#law=TX-HB149">#law=TX-HB149</a>. The address also keeps your choices, so you can send someone <a href="?who=insurer&amp;where=Colorado">what applies to a Colorado insurer</a> or <a href="?subject=AI+in+mental+health#compare">one subject compared</a>.</li>
@@ -207,7 +207,7 @@
     <div class="wrap">
       <p><strong>Not legal advice.</strong> The Law Witness reports what a law's own text said on the date it was read. A law can change after that date: follow the link and read it again before you act.</p>
       <p>An entry in the Cognizant Open Agentic Web Challenge: an open agentic website, built to the Worldwide Agentic Web MVP spec, that any other agent site can call.</p>
-      <p>Built by <a href="https://potestasai.com">Potestas AI</a>, which tests what AI systems actually do. The library is open for any AI agent to read: see <a href="agent-manifest.json">agent-manifest.json</a>.</p>
+      <p>Open source: <a href="https://github.com/JosephCirello/law-witness">the code, with how to use it</a>. Built by <a href="https://potestasai.com">Potestas AI</a>, which tests what AI systems actually do. The library is open for any AI agent to read: see <a href="agent-manifest.json">agent-manifest.json</a>.</p>
     </div>
   </footer>
 </body>

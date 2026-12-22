@@ -4,8 +4,8 @@
 
 [![tests](https://github.com/JosephCirello/law-witness/actions/workflows/tests.yml/badge.svg)](https://github.com/JosephCirello/law-witness/actions/workflows/tests.yml)
 
-**Try it now, nothing to install:** [law-witness.vercel.app](https://law-witness.vercel.app/)
-**A second website whose AI assistant asks it:** [law-witness-clinic-desk.vercel.app](https://law-witness-clinic-desk.vercel.app/)
+- **Try it now, nothing to install:** [law-witness.vercel.app](https://law-witness.vercel.app/)
+- **A second website whose AI assistant asks it:** [law-witness-clinic-desk.vercel.app](https://law-witness-clinic-desk.vercel.app/)
 
 ---
 

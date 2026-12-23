@@ -229,7 +229,7 @@ export class AssistantMount {
    * :return: The line.
    */
   static recordedLabel() {
-    return `Recorded on ${RECORDED.recorded} with ${RECORDED.model.split("/").pop()}, the contest's default model, exactly as it answered. Replayed here: no AI model is running.`;
+    return `Recorded on ${RECORDED.recorded} with the contest's default model, exactly as it answered. Replayed here: no AI model is running.`;
   }
 
   /**
